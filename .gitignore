@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment folders
+.venv/
+venv/
+env/
+.env
+
+# Agent and IDE directories
+.agents/
+.gemini/
+.idea/
+.vscode/
+
+# OS specific files
+.DS_Store
+Thumbs.db

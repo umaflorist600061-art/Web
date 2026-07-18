@@ -1,0 +1,471 @@
+{
+  "name": "Decorations",
+  "description": "Stunning floral decorations for events & celebrations",
+  "subcategories": [
+    {
+      "name": "Stage Decoration",
+      "folder": "1.stage decoration",
+      "images": [
+        {
+          "filename": "1.jpeg",
+          "path": "decoration/1.stage decoration/1.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "10.jpeg",
+          "path": "decoration/1.stage decoration/10.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "11.jpeg",
+          "path": "decoration/1.stage decoration/11.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "12.jpeg",
+          "path": "decoration/1.stage decoration/12.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "13.jpeg",
+          "path": "decoration/1.stage decoration/13.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "14.jpeg",
+          "path": "decoration/1.stage decoration/14.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "15.jpeg",
+          "path": "decoration/1.stage decoration/15.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "16.jpeg",
+          "path": "decoration/1.stage decoration/16.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "17a.jpeg",
+          "path": "decoration/1.stage decoration/17a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "18.jpeg",
+          "path": "decoration/1.stage decoration/18.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "19.jpeg",
+          "path": "decoration/1.stage decoration/19.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpeg",
+          "path": "decoration/1.stage decoration/2.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "20a.jpeg",
+          "path": "decoration/1.stage decoration/20a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "21.jpeg",
+          "path": "decoration/1.stage decoration/21.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "22a.jpeg",
+          "path": "decoration/1.stage decoration/22a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "23.jpeg",
+          "path": "decoration/1.stage decoration/23.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "24a.jpeg",
+          "path": "decoration/1.stage decoration/24a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "26a.jpeg",
+          "path": "decoration/1.stage decoration/26a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "27a.jpeg",
+          "path": "decoration/1.stage decoration/27a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "28.jpeg",
+          "path": "decoration/1.stage decoration/28.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "29a.jpeg",
+          "path": "decoration/1.stage decoration/29a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "3.jpeg",
+          "path": "decoration/1.stage decoration/3.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "30.jpeg",
+          "path": "decoration/1.stage decoration/30.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "31.jpeg",
+          "path": "decoration/1.stage decoration/31.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "32.jpeg",
+          "path": "decoration/1.stage decoration/32.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "33.jpeg",
+          "path": "decoration/1.stage decoration/33.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "34a.jpeg",
+          "path": "decoration/1.stage decoration/34a.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "35.jpeg",
+          "path": "decoration/1.stage decoration/35.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "36.jpeg",
+          "path": "decoration/1.stage decoration/36.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "37.jpeg",
+          "path": "decoration/1.stage decoration/37.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "39.jpeg",
+          "path": "decoration/1.stage decoration/39.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.jpeg",
+          "path": "decoration/1.stage decoration/4.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "40.jpeg",
+          "path": "decoration/1.stage decoration/40.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "41.jpeg",
+          "path": "decoration/1.stage decoration/41.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "42.jpeg",
+          "path": "decoration/1.stage decoration/42.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "43.jpeg",
+          "path": "decoration/1.stage decoration/43.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "44.heic",
+          "path": "decoration/1.stage decoration/44.heic",
+          "subfolder": "."
+        },
+        {
+          "filename": "45.heic",
+          "path": "decoration/1.stage decoration/45.heic",
+          "subfolder": "."
+        },
+        {
+          "filename": "46.heic",
+          "path": "decoration/1.stage decoration/46.heic",
+          "subfolder": "."
+        },
+        {
+          "filename": "47.heic",
+          "path": "decoration/1.stage decoration/47.heic",
+          "subfolder": "."
+        },
+        {
+          "filename": "48.jpg",
+          "path": "decoration/1.stage decoration/48.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "49.jpeg",
+          "path": "decoration/1.stage decoration/49.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpeg",
+          "path": "decoration/1.stage decoration/5.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "50.jpg",
+          "path": "decoration/1.stage decoration/50.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "51.webp",
+          "path": "decoration/1.stage decoration/51.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "53.jpeg",
+          "path": "decoration/1.stage decoration/53.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "54.webp",
+          "path": "decoration/1.stage decoration/54.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "55.webp",
+          "path": "decoration/1.stage decoration/55.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "56.webp",
+          "path": "decoration/1.stage decoration/56.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "58.webp",
+          "path": "decoration/1.stage decoration/58.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "59.webp",
+          "path": "decoration/1.stage decoration/59.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpeg",
+          "path": "decoration/1.stage decoration/6.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "60.webp",
+          "path": "decoration/1.stage decoration/60.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "61.jpg",
+          "path": "decoration/1.stage decoration/61.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpeg",
+          "path": "decoration/1.stage decoration/7.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpeg",
+          "path": "decoration/1.stage decoration/8.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpeg",
+          "path": "decoration/1.stage decoration/9.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "1a.jpg",
+          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a.jpg",
+          "subfolder": "MAIN GATE decoration"
+        },
+        {
+          "filename": "1a1.jpg",
+          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a1.jpg",
+          "subfolder": "MAIN GATE decoration"
+        },
+        {
+          "filename": "1a2.jpg",
+          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a2.jpg",
+          "subfolder": "MAIN GATE decoration"
+        },
+        {
+          "filename": "1a3.avif",
+          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a3.avif",
+          "subfolder": "MAIN GATE decoration"
+        },
+        {
+          "filename": "1a4.jpg",
+          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a4.jpg",
+          "subfolder": "MAIN GATE decoration"
+        },
+        {
+          "filename": "1aa.jpg",
+          "path": "decoration/1.stage decoration/MAIN GATE decoration/1aa.jpg",
+          "subfolder": "MAIN GATE decoration"
+        }
+      ],
+      "count": 63
+    },
+    {
+      "name": "Baby Shower Decoration",
+      "folder": "2.Baby Shower Decoration",
+      "images": [
+        {
+          "filename": "1.jpg",
+          "path": "decoration/2.Baby Shower Decoration/1.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpg",
+          "path": "decoration/2.Baby Shower Decoration/2.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "3.jpg",
+          "path": "decoration/2.Baby Shower Decoration/3.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.jpg",
+          "path": "decoration/2.Baby Shower Decoration/4.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpg",
+          "path": "decoration/2.Baby Shower Decoration/5.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpg",
+          "path": "decoration/2.Baby Shower Decoration/6.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpg",
+          "path": "decoration/2.Baby Shower Decoration/7.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 7
+    },
+    {
+      "name": "Home Decoration",
+      "folder": "3.Home Decoration",
+      "images": [
+        {
+          "filename": "1 (1).jpg",
+          "path": "decoration/3.Home Decoration/1 (1).jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "38.jpeg",
+          "path": "decoration/3.Home Decoration/38.jpeg",
+          "subfolder": "."
+        }
+      ],
+      "count": 2
+    },
+    {
+      "name": "Vehicle Flower Decoration",
+      "folder": "4.Vehicle Flower Decoration",
+      "images": [
+        {
+          "filename": "1.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/1.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "10.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/10.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "11.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/11.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "12.jpeg",
+          "path": "decoration/4.Vehicle Flower Decoration/12.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/2.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "3.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/3.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.avif",
+          "path": "decoration/4.Vehicle Flower Decoration/4.avif",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/5.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/6.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpeg",
+          "path": "decoration/4.Vehicle Flower Decoration/7.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/8.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/9.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 12
+    },
+    {
+      "name": "Corporate Event Decoration",
+      "folder": "5.Corporate Event Flower Decoration",
+      "images": [
+        {
+          "filename": "1.jpg",
+          "path": "decoration/5.Corporate Event Flower Decoration/1.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpg",
+          "path": "decoration/5.Corporate Event Flower Decoration/2.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 2
+    }
+  ]
+}

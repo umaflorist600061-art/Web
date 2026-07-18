@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bouquet",
+    "name": "Bouquets",
+    "description": "Handcrafted flower bouquets for every occasion",
+    "totalImages": 49,
+    "hasSubcategories": false
+  },
+  {
+    "id": "decoration",
+    "name": "Decorations",
+    "description": "Stunning floral decorations for events & celebrations",
+    "totalImages": 86,
+    "hasSubcategories": true
+  },
+  {
+    "id": "malai",
+    "name": "Malai & Garlands",
+    "description": "Traditional garlands & floral accessories",
+    "totalImages": 134,
+    "hasSubcategories": true
+  }
+]

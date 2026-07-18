@@ -1,0 +1,718 @@
+{
+  "name": "Malai & Garlands",
+  "description": "Traditional garlands & floral accessories",
+  "subcategories": [
+    {
+      "name": "Wedding Malai",
+      "folder": "1.wedding malai",
+      "images": [
+        {
+          "filename": "1.jpg",
+          "path": "malai/1.wedding malai/1.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "10.jpg",
+          "path": "malai/1.wedding malai/10.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "11.jpg",
+          "path": "malai/1.wedding malai/11.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "12.jpg",
+          "path": "malai/1.wedding malai/12.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "13.jpg",
+          "path": "malai/1.wedding malai/13.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "14.jpg",
+          "path": "malai/1.wedding malai/14.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "15.jpg",
+          "path": "malai/1.wedding malai/15.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "18.jpg",
+          "path": "malai/1.wedding malai/18.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "19.jpg",
+          "path": "malai/1.wedding malai/19.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpeg",
+          "path": "malai/1.wedding malai/2.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "20.jpg",
+          "path": "malai/1.wedding malai/20.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "21.jpg",
+          "path": "malai/1.wedding malai/21.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "22.jpg",
+          "path": "malai/1.wedding malai/22.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "23.jpg",
+          "path": "malai/1.wedding malai/23.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "24.jpg",
+          "path": "malai/1.wedding malai/24.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "25.jpg",
+          "path": "malai/1.wedding malai/25.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "26.jpg",
+          "path": "malai/1.wedding malai/26.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "27.jpg",
+          "path": "malai/1.wedding malai/27.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "28.jpg",
+          "path": "malai/1.wedding malai/28.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "3.jpg",
+          "path": "malai/1.wedding malai/3.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.jpg",
+          "path": "malai/1.wedding malai/4.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpg",
+          "path": "malai/1.wedding malai/5.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpg",
+          "path": "malai/1.wedding malai/6.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "60.jpeg",
+          "path": "malai/1.wedding malai/60.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "61.jpeg",
+          "path": "malai/1.wedding malai/61.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "62.jpeg",
+          "path": "malai/1.wedding malai/62.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "63.jpeg",
+          "path": "malai/1.wedding malai/63.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "64.jpeg",
+          "path": "malai/1.wedding malai/64.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "65.jpeg",
+          "path": "malai/1.wedding malai/65.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "66.jpeg",
+          "path": "malai/1.wedding malai/66.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "67.jpeg",
+          "path": "malai/1.wedding malai/67.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "68.jpeg",
+          "path": "malai/1.wedding malai/68.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpg",
+          "path": "malai/1.wedding malai/7.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "70.jpeg",
+          "path": "malai/1.wedding malai/70.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "71.jpeg",
+          "path": "malai/1.wedding malai/71.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "72.jpeg",
+          "path": "malai/1.wedding malai/72.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "73.jpeg",
+          "path": "malai/1.wedding malai/73.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "74.jpeg",
+          "path": "malai/1.wedding malai/74.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "75.jpeg",
+          "path": "malai/1.wedding malai/75.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "76.jpeg",
+          "path": "malai/1.wedding malai/76.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "77.jpeg",
+          "path": "malai/1.wedding malai/77.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "78.jpeg",
+          "path": "malai/1.wedding malai/78.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "79.jpeg",
+          "path": "malai/1.wedding malai/79.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpeg",
+          "path": "malai/1.wedding malai/8.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "80.jpeg",
+          "path": "malai/1.wedding malai/80.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "81.jpeg",
+          "path": "malai/1.wedding malai/81.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "82.jpeg",
+          "path": "malai/1.wedding malai/82.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "83.jpeg",
+          "path": "malai/1.wedding malai/83.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "84.jpeg",
+          "path": "malai/1.wedding malai/84.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "85.jpeg",
+          "path": "malai/1.wedding malai/85.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "86.jpeg",
+          "path": "malai/1.wedding malai/86.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpg",
+          "path": "malai/1.wedding malai/9.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "90.jpeg",
+          "path": "malai/1.wedding malai/90.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "91.jpeg",
+          "path": "malai/1.wedding malai/91.jpeg",
+          "subfolder": "."
+        }
+      ],
+      "count": 54
+    },
+    {
+      "name": "Vaasakal Malai",
+      "folder": "2.vaasakal malai",
+      "images": [
+        {
+          "filename": "1.jpg",
+          "path": "malai/2.vaasakal malai/1.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "10.jpg",
+          "path": "malai/2.vaasakal malai/10.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "11.jpg",
+          "path": "malai/2.vaasakal malai/11.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "12.jpg",
+          "path": "malai/2.vaasakal malai/12.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "13.jpg",
+          "path": "malai/2.vaasakal malai/13.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "14.jpg",
+          "path": "malai/2.vaasakal malai/14.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "15.jpg",
+          "path": "malai/2.vaasakal malai/15.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "16.jpg",
+          "path": "malai/2.vaasakal malai/16.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "17.jpg",
+          "path": "malai/2.vaasakal malai/17.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "17.webp",
+          "path": "malai/2.vaasakal malai/17.webp",
+          "subfolder": "."
+        },
+        {
+          "filename": "18.jpeg",
+          "path": "malai/2.vaasakal malai/18.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "19.jpeg",
+          "path": "malai/2.vaasakal malai/19.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpg",
+          "path": "malai/2.vaasakal malai/2.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "20.jpeg",
+          "path": "malai/2.vaasakal malai/20.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "21.jpeg",
+          "path": "malai/2.vaasakal malai/21.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "22.jpeg",
+          "path": "malai/2.vaasakal malai/22.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "23.jpeg",
+          "path": "malai/2.vaasakal malai/23.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "24.jpeg",
+          "path": "malai/2.vaasakal malai/24.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "25.jpeg",
+          "path": "malai/2.vaasakal malai/25.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "26.jpeg",
+          "path": "malai/2.vaasakal malai/26.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "3.jpg",
+          "path": "malai/2.vaasakal malai/3.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.jpg",
+          "path": "malai/2.vaasakal malai/4.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpg",
+          "path": "malai/2.vaasakal malai/5.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpg",
+          "path": "malai/2.vaasakal malai/6.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.avif",
+          "path": "malai/2.vaasakal malai/7.avif",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpg",
+          "path": "malai/2.vaasakal malai/8.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpg",
+          "path": "malai/2.vaasakal malai/9.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 27
+    },
+    {
+      "name": "Samy Malai",
+      "folder": "3.samy malai",
+      "images": [
+        {
+          "filename": "1.JPG",
+          "path": "malai/3.samy malai/1.JPG",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpg",
+          "path": "malai/3.samy malai/2.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "3.jpg",
+          "path": "malai/3.samy malai/3.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.jpg",
+          "path": "malai/3.samy malai/4.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpg",
+          "path": "malai/3.samy malai/5.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpg",
+          "path": "malai/3.samy malai/6.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpg",
+          "path": "malai/3.samy malai/7.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpeg",
+          "path": "malai/3.samy malai/8.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpg",
+          "path": "malai/3.samy malai/9.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 9
+    },
+    {
+      "name": "Artificial Malai",
+      "folder": "4.artificial malai",
+      "images": [
+        {
+          "filename": "10.jpg",
+          "path": "malai/4.artificial malai/10.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "11.jpg",
+          "path": "malai/4.artificial malai/11.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "12.jpeg",
+          "path": "malai/4.artificial malai/12.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "13.jpeg",
+          "path": "malai/4.artificial malai/13.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "14.jpeg",
+          "path": "malai/4.artificial malai/14.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5 (1).jpg",
+          "path": "malai/4.artificial malai/5 (1).jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpg",
+          "path": "malai/4.artificial malai/7.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpg",
+          "path": "malai/4.artificial malai/8.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpg",
+          "path": "malai/4.artificial malai/9.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 9
+    },
+    {
+      "name": "Veni",
+      "folder": "5.veni",
+      "images": [
+        {
+          "filename": "1.jpg",
+          "path": "malai/5.veni/1.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "10.jpg",
+          "path": "malai/5.veni/10.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "11.jpg",
+          "path": "malai/5.veni/11.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpg",
+          "path": "malai/5.veni/2.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.jpg",
+          "path": "malai/5.veni/4.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpg",
+          "path": "malai/5.veni/5.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpg",
+          "path": "malai/5.veni/6.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpg",
+          "path": "malai/5.veni/7.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpg",
+          "path": "malai/5.veni/8.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpg",
+          "path": "malai/5.veni/9.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 10
+    },
+    {
+      "name": "Jadai",
+      "folder": "6.jadai",
+      "images": [
+        {
+          "filename": "10.jpeg",
+          "path": "malai/6.jadai/10.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "11.jpeg",
+          "path": "malai/6.jadai/11.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "12.jpeg",
+          "path": "malai/6.jadai/12.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "13.jpeg",
+          "path": "malai/6.jadai/13.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "14.jpeg",
+          "path": "malai/6.jadai/14.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "15.jpeg",
+          "path": "malai/6.jadai/15.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "16.jpeg",
+          "path": "malai/6.jadai/16.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "17.jpeg",
+          "path": "malai/6.jadai/17.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "18.jpeg",
+          "path": "malai/6.jadai/18.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "19.jpeg",
+          "path": "malai/6.jadai/19.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "2.jpg",
+          "path": "malai/6.jadai/2.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "20.jpeg",
+          "path": "malai/6.jadai/20.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "21.jpeg",
+          "path": "malai/6.jadai/21.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "22.jpeg",
+          "path": "malai/6.jadai/22.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "23.jpeg",
+          "path": "malai/6.jadai/23.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "24.jpeg",
+          "path": "malai/6.jadai/24.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "25.jpeg",
+          "path": "malai/6.jadai/25.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "29.jpeg",
+          "path": "malai/6.jadai/29.jpeg",
+          "subfolder": "."
+        },
+        {
+          "filename": "3.jpg",
+          "path": "malai/6.jadai/3.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "4.jpg",
+          "path": "malai/6.jadai/4.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "5.jpg",
+          "path": "malai/6.jadai/5.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "6.jpg",
+          "path": "malai/6.jadai/6.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "7.jpg",
+          "path": "malai/6.jadai/7.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "8.jpg",
+          "path": "malai/6.jadai/8.jpg",
+          "subfolder": "."
+        },
+        {
+          "filename": "9.jpg",
+          "path": "malai/6.jadai/9.jpg",
+          "subfolder": "."
+        }
+      ],
+      "count": 25
+    }
+  ]
+}
