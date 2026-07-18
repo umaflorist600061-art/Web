@@ -72,8 +72,7 @@ let lightboxIndex = 0;
 
 async function loadGalleryCategories() {
   try {
-    const res = await fetch('api/gallery.json');
-    const categories = await res.json();
+    const categories = GALLERY_CATEGORIES;
 
     const tabsContainer = document.getElementById('galleryTabs');
     tabsContainer.innerHTML = '';
@@ -115,8 +114,7 @@ async function loadCategoryImages(categoryId) {
   grid.innerHTML = '<div class="gallery-loading"><div class="spinner"></div><p>Loading beautiful flowers...</p></div>';
 
   try {
-    const res = await fetch(`api/gallery/${categoryId}.json`);
-    const data = await res.json();
+    const data = GALLERY_DATA[categoryId];
     galleryData[categoryId] = data;
 
     // Build subcategory tabs
