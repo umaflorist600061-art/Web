@@ -11,14 +11,14 @@ const GALLERY_CATEGORIES = [
     "id": "decoration",
     "name": "Decorations",
     "description": "Stunning floral decorations for events & celebrations",
-    "totalImages": 86,
+    "totalImages": 85,
     "hasSubcategories": true
   },
   {
     "id": "malai",
     "name": "Malai & Garlands",
     "description": "Traditional garlands & floral accessories",
-    "totalImages": 134,
+    "totalImages": 130,
     "hasSubcategories": true
   }
 ];
@@ -29,13 +29,13 @@ const GALLERY_DATA = {
     "description": "Handcrafted flower bouquets for every occasion",
     "images": [
       {
-        "filename": "1.jpg",
-        "path": "bouquet/1.jpg",
+        "filename": "1.png",
+        "path": "bouquet/1.png",
         "subfolder": "."
       },
       {
-        "filename": "10.jpg",
-        "path": "bouquet/10.jpg",
+        "filename": "10.jpeg",
+        "path": "bouquet/10.jpeg",
         "subfolder": "."
       },
       {
@@ -44,18 +44,23 @@ const GALLERY_DATA = {
         "subfolder": "."
       },
       {
-        "filename": "13.jpg",
-        "path": "bouquet/13.jpg",
+        "filename": "12.jpeg",
+        "path": "bouquet/12.jpeg",
         "subfolder": "."
       },
       {
-        "filename": "14.jpg",
-        "path": "bouquet/14.jpg",
+        "filename": "13.jpeg",
+        "path": "bouquet/13.jpeg",
         "subfolder": "."
       },
       {
-        "filename": "15.jpg",
-        "path": "bouquet/15.jpg",
+        "filename": "14.jpeg",
+        "path": "bouquet/14.jpeg",
+        "subfolder": "."
+      },
+      {
+        "filename": "15.jpeg",
+        "path": "bouquet/15.jpeg",
         "subfolder": "."
       },
       {
@@ -74,8 +79,8 @@ const GALLERY_DATA = {
         "subfolder": "."
       },
       {
-        "filename": "19.jpeg",
-        "path": "bouquet/19.jpeg",
+        "filename": "19.png",
+        "path": "bouquet/19.png",
         "subfolder": "."
       },
       {
@@ -126,11 +131,6 @@ const GALLERY_DATA = {
       {
         "filename": "28.jpeg",
         "path": "bouquet/28.jpeg",
-        "subfolder": "."
-      },
-      {
-        "filename": "29.jpeg",
-        "path": "bouquet/29.jpeg",
         "subfolder": "."
       },
       {
@@ -189,6 +189,11 @@ const GALLERY_DATA = {
         "subfolder": "."
       },
       {
+        "filename": "4.png",
+        "path": "bouquet/4.png",
+        "subfolder": "."
+      },
+      {
         "filename": "40.jpeg",
         "path": "bouquet/40.jpeg",
         "subfolder": "."
@@ -239,38 +244,33 @@ const GALLERY_DATA = {
         "subfolder": "."
       },
       {
+        "filename": "5.jpeg",
+        "path": "bouquet/5.jpeg",
+        "subfolder": "."
+      },
+      {
         "filename": "50.jpeg",
         "path": "bouquet/50.jpeg",
         "subfolder": "."
       },
       {
-        "filename": "51.jpeg",
-        "path": "bouquet/51.jpeg",
+        "filename": "6.jpg",
+        "path": "bouquet/6.jpg",
         "subfolder": "."
       },
       {
-        "filename": "52.jpeg",
-        "path": "bouquet/52.jpeg",
+        "filename": "7.png",
+        "path": "bouquet/7.png",
         "subfolder": "."
       },
       {
-        "filename": "53.jpeg",
-        "path": "bouquet/53.jpeg",
+        "filename": "8.jpg",
+        "path": "bouquet/8.jpg",
         "subfolder": "."
       },
       {
-        "filename": "54.jpeg",
-        "path": "bouquet/54.jpeg",
-        "subfolder": "."
-      },
-      {
-        "filename": "55.jpeg",
-        "path": "bouquet/55.jpeg",
-        "subfolder": "."
-      },
-      {
-        "filename": "56.jpeg",
-        "path": "bouquet/56.jpeg",
+        "filename": "9.jpeg",
+        "path": "bouquet/9.jpeg",
         "subfolder": "."
       }
     ],
@@ -325,8 +325,8 @@ const GALLERY_DATA = {
             "subfolder": "."
           },
           {
-            "filename": "17a.jpeg",
-            "path": "decoration/1.stage decoration/17a.jpeg",
+            "filename": "17.png",
+            "path": "decoration/1.stage decoration/17.png",
             "subfolder": "."
           },
           {
@@ -337,6 +337,36 @@ const GALLERY_DATA = {
           {
             "filename": "19.jpeg",
             "path": "decoration/1.stage decoration/19.jpeg",
+            "subfolder": "."
+          },
+          {
+            "filename": "1a.jpg",
+            "path": "decoration/1.stage decoration/1a.jpg",
+            "subfolder": "."
+          },
+          {
+            "filename": "1a1.jpg",
+            "path": "decoration/1.stage decoration/1a1.jpg",
+            "subfolder": "."
+          },
+          {
+            "filename": "1a2.jpg",
+            "path": "decoration/1.stage decoration/1a2.jpg",
+            "subfolder": "."
+          },
+          {
+            "filename": "1a3.avif",
+            "path": "decoration/1.stage decoration/1a3.avif",
+            "subfolder": "."
+          },
+          {
+            "filename": "1a4.jpg",
+            "path": "decoration/1.stage decoration/1a4.jpg",
+            "subfolder": "."
+          },
+          {
+            "filename": "1aa.jpg",
+            "path": "decoration/1.stage decoration/1aa.jpg",
             "subfolder": "."
           },
           {
@@ -377,11 +407,6 @@ const GALLERY_DATA = {
           {
             "filename": "27a.jpeg",
             "path": "decoration/1.stage decoration/27a.jpeg",
-            "subfolder": "."
-          },
-          {
-            "filename": "28.jpeg",
-            "path": "decoration/1.stage decoration/28.jpeg",
             "subfolder": "."
           },
           {
@@ -525,8 +550,8 @@ const GALLERY_DATA = {
             "subfolder": "."
           },
           {
-            "filename": "56.webp",
-            "path": "decoration/1.stage decoration/56.webp",
+            "filename": "56.jpg",
+            "path": "decoration/1.stage decoration/56.jpg",
             "subfolder": "."
           },
           {
@@ -568,39 +593,9 @@ const GALLERY_DATA = {
             "filename": "9.jpeg",
             "path": "decoration/1.stage decoration/9.jpeg",
             "subfolder": "."
-          },
-          {
-            "filename": "1a.jpg",
-            "path": "decoration/1.stage decoration/MAIN GATE decoration/1a.jpg",
-            "subfolder": "MAIN GATE decoration"
-          },
-          {
-            "filename": "1a1.jpg",
-            "path": "decoration/1.stage decoration/MAIN GATE decoration/1a1.jpg",
-            "subfolder": "MAIN GATE decoration"
-          },
-          {
-            "filename": "1a2.jpg",
-            "path": "decoration/1.stage decoration/MAIN GATE decoration/1a2.jpg",
-            "subfolder": "MAIN GATE decoration"
-          },
-          {
-            "filename": "1a3.avif",
-            "path": "decoration/1.stage decoration/MAIN GATE decoration/1a3.avif",
-            "subfolder": "MAIN GATE decoration"
-          },
-          {
-            "filename": "1a4.jpg",
-            "path": "decoration/1.stage decoration/MAIN GATE decoration/1a4.jpg",
-            "subfolder": "MAIN GATE decoration"
-          },
-          {
-            "filename": "1aa.jpg",
-            "path": "decoration/1.stage decoration/MAIN GATE decoration/1aa.jpg",
-            "subfolder": "MAIN GATE decoration"
           }
         ],
-        "count": 63
+        "count": 62
       },
       {
         "name": "Baby Shower Decoration",
@@ -791,13 +786,13 @@ const GALLERY_DATA = {
             "subfolder": "."
           },
           {
-            "filename": "18.jpg",
-            "path": "malai/1.wedding malai/18.jpg",
+            "filename": "16.png",
+            "path": "malai/1.wedding malai/16.png",
             "subfolder": "."
           },
           {
-            "filename": "19.jpg",
-            "path": "malai/1.wedding malai/19.jpg",
+            "filename": "18.jpg",
+            "path": "malai/1.wedding malai/18.jpg",
             "subfolder": "."
           },
           {
@@ -886,8 +881,8 @@ const GALLERY_DATA = {
             "subfolder": "."
           },
           {
-            "filename": "63.jpeg",
-            "path": "malai/1.wedding malai/63.jpeg",
+            "filename": "63.png",
+            "path": "malai/1.wedding malai/63.png",
             "subfolder": "."
           },
           {
@@ -936,11 +931,6 @@ const GALLERY_DATA = {
             "subfolder": "."
           },
           {
-            "filename": "73.jpeg",
-            "path": "malai/1.wedding malai/73.jpeg",
-            "subfolder": "."
-          },
-          {
             "filename": "74.jpeg",
             "path": "malai/1.wedding malai/74.jpeg",
             "subfolder": "."
@@ -948,16 +938,6 @@ const GALLERY_DATA = {
           {
             "filename": "75.jpeg",
             "path": "malai/1.wedding malai/75.jpeg",
-            "subfolder": "."
-          },
-          {
-            "filename": "76.jpeg",
-            "path": "malai/1.wedding malai/76.jpeg",
-            "subfolder": "."
-          },
-          {
-            "filename": "77.jpeg",
-            "path": "malai/1.wedding malai/77.jpeg",
             "subfolder": "."
           },
           {
@@ -978,11 +958,6 @@ const GALLERY_DATA = {
           {
             "filename": "80.jpeg",
             "path": "malai/1.wedding malai/80.jpeg",
-            "subfolder": "."
-          },
-          {
-            "filename": "81.jpeg",
-            "path": "malai/1.wedding malai/81.jpeg",
             "subfolder": "."
           },
           {
@@ -1026,7 +1001,7 @@ const GALLERY_DATA = {
             "subfolder": "."
           }
         ],
-        "count": 54
+        "count": 50
       },
       {
         "name": "Vaasakal Malai",
@@ -1043,8 +1018,8 @@ const GALLERY_DATA = {
             "subfolder": "."
           },
           {
-            "filename": "11.jpg",
-            "path": "malai/2.vaasakal malai/11.jpg",
+            "filename": "11.png",
+            "path": "malai/2.vaasakal malai/11.png",
             "subfolder": "."
           },
           {
@@ -1158,13 +1133,13 @@ const GALLERY_DATA = {
             "subfolder": "."
           },
           {
-            "filename": "8.jpg",
-            "path": "malai/2.vaasakal malai/8.jpg",
+            "filename": "8.png",
+            "path": "malai/2.vaasakal malai/8.png",
             "subfolder": "."
           },
           {
-            "filename": "9.jpg",
-            "path": "malai/2.vaasakal malai/9.jpg",
+            "filename": "9.png",
+            "path": "malai/2.vaasakal malai/9.png",
             "subfolder": "."
           }
         ],

@@ -112,6 +112,17 @@ img { max-width: 100%; display: block; }
   max-width: 800px; padding: 0 24px;
   animation: fadeInUp 1s ease-out;
 }
+.hero-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--clr-gold);
+  box-shadow: 0 4px 20px rgba(201, 168, 76, 0.4);
+  margin: 0 auto 20px;
+  display: block;
+  animation: fadeInUp 1s ease-out 0.2s both;
+}
 .hero-badge {
   display: inline-block; padding: 8px 24px; border-radius: 50px;
   border: 1px solid var(--clr-gold); color: var(--clr-gold);
