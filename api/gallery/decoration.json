@@ -1,367 +1,1275 @@
 {
   "name": "Decorations",
   "description": "Stunning floral decorations for events & celebrations",
+  "noun": "decoration",
   "subcategories": [
     {
-      "name": "Stage Decoration",
+      "name": "Wedding Stage Decoration",
       "folder": "1.stage decoration",
+      "slug": "stage",
       "images": [
         {
           "filename": "1.jpeg",
           "path": "decoration/1.stage decoration/1.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-1",
+          "alt": "Wedding stage flower decoration design ST-1 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1078,
+          "h": 534,
+          "color": "#835d58",
+          "thumb": "static/img/gallery/decoration/stage/1-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/1-jpeg-lg.webp"
         },
         {
-          "filename": "10.jpeg",
-          "path": "decoration/1.stage decoration/10.jpeg",
-          "subfolder": "."
+          "filename": "1a1.jpg",
+          "path": "decoration/1.stage decoration/1a1.jpg",
+          "subfolder": ".",
+          "title": "Marigold & Rose Entrance Arches",
+          "ref": "ST-1A1",
+          "alt": "Marigold & Rose Entrance Arches - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "arch"
+          ],
+          "w": 600,
+          "h": 400,
+          "color": "#8d8481",
+          "thumb": "static/img/gallery/decoration/stage/1a1-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/1a1-jpg-sm.webp"
         },
         {
-          "filename": "11.jpeg",
-          "path": "decoration/1.stage decoration/11.jpeg",
-          "subfolder": "."
+          "filename": "1a2.jpg",
+          "path": "decoration/1.stage decoration/1a2.jpg",
+          "subfolder": ".",
+          "title": "Pink Floral Ring Entrance",
+          "ref": "ST-1A2",
+          "alt": "Pink Floral Ring Entrance - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "arch"
+          ],
+          "w": 1280,
+          "h": 720,
+          "color": "#865a50",
+          "thumb": "static/img/gallery/decoration/stage/1a2-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/1a2-jpg-lg.webp"
         },
         {
-          "filename": "12.jpeg",
-          "path": "decoration/1.stage decoration/12.jpeg",
-          "subfolder": "."
+          "filename": "1a3.avif",
+          "path": "decoration/1.stage decoration/1a3.avif",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-1A3",
+          "alt": "Wedding stage flower decoration design ST-1A3 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 705,
+          "color": "#a45853",
+          "thumb": "static/img/gallery/decoration/stage/1a3-avif-sm.webp",
+          "large": "static/img/gallery/decoration/stage/1a3-avif-lg.webp"
         },
         {
-          "filename": "13.jpeg",
-          "path": "decoration/1.stage decoration/13.jpeg",
-          "subfolder": "."
+          "filename": "1a4.jpg",
+          "path": "decoration/1.stage decoration/1a4.jpg",
+          "subfolder": ".",
+          "title": "Rose Arch Pathway",
+          "ref": "ST-1A4",
+          "alt": "Rose Arch Pathway - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "arch"
+          ],
+          "w": 1080,
+          "h": 1350,
+          "color": "#ae8d89",
+          "thumb": "static/img/gallery/decoration/stage/1a4-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/1a4-jpg-lg.webp"
         },
         {
-          "filename": "14.jpeg",
-          "path": "decoration/1.stage decoration/14.jpeg",
-          "subfolder": "."
+          "filename": "1a.jpg",
+          "path": "decoration/1.stage decoration/1a.jpg",
+          "subfolder": ".",
+          "title": "White Blossom Floral Tunnel",
+          "ref": "ST-1A",
+          "alt": "White Blossom Floral Tunnel - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "arch"
+          ],
+          "w": 1155,
+          "h": 768,
+          "color": "#776a6d",
+          "thumb": "static/img/gallery/decoration/stage/1a-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/1a-jpg-lg.webp"
         },
         {
-          "filename": "15.jpeg",
-          "path": "decoration/1.stage decoration/15.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "16.jpeg",
-          "path": "decoration/1.stage decoration/16.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "17a.jpeg",
-          "path": "decoration/1.stage decoration/17a.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "18.jpeg",
-          "path": "decoration/1.stage decoration/18.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "19.jpeg",
-          "path": "decoration/1.stage decoration/19.jpeg",
-          "subfolder": "."
+          "filename": "1aa.jpg",
+          "path": "decoration/1.stage decoration/1aa.jpg",
+          "subfolder": ".",
+          "title": "Pastel Floral Arch Walkway",
+          "ref": "ST-1AA",
+          "alt": "Pastel Floral Arch Walkway - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "arch"
+          ],
+          "w": 960,
+          "h": 640,
+          "color": "#aa9b9d",
+          "thumb": "static/img/gallery/decoration/stage/1aa-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/1aa-jpg-lg.webp"
         },
         {
           "filename": "2.jpeg",
           "path": "decoration/1.stage decoration/2.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "20a.jpeg",
-          "path": "decoration/1.stage decoration/20a.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "21.jpeg",
-          "path": "decoration/1.stage decoration/21.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "22a.jpeg",
-          "path": "decoration/1.stage decoration/22a.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "23.jpeg",
-          "path": "decoration/1.stage decoration/23.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "24a.jpeg",
-          "path": "decoration/1.stage decoration/24a.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "26a.jpeg",
-          "path": "decoration/1.stage decoration/26a.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "27a.jpeg",
-          "path": "decoration/1.stage decoration/27a.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "28.jpeg",
-          "path": "decoration/1.stage decoration/28.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "29a.jpeg",
-          "path": "decoration/1.stage decoration/29a.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-2",
+          "alt": "Wedding stage flower decoration design ST-2 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 687,
+          "h": 418,
+          "color": "#897f6b",
+          "thumb": "static/img/gallery/decoration/stage/2-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/2-jpeg-lg.webp"
         },
         {
           "filename": "3.jpeg",
           "path": "decoration/1.stage decoration/3.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "30.jpeg",
-          "path": "decoration/1.stage decoration/30.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "31.jpeg",
-          "path": "decoration/1.stage decoration/31.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "32.jpeg",
-          "path": "decoration/1.stage decoration/32.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "33.jpeg",
-          "path": "decoration/1.stage decoration/33.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "34a.jpeg",
-          "path": "decoration/1.stage decoration/34a.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "35.jpeg",
-          "path": "decoration/1.stage decoration/35.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "36.jpeg",
-          "path": "decoration/1.stage decoration/36.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "37.jpeg",
-          "path": "decoration/1.stage decoration/37.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "39.jpeg",
-          "path": "decoration/1.stage decoration/39.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-3",
+          "alt": "Wedding stage flower decoration design ST-3 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 679,
+          "color": "#67513a",
+          "thumb": "static/img/gallery/decoration/stage/3-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/3-jpeg-lg.webp"
         },
         {
           "filename": "4.jpeg",
           "path": "decoration/1.stage decoration/4.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "40.jpeg",
-          "path": "decoration/1.stage decoration/40.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "41.jpeg",
-          "path": "decoration/1.stage decoration/41.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "42.jpeg",
-          "path": "decoration/1.stage decoration/42.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "43.jpeg",
-          "path": "decoration/1.stage decoration/43.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "44.heic",
-          "path": "decoration/1.stage decoration/44.heic",
-          "subfolder": "."
-        },
-        {
-          "filename": "45.heic",
-          "path": "decoration/1.stage decoration/45.heic",
-          "subfolder": "."
-        },
-        {
-          "filename": "46.heic",
-          "path": "decoration/1.stage decoration/46.heic",
-          "subfolder": "."
-        },
-        {
-          "filename": "47.heic",
-          "path": "decoration/1.stage decoration/47.heic",
-          "subfolder": "."
-        },
-        {
-          "filename": "48.jpg",
-          "path": "decoration/1.stage decoration/48.jpg",
-          "subfolder": "."
-        },
-        {
-          "filename": "49.jpeg",
-          "path": "decoration/1.stage decoration/49.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-4",
+          "alt": "Wedding stage flower decoration design ST-4 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 603,
+          "h": 299,
+          "color": "#6f6a5b",
+          "thumb": "static/img/gallery/decoration/stage/4-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/4-jpeg-lg.webp"
         },
         {
           "filename": "5.jpeg",
           "path": "decoration/1.stage decoration/5.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "50.jpg",
-          "path": "decoration/1.stage decoration/50.jpg",
-          "subfolder": "."
-        },
-        {
-          "filename": "51.webp",
-          "path": "decoration/1.stage decoration/51.webp",
-          "subfolder": "."
-        },
-        {
-          "filename": "53.jpeg",
-          "path": "decoration/1.stage decoration/53.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "54.webp",
-          "path": "decoration/1.stage decoration/54.webp",
-          "subfolder": "."
-        },
-        {
-          "filename": "55.webp",
-          "path": "decoration/1.stage decoration/55.webp",
-          "subfolder": "."
-        },
-        {
-          "filename": "56.webp",
-          "path": "decoration/1.stage decoration/56.webp",
-          "subfolder": "."
-        },
-        {
-          "filename": "58.webp",
-          "path": "decoration/1.stage decoration/58.webp",
-          "subfolder": "."
-        },
-        {
-          "filename": "59.webp",
-          "path": "decoration/1.stage decoration/59.webp",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-5",
+          "alt": "Wedding stage flower decoration design ST-5 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 720,
+          "h": 540,
+          "color": "#726546",
+          "thumb": "static/img/gallery/decoration/stage/5-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/5-jpeg-lg.webp"
         },
         {
           "filename": "6.jpeg",
           "path": "decoration/1.stage decoration/6.jpeg",
-          "subfolder": "."
-        },
-        {
-          "filename": "60.webp",
-          "path": "decoration/1.stage decoration/60.webp",
-          "subfolder": "."
-        },
-        {
-          "filename": "61.jpg",
-          "path": "decoration/1.stage decoration/61.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-6",
+          "alt": "Wedding stage flower decoration design ST-6 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 486,
+          "color": "#855370",
+          "thumb": "static/img/gallery/decoration/stage/6-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/6-jpeg-lg.webp"
         },
         {
           "filename": "7.jpeg",
           "path": "decoration/1.stage decoration/7.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-7",
+          "alt": "Wedding stage flower decoration design ST-7 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1032,
+          "h": 477,
+          "color": "#6f5d68",
+          "thumb": "static/img/gallery/decoration/stage/7-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/7-jpeg-lg.webp"
         },
         {
           "filename": "8.jpeg",
           "path": "decoration/1.stage decoration/8.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-8",
+          "alt": "Wedding stage flower decoration design ST-8 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1066,
+          "h": 664,
+          "color": "#745b4d",
+          "thumb": "static/img/gallery/decoration/stage/8-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/8-jpeg-lg.webp"
         },
         {
           "filename": "9.jpeg",
           "path": "decoration/1.stage decoration/9.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-9",
+          "alt": "Wedding stage flower decoration design ST-9 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 854,
+          "h": 454,
+          "color": "#707f8d",
+          "thumb": "static/img/gallery/decoration/stage/9-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/9-jpeg-lg.webp"
         },
         {
-          "filename": "1a.jpg",
-          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a.jpg",
-          "subfolder": "MAIN GATE decoration"
+          "filename": "10.jpeg",
+          "path": "decoration/1.stage decoration/10.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-10",
+          "alt": "Wedding stage flower decoration design ST-10 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 960,
+          "h": 720,
+          "color": "#938767",
+          "thumb": "static/img/gallery/decoration/stage/10-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/10-jpeg-lg.webp"
         },
         {
-          "filename": "1a1.jpg",
-          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a1.jpg",
-          "subfolder": "MAIN GATE decoration"
+          "filename": "11.jpeg",
+          "path": "decoration/1.stage decoration/11.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-11",
+          "alt": "Wedding stage flower decoration design ST-11 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 887,
+          "h": 681,
+          "color": "#78695e",
+          "thumb": "static/img/gallery/decoration/stage/11-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/11-jpeg-lg.webp"
         },
         {
-          "filename": "1a2.jpg",
-          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a2.jpg",
-          "subfolder": "MAIN GATE decoration"
+          "filename": "12.jpeg",
+          "path": "decoration/1.stage decoration/12.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-12",
+          "alt": "Wedding stage flower decoration design ST-12 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 650,
+          "color": "#8b7757",
+          "thumb": "static/img/gallery/decoration/stage/12-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/12-jpeg-lg.webp"
         },
         {
-          "filename": "1a3.avif",
-          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a3.avif",
-          "subfolder": "MAIN GATE decoration"
+          "filename": "13.jpeg",
+          "path": "decoration/1.stage decoration/13.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-13",
+          "alt": "Wedding stage flower decoration design ST-13 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 608,
+          "color": "#187854",
+          "thumb": "static/img/gallery/decoration/stage/13-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/13-jpeg-lg.webp"
         },
         {
-          "filename": "1a4.jpg",
-          "path": "decoration/1.stage decoration/MAIN GATE decoration/1a4.jpg",
-          "subfolder": "MAIN GATE decoration"
+          "filename": "14.jpeg",
+          "path": "decoration/1.stage decoration/14.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-14",
+          "alt": "Wedding stage flower decoration design ST-14 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1280,
+          "h": 600,
+          "color": "#4a3e33",
+          "thumb": "static/img/gallery/decoration/stage/14-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/14-jpeg-lg.webp"
         },
         {
-          "filename": "1aa.jpg",
-          "path": "decoration/1.stage decoration/MAIN GATE decoration/1aa.jpg",
-          "subfolder": "MAIN GATE decoration"
+          "filename": "15.jpeg",
+          "path": "decoration/1.stage decoration/15.jpeg",
+          "subfolder": ".",
+          "title": "Floral Ring Reception Stage",
+          "ref": "ST-15",
+          "alt": "Floral Ring Reception Stage - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1024,
+          "h": 683,
+          "color": "#a78e7c",
+          "thumb": "static/img/gallery/decoration/stage/15-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/15-jpeg-lg.webp"
+        },
+        {
+          "filename": "16.jpeg",
+          "path": "decoration/1.stage decoration/16.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-16",
+          "alt": "Wedding stage flower decoration design ST-16 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 886,
+          "h": 660,
+          "color": "#a16963",
+          "thumb": "static/img/gallery/decoration/stage/16-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/16-jpeg-lg.webp"
+        },
+        {
+          "filename": "17.png",
+          "path": "decoration/1.stage decoration/17.png",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-17",
+          "alt": "Wedding stage flower decoration design ST-17 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1537,
+          "h": 1023,
+          "color": "#546b15",
+          "thumb": "static/img/gallery/decoration/stage/17-png-sm.webp",
+          "large": "static/img/gallery/decoration/stage/17-png-lg.webp"
+        },
+        {
+          "filename": "18.jpeg",
+          "path": "decoration/1.stage decoration/18.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-18",
+          "alt": "Wedding stage flower decoration design ST-18 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 991,
+          "h": 576,
+          "color": "#9a686a",
+          "thumb": "static/img/gallery/decoration/stage/18-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/18-jpeg-lg.webp"
+        },
+        {
+          "filename": "19.jpeg",
+          "path": "decoration/1.stage decoration/19.jpeg",
+          "subfolder": ".",
+          "title": "Candlelit Floral Ring Stage",
+          "ref": "ST-19",
+          "alt": "Candlelit Floral Ring Stage - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1024,
+          "h": 1024,
+          "color": "#6a635e",
+          "thumb": "static/img/gallery/decoration/stage/19-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/19-jpeg-lg.webp"
+        },
+        {
+          "filename": "20a.jpeg",
+          "path": "decoration/1.stage decoration/20a.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-20A",
+          "alt": "Wedding stage flower decoration design ST-20A by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1280,
+          "h": 576,
+          "color": "#766d6a",
+          "thumb": "static/img/gallery/decoration/stage/20a-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/20a-jpeg-lg.webp"
+        },
+        {
+          "filename": "21.jpeg",
+          "path": "decoration/1.stage decoration/21.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-21",
+          "alt": "Wedding stage flower decoration design ST-21 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 576,
+          "h": 1115,
+          "color": "#845150",
+          "thumb": "static/img/gallery/decoration/stage/21-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/21-jpeg-sm.webp"
+        },
+        {
+          "filename": "22a.jpeg",
+          "path": "decoration/1.stage decoration/22a.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-22A",
+          "alt": "Wedding stage flower decoration design ST-22A by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 810,
+          "color": "#3f606e",
+          "thumb": "static/img/gallery/decoration/stage/22a-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/22a-jpeg-lg.webp"
+        },
+        {
+          "filename": "23.jpeg",
+          "path": "decoration/1.stage decoration/23.jpeg",
+          "subfolder": ".",
+          "title": "Balloon & Floral Backdrop",
+          "ref": "ST-23",
+          "alt": "Balloon & Floral Backdrop - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "balloon"
+          ],
+          "w": 720,
+          "h": 810,
+          "color": "#7f825d",
+          "thumb": "static/img/gallery/decoration/stage/23-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/23-jpeg-lg.webp"
+        },
+        {
+          "filename": "24a.jpeg",
+          "path": "decoration/1.stage decoration/24a.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-24A",
+          "alt": "Wedding stage flower decoration design ST-24A by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1599,
+          "h": 720,
+          "color": "#9d8878",
+          "thumb": "static/img/gallery/decoration/stage/24a-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/24a-jpeg-lg.webp"
+        },
+        {
+          "filename": "26a.jpeg",
+          "path": "decoration/1.stage decoration/26a.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-26A",
+          "alt": "Wedding stage flower decoration design ST-26A by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1280,
+          "h": 576,
+          "color": "#858d80",
+          "thumb": "static/img/gallery/decoration/stage/26a-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/26a-jpeg-lg.webp"
+        },
+        {
+          "filename": "27a.jpeg",
+          "path": "decoration/1.stage decoration/27a.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-27A",
+          "alt": "Wedding stage flower decoration design ST-27A by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1280,
+          "h": 576,
+          "color": "#696368",
+          "thumb": "static/img/gallery/decoration/stage/27a-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/27a-jpeg-lg.webp"
+        },
+        {
+          "filename": "29a.jpeg",
+          "path": "decoration/1.stage decoration/29a.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-29A",
+          "alt": "Wedding stage flower decoration design ST-29A by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1280,
+          "h": 1280,
+          "color": "#706c7e",
+          "thumb": "static/img/gallery/decoration/stage/29a-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/29a-jpeg-lg.webp"
+        },
+        {
+          "filename": "30.jpeg",
+          "path": "decoration/1.stage decoration/30.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-30",
+          "alt": "Wedding stage flower decoration design ST-30 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1077,
+          "h": 1077,
+          "color": "#94718d",
+          "thumb": "static/img/gallery/decoration/stage/30-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/30-jpeg-lg.webp"
+        },
+        {
+          "filename": "31.jpeg",
+          "path": "decoration/1.stage decoration/31.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-31",
+          "alt": "Wedding stage flower decoration design ST-31 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 810,
+          "color": "#4d4c32",
+          "thumb": "static/img/gallery/decoration/stage/31-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/31-jpeg-lg.webp"
+        },
+        {
+          "filename": "32.jpeg",
+          "path": "decoration/1.stage decoration/32.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-32",
+          "alt": "Wedding stage flower decoration design ST-32 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 640,
+          "h": 1421,
+          "color": "#65524c",
+          "thumb": "static/img/gallery/decoration/stage/32-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/32-jpeg-lg.webp"
+        },
+        {
+          "filename": "33.jpeg",
+          "path": "decoration/1.stage decoration/33.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-33",
+          "alt": "Wedding stage flower decoration design ST-33 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 640,
+          "h": 1421,
+          "color": "#6a5852",
+          "thumb": "static/img/gallery/decoration/stage/33-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/33-jpeg-lg.webp"
+        },
+        {
+          "filename": "34a.jpeg",
+          "path": "decoration/1.stage decoration/34a.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-34A",
+          "alt": "Wedding stage flower decoration design ST-34A by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1280,
+          "h": 576,
+          "color": "#746a5c",
+          "thumb": "static/img/gallery/decoration/stage/34a-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/34a-jpeg-lg.webp"
+        },
+        {
+          "filename": "35.jpeg",
+          "path": "decoration/1.stage decoration/35.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-35",
+          "alt": "Wedding stage flower decoration design ST-35 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1200,
+          "h": 1600,
+          "color": "#907462",
+          "thumb": "static/img/gallery/decoration/stage/35-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/35-jpeg-lg.webp"
+        },
+        {
+          "filename": "36.jpeg",
+          "path": "decoration/1.stage decoration/36.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-36",
+          "alt": "Wedding stage flower decoration design ST-36 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1600,
+          "h": 1200,
+          "color": "#95877a",
+          "thumb": "static/img/gallery/decoration/stage/36-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/36-jpeg-lg.webp"
+        },
+        {
+          "filename": "37.jpeg",
+          "path": "decoration/1.stage decoration/37.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-37",
+          "alt": "Wedding stage flower decoration design ST-37 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1200,
+          "h": 1600,
+          "color": "#8f7a63",
+          "thumb": "static/img/gallery/decoration/stage/37-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/37-jpeg-lg.webp"
+        },
+        {
+          "filename": "39.jpeg",
+          "path": "decoration/1.stage decoration/39.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-39",
+          "alt": "Wedding stage flower decoration design ST-39 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1280,
+          "h": 576,
+          "color": "#6a7f4f",
+          "thumb": "static/img/gallery/decoration/stage/39-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/39-jpeg-lg.webp"
+        },
+        {
+          "filename": "40.jpeg",
+          "path": "decoration/1.stage decoration/40.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-40",
+          "alt": "Wedding stage flower decoration design ST-40 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1024,
+          "h": 1024,
+          "color": "#6a635e",
+          "thumb": "static/img/gallery/decoration/stage/40-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/40-jpeg-lg.webp"
+        },
+        {
+          "filename": "41.jpeg",
+          "path": "decoration/1.stage decoration/41.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-41",
+          "alt": "Wedding stage flower decoration design ST-41 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1024,
+          "h": 683,
+          "color": "#a78e7c",
+          "thumb": "static/img/gallery/decoration/stage/41-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/41-jpeg-lg.webp"
+        },
+        {
+          "filename": "42.jpeg",
+          "path": "decoration/1.stage decoration/42.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-42",
+          "alt": "Wedding stage flower decoration design ST-42 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 886,
+          "h": 660,
+          "color": "#a16963",
+          "thumb": "static/img/gallery/decoration/stage/42-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/42-jpeg-lg.webp"
+        },
+        {
+          "filename": "43.jpeg",
+          "path": "decoration/1.stage decoration/43.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-43",
+          "alt": "Wedding stage flower decoration design ST-43 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 991,
+          "h": 576,
+          "color": "#9a686a",
+          "thumb": "static/img/gallery/decoration/stage/43-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/43-jpeg-lg.webp"
+        },
+        {
+          "filename": "44.heic",
+          "path": "decoration/1.stage decoration/44.heic",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-44",
+          "alt": "Wedding stage flower decoration design ST-44 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 720,
+          "color": "#897c6a",
+          "thumb": "static/img/gallery/decoration/stage/44-heic-sm.webp",
+          "large": "static/img/gallery/decoration/stage/44-heic-lg.webp"
+        },
+        {
+          "filename": "45.heic",
+          "path": "decoration/1.stage decoration/45.heic",
+          "subfolder": ".",
+          "title": "White Floral Arch",
+          "ref": "ST-45",
+          "alt": "White Floral Arch - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "arch"
+          ],
+          "w": 1080,
+          "h": 720,
+          "color": "#978c79",
+          "thumb": "static/img/gallery/decoration/stage/45-heic-sm.webp",
+          "large": "static/img/gallery/decoration/stage/45-heic-lg.webp"
+        },
+        {
+          "filename": "46.heic",
+          "path": "decoration/1.stage decoration/46.heic",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-46",
+          "alt": "Wedding stage flower decoration design ST-46 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1079,
+          "h": 789,
+          "color": "#97a099",
+          "thumb": "static/img/gallery/decoration/stage/46-heic-sm.webp",
+          "large": "static/img/gallery/decoration/stage/46-heic-lg.webp"
+        },
+        {
+          "filename": "47.heic",
+          "path": "decoration/1.stage decoration/47.heic",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-47",
+          "alt": "Wedding stage flower decoration design ST-47 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 810,
+          "color": "#ca7246",
+          "thumb": "static/img/gallery/decoration/stage/47-heic-sm.webp",
+          "large": "static/img/gallery/decoration/stage/47-heic-lg.webp"
+        },
+        {
+          "filename": "48.jpg",
+          "path": "decoration/1.stage decoration/48.jpg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-48",
+          "alt": "Wedding stage flower decoration design ST-48 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 800,
+          "h": 800,
+          "color": "#b4a5a9",
+          "thumb": "static/img/gallery/decoration/stage/48-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/48-jpg-lg.webp"
+        },
+        {
+          "filename": "49.jpeg",
+          "path": "decoration/1.stage decoration/49.jpeg",
+          "subfolder": ".",
+          "title": "Balloon Arch Stage",
+          "ref": "ST-49",
+          "alt": "Balloon Arch Stage - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage",
+            "balloon"
+          ],
+          "w": 1080,
+          "h": 1080,
+          "color": "#849052",
+          "thumb": "static/img/gallery/decoration/stage/49-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/49-jpeg-lg.webp"
+        },
+        {
+          "filename": "50.jpg",
+          "path": "decoration/1.stage decoration/50.jpg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-50",
+          "alt": "Wedding stage flower decoration design ST-50 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 770,
+          "color": "#9d9085",
+          "thumb": "static/img/gallery/decoration/stage/50-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/50-jpg-lg.webp"
+        },
+        {
+          "filename": "51.webp",
+          "path": "decoration/1.stage decoration/51.webp",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-51",
+          "alt": "Wedding stage flower decoration design ST-51 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1200,
+          "h": 700,
+          "color": "#c8cbc1",
+          "thumb": "static/img/gallery/decoration/stage/51-webp-sm.webp",
+          "large": "static/img/gallery/decoration/stage/51-webp-lg.webp"
+        },
+        {
+          "filename": "53.jpeg",
+          "path": "decoration/1.stage decoration/53.jpeg",
+          "subfolder": ".",
+          "title": "Traditional Kalyana Mandapam Decoration",
+          "ref": "ST-53",
+          "alt": "Traditional Kalyana Mandapam Decoration - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1080,
+          "h": 720,
+          "color": "#bf9a5f",
+          "thumb": "static/img/gallery/decoration/stage/53-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/53-jpeg-lg.webp"
+        },
+        {
+          "filename": "54.webp",
+          "path": "decoration/1.stage decoration/54.webp",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-54",
+          "alt": "Wedding stage flower decoration design ST-54 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1040,
+          "h": 480,
+          "color": "#736e6a",
+          "thumb": "static/img/gallery/decoration/stage/54-webp-sm.webp",
+          "large": "static/img/gallery/decoration/stage/54-webp-lg.webp"
+        },
+        {
+          "filename": "55.webp",
+          "path": "decoration/1.stage decoration/55.webp",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-55",
+          "alt": "Wedding stage flower decoration design ST-55 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1040,
+          "h": 480,
+          "color": "#7c7c74",
+          "thumb": "static/img/gallery/decoration/stage/55-webp-sm.webp",
+          "large": "static/img/gallery/decoration/stage/55-webp-lg.webp"
+        },
+        {
+          "filename": "56.jpg",
+          "path": "decoration/1.stage decoration/56.jpg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-56",
+          "alt": "Wedding stage flower decoration design ST-56 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1040,
+          "h": 325,
+          "color": "#966951",
+          "thumb": "static/img/gallery/decoration/stage/56-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/56-jpg-lg.webp"
+        },
+        {
+          "filename": "58.webp",
+          "path": "decoration/1.stage decoration/58.webp",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-58",
+          "alt": "Wedding stage flower decoration design ST-58 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1040,
+          "h": 480,
+          "color": "#876a47",
+          "thumb": "static/img/gallery/decoration/stage/58-webp-sm.webp",
+          "large": "static/img/gallery/decoration/stage/58-webp-lg.webp"
+        },
+        {
+          "filename": "59.webp",
+          "path": "decoration/1.stage decoration/59.webp",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-59",
+          "alt": "Wedding stage flower decoration design ST-59 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1040,
+          "h": 480,
+          "color": "#795a4e",
+          "thumb": "static/img/gallery/decoration/stage/59-webp-sm.webp",
+          "large": "static/img/gallery/decoration/stage/59-webp-lg.webp"
+        },
+        {
+          "filename": "60.webp",
+          "path": "decoration/1.stage decoration/60.webp",
+          "subfolder": ".",
+          "title": "Flower Rangoli (Pookolam)",
+          "ref": "ST-60",
+          "alt": "Flower Rangoli (Pookolam) - wedding stage flower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 1040,
+          "h": 480,
+          "color": "#bf8a64",
+          "thumb": "static/img/gallery/decoration/stage/60-webp-sm.webp",
+          "large": "static/img/gallery/decoration/stage/60-webp-lg.webp"
+        },
+        {
+          "filename": "61.jpg",
+          "path": "decoration/1.stage decoration/61.jpg",
+          "subfolder": ".",
+          "title": "Wedding Stage Decoration",
+          "ref": "ST-61",
+          "alt": "Wedding stage flower decoration design ST-61 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Stage Decoration",
+          "filters": [
+            "stage"
+          ],
+          "w": 894,
+          "h": 595,
+          "color": "#e1a696",
+          "thumb": "static/img/gallery/decoration/stage/61-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/stage/61-jpg-lg.webp"
         }
       ],
-      "count": 63
+      "count": 62
     },
     {
-      "name": "Baby Shower Decoration",
+      "name": "Seemantham & Baby Shower",
       "folder": "2.Baby Shower Decoration",
+      "slug": "baby-shower",
       "images": [
         {
           "filename": "1.jpg",
           "path": "decoration/2.Baby Shower Decoration/1.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Seemantham & Baby Shower",
+          "ref": "BS-1",
+          "alt": "Seemantham and baby shower decoration design BS-1 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Seemantham & Baby Shower",
+          "filters": [
+            "baby-shower",
+            "balloon"
+          ],
+          "w": 600,
+          "h": 600,
+          "color": "#c2afb4",
+          "thumb": "static/img/gallery/decoration/baby-shower/1-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/baby-shower/1-jpg-sm.webp"
         },
         {
           "filename": "2.jpg",
           "path": "decoration/2.Baby Shower Decoration/2.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Seemantham & Baby Shower",
+          "ref": "BS-2",
+          "alt": "Seemantham and baby shower decoration design BS-2 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Seemantham & Baby Shower",
+          "filters": [
+            "baby-shower",
+            "balloon"
+          ],
+          "w": 1000,
+          "h": 1000,
+          "color": "#d2c3af",
+          "thumb": "static/img/gallery/decoration/baby-shower/2-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/baby-shower/2-jpg-lg.webp"
         },
         {
           "filename": "3.jpg",
           "path": "decoration/2.Baby Shower Decoration/3.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Seemantham & Baby Shower",
+          "ref": "BS-3",
+          "alt": "Seemantham and baby shower decoration design BS-3 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Seemantham & Baby Shower",
+          "filters": [
+            "baby-shower",
+            "balloon"
+          ],
+          "w": 600,
+          "h": 400,
+          "color": "#d8cfc6",
+          "thumb": "static/img/gallery/decoration/baby-shower/3-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/baby-shower/3-jpg-sm.webp"
         },
         {
           "filename": "4.jpg",
           "path": "decoration/2.Baby Shower Decoration/4.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Marigold Seemantham Backdrop",
+          "ref": "BS-4",
+          "alt": "Marigold Seemantham Backdrop - seemantham and baby shower decoration by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Seemantham & Baby Shower",
+          "filters": [
+            "baby-shower"
+          ],
+          "w": 1000,
+          "h": 1333,
+          "color": "#a28f51",
+          "thumb": "static/img/gallery/decoration/baby-shower/4-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/baby-shower/4-jpg-lg.webp"
         },
         {
           "filename": "5.jpg",
           "path": "decoration/2.Baby Shower Decoration/5.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Seemantham & Baby Shower",
+          "ref": "BS-5",
+          "alt": "Seemantham and baby shower decoration design BS-5 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Seemantham & Baby Shower",
+          "filters": [
+            "baby-shower",
+            "balloon"
+          ],
+          "w": 1200,
+          "h": 800,
+          "color": "#7b7766",
+          "thumb": "static/img/gallery/decoration/baby-shower/5-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/baby-shower/5-jpg-lg.webp"
         },
         {
           "filename": "6.jpg",
           "path": "decoration/2.Baby Shower Decoration/6.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Seemantham & Baby Shower",
+          "ref": "BS-6",
+          "alt": "Seemantham and baby shower decoration design BS-6 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Seemantham & Baby Shower",
+          "filters": [
+            "baby-shower"
+          ],
+          "w": 1600,
+          "h": 1084,
+          "color": "#9a7b41",
+          "thumb": "static/img/gallery/decoration/baby-shower/6-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/baby-shower/6-jpg-lg.webp"
         },
         {
           "filename": "7.jpg",
           "path": "decoration/2.Baby Shower Decoration/7.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Seemantham & Baby Shower",
+          "ref": "BS-7",
+          "alt": "Seemantham and baby shower decoration design BS-7 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Seemantham & Baby Shower",
+          "filters": [
+            "baby-shower",
+            "balloon"
+          ],
+          "w": 1000,
+          "h": 1000,
+          "color": "#918262",
+          "thumb": "static/img/gallery/decoration/baby-shower/7-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/baby-shower/7-jpg-lg.webp"
         }
       ],
       "count": 7
@@ -369,83 +1277,267 @@
     {
       "name": "Home Decoration",
       "folder": "3.Home Decoration",
+      "slug": "home",
       "images": [
         {
           "filename": "1 (1).jpg",
           "path": "decoration/3.Home Decoration/1 (1).jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Home Decoration",
+          "ref": "HD-1-1",
+          "alt": "Home flower decoration design HD-1-1 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Home Decoration",
+          "filters": [
+            "home"
+          ],
+          "w": 800,
+          "h": 479,
+          "color": "#8e7560",
+          "thumb": "static/img/gallery/decoration/home/1-1-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/home/1-1-jpg-lg.webp"
         },
         {
           "filename": "38.jpeg",
           "path": "decoration/3.Home Decoration/38.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Home Decoration",
+          "ref": "HD-38",
+          "alt": "Home flower decoration design HD-38 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Home Decoration",
+          "filters": [
+            "home"
+          ],
+          "w": 640,
+          "h": 1421,
+          "color": "#786057",
+          "thumb": "static/img/gallery/decoration/home/38-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/home/38-jpeg-lg.webp"
         }
       ],
       "count": 2
     },
     {
-      "name": "Vehicle Flower Decoration",
+      "name": "Wedding Car Decoration",
       "folder": "4.Vehicle Flower Decoration",
+      "slug": "car",
       "images": [
         {
           "filename": "1.jpg",
           "path": "decoration/4.Vehicle Flower Decoration/1.jpg",
-          "subfolder": "."
-        },
-        {
-          "filename": "10.jpg",
-          "path": "decoration/4.Vehicle Flower Decoration/10.jpg",
-          "subfolder": "."
-        },
-        {
-          "filename": "11.jpg",
-          "path": "decoration/4.Vehicle Flower Decoration/11.jpg",
-          "subfolder": "."
-        },
-        {
-          "filename": "12.jpeg",
-          "path": "decoration/4.Vehicle Flower Decoration/12.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-1",
+          "alt": "Wedding car flower decoration design CR-1 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 225,
+          "h": 225,
+          "color": "#63615c",
+          "thumb": "static/img/gallery/decoration/car/1-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/1-jpg-sm.webp"
         },
         {
           "filename": "2.jpg",
           "path": "decoration/4.Vehicle Flower Decoration/2.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-2",
+          "alt": "Wedding car flower decoration design CR-2 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 956,
+          "h": 718,
+          "color": "#908c8f",
+          "thumb": "static/img/gallery/decoration/car/2-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/2-jpg-lg.webp"
         },
         {
           "filename": "3.jpg",
           "path": "decoration/4.Vehicle Flower Decoration/3.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-3",
+          "alt": "Wedding car flower decoration design CR-3 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 194,
+          "h": 260,
+          "color": "#866478",
+          "thumb": "static/img/gallery/decoration/car/3-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/3-jpg-sm.webp"
         },
         {
           "filename": "4.avif",
           "path": "decoration/4.Vehicle Flower Decoration/4.avif",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-4",
+          "alt": "Wedding car flower decoration design CR-4 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 740,
+          "h": 746,
+          "color": "#514458",
+          "thumb": "static/img/gallery/decoration/car/4-avif-sm.webp",
+          "large": "static/img/gallery/decoration/car/4-avif-lg.webp"
         },
         {
           "filename": "5.jpg",
           "path": "decoration/4.Vehicle Flower Decoration/5.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-5",
+          "alt": "Wedding car flower decoration design CR-5 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 225,
+          "h": 225,
+          "color": "#757475",
+          "thumb": "static/img/gallery/decoration/car/5-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/5-jpg-sm.webp"
         },
         {
           "filename": "6.jpg",
           "path": "decoration/4.Vehicle Flower Decoration/6.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-6",
+          "alt": "Wedding car flower decoration design CR-6 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 780,
+          "h": 691,
+          "color": "#839094",
+          "thumb": "static/img/gallery/decoration/car/6-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/6-jpg-lg.webp"
         },
         {
           "filename": "7.jpeg",
           "path": "decoration/4.Vehicle Flower Decoration/7.jpeg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-7",
+          "alt": "Wedding car flower decoration design CR-7 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 957,
+          "h": 1280,
+          "color": "#6c696f",
+          "thumb": "static/img/gallery/decoration/car/7-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/car/7-jpeg-lg.webp"
         },
         {
           "filename": "8.jpg",
           "path": "decoration/4.Vehicle Flower Decoration/8.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-8",
+          "alt": "Wedding car flower decoration design CR-8 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 640,
+          "h": 616,
+          "color": "#8d878b",
+          "thumb": "static/img/gallery/decoration/car/8-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/8-jpg-lg.webp"
         },
         {
           "filename": "9.jpg",
           "path": "decoration/4.Vehicle Flower Decoration/9.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-9",
+          "alt": "Wedding car flower decoration design CR-9 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 343,
+          "h": 147,
+          "color": "#817b7b",
+          "thumb": "static/img/gallery/decoration/car/9-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/9-jpg-sm.webp"
+        },
+        {
+          "filename": "10.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/10.jpg",
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-10",
+          "alt": "Wedding car flower decoration design CR-10 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 1024,
+          "h": 536,
+          "color": "#9a9aa2",
+          "thumb": "static/img/gallery/decoration/car/10-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/10-jpg-lg.webp"
+        },
+        {
+          "filename": "11.jpg",
+          "path": "decoration/4.Vehicle Flower Decoration/11.jpg",
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-11",
+          "alt": "Wedding car flower decoration design CR-11 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 4000,
+          "h": 3000,
+          "color": "#9e9495",
+          "thumb": "static/img/gallery/decoration/car/11-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/car/11-jpg-lg.webp"
+        },
+        {
+          "filename": "12.jpeg",
+          "path": "decoration/4.Vehicle Flower Decoration/12.jpeg",
+          "subfolder": ".",
+          "title": "Wedding Car Decoration",
+          "ref": "CR-12",
+          "alt": "Wedding car flower decoration design CR-12 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Wedding Car Decoration",
+          "filters": [
+            "car"
+          ],
+          "w": 1080,
+          "h": 1302,
+          "color": "#928e90",
+          "thumb": "static/img/gallery/decoration/car/12-jpeg-sm.webp",
+          "large": "static/img/gallery/decoration/car/12-jpeg-lg.webp"
         }
       ],
       "count": 12
@@ -453,19 +1545,76 @@
     {
       "name": "Corporate Event Decoration",
       "folder": "5.Corporate Event Flower Decoration",
+      "slug": "corporate",
       "images": [
         {
           "filename": "1.jpg",
           "path": "decoration/5.Corporate Event Flower Decoration/1.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Corporate Event Decoration",
+          "ref": "CE-1",
+          "alt": "Corporate event flower decoration design CE-1 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Corporate Event Decoration",
+          "filters": [
+            "corporate"
+          ],
+          "w": 800,
+          "h": 479,
+          "color": "#97887b",
+          "thumb": "static/img/gallery/decoration/corporate/1-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/corporate/1-jpg-lg.webp"
         },
         {
           "filename": "2.jpg",
           "path": "decoration/5.Corporate Event Flower Decoration/2.jpg",
-          "subfolder": "."
+          "subfolder": ".",
+          "title": "Corporate Event Decoration",
+          "ref": "CE-2",
+          "alt": "Corporate event flower decoration design CE-2 by UMA Flowers & Decoration, Nanganallur, Chennai",
+          "category": "decoration",
+          "sub": "Corporate Event Decoration",
+          "filters": [
+            "corporate"
+          ],
+          "w": 736,
+          "h": 552,
+          "color": "#9e8c69",
+          "thumb": "static/img/gallery/decoration/corporate/2-jpg-sm.webp",
+          "large": "static/img/gallery/decoration/corporate/2-jpg-lg.webp"
         }
       ],
       "count": 2
+    }
+  ],
+  "filters": [
+    {
+      "id": "stage",
+      "label": "Wedding Stage Decoration"
+    },
+    {
+      "id": "arch",
+      "label": "Entrance Arches"
+    },
+    {
+      "id": "baby-shower",
+      "label": "Seemantham & Baby Shower"
+    },
+    {
+      "id": "balloon",
+      "label": "Balloon Decoration"
+    },
+    {
+      "id": "home",
+      "label": "Home Decoration"
+    },
+    {
+      "id": "car",
+      "label": "Wedding Car Decoration"
+    },
+    {
+      "id": "corporate",
+      "label": "Corporate Event Decoration"
     }
   ]
 }

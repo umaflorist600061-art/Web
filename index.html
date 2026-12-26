@@ -1,338 +1,553 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-root="./">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>UMA Flowers & Decoration | Premium Florist in Nanganallur, Chennai</title>
-  <meta name="description" content="UMA Flower Shop - Your trusted florist in Nanganallur, Chennai. Fresh bouquets, wedding malai, stage decoration, event flowers & more. ⭐ 5.0 rated. Call +91 98845 45006 / +91 99623 67080">
-  <meta name="keywords" content="flower shop chennai, florist nanganallur, wedding decoration, bouquet delivery, malai garlands, stage decoration, UMA florist">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>UMA Flowers &amp; Decoration | Flower Shop &amp; Wedding Decoration in Nanganallur, Chennai</title>
+  <meta name="description" content="UMA Flowers &amp; Decoration — flower shop in Nanganallur, Chennai. Fresh flower bouquets, wedding malai &amp; bridal garlands, wedding stage, seemantham, birthday and car decoration. Call +91 98845 45006 or WhatsApp us.">
+  <meta name="keywords" content="flower shop in Nanganallur, florist Nanganallur, flower bouquets in Chennai, wedding decoration in Nanganallur, bridal garlands in Chennai, wedding malai Chennai, birthday decoration in Nanganallur, traditional malai in Chennai, seemantham decoration, car decoration, UMA Flowers">
+  <link rel="canonical" href="https://umaflowershop.com/">
+  <meta name="theme-color" content="#14301f">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="favicon.png">
-  <link rel="stylesheet" href="static/styles.css">
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="UMA Flowers &amp; Decoration">
+  <meta property="og:title" content="UMA Flowers &amp; Decoration — Florist &amp; Wedding Decorators, Nanganallur">
+  <meta property="og:description" content="Fresh bouquets, traditional malai and wedding &amp; event decoration, crafted with love in Nanganallur, Chennai.">
+  <meta property="og:url" content="https://umaflowershop.com/">
+  <meta property="og:image" content="https://umaflowershop.com/static/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+
+  <!-- Hero image: loaded first, never lazy -->
+  <link rel="preload" as="image" href="static/img/gallery/decoration/stage/15-jpeg-lg.webp" imagesrcset="static/img/gallery/decoration/stage/15-jpeg-sm.webp 600w, static/img/gallery/decoration/stage/15-jpeg-lg.webp 1024w" imagesizes="100vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="static/css/tokens.css">
+  <link rel="stylesheet" href="static/css/base.css">
+  <link rel="stylesheet" href="static/css/layout.css">
+  <link rel="stylesheet" href="static/css/sections.css">
+  <link rel="stylesheet" href="static/css/gallery.css">
+  <link rel="stylesheet" href="static/css/motion.css">
+  <script>document.documentElement.classList.add('js')</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Florist",
+    "@id": "https://umaflowershop.com/#business",
+    "name": "UMA Flowers & Decoration",
+    "alternateName": "UMA Florist",
+    "description": "Flower shop in Nanganallur, Chennai offering fresh flower bouquets, wedding malai and traditional garlands, and wedding, seemantham, birthday, car and event decoration.",
+    "url": "https://umaflowershop.com/",
+    "logo": "https://umaflowershop.com/logo.jpeg",
+    "image": ["https://umaflowershop.com/static/img/og-image.jpg", "https://umaflowershop.com/static/img/shop-front-lg.webp"],
+    "telephone": "+91-98845-45006",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "10, 27th St, NCBS Colony, Nanganallur",
+      "addressLocality": "Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "600061",
+      "addressCountry": "IN"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 12.982111, "longitude": 80.185306 },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=UMA+Flowers+10+27th+St+NCBS+Colony+Nanganallur+Chennai+600061",
+    "areaServed": ["Nanganallur", "Chennai"],
+    "contactPoint": [
+      { "@type": "ContactPoint", "telephone": "+91-98845-45006", "contactType": "customer service", "availableLanguage": ["en", "ta"] },
+      { "@type": "ContactPoint", "telephone": "+91-99623-67080", "contactType": "customer service" }
+    ],
+    "makesOffer": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Flower bouquets" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wedding stage decoration" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wedding malai and bridal garlands" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Seemantham and baby shower decoration" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wedding car decoration" } }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar" id="navbar">
-    <div class="nav-container">
-      <a href="#home" class="nav-logo">
-        <img src="logo.jpeg" alt="UMA Florist Logo">
-        <span>UMA FLORIST</span>
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#home" aria-label="UMA Flowers &amp; Decoration — home">
+        <img class="brand__logo" src="static/img/logo-192.webp" width="52" height="52" alt="">
+        <span class="brand__text"><span class="brand__name">UMA</span><span class="brand__sub">Flowers &amp; Decoration</span></span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#home" class="active">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#testimonials">Reviews</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <a href="https://wa.me/919884545006?text=Hi%20UMA%20Flowers!%20I%27d%20like%20to%20enquire%20about%20your%20services." class="nav-cta" target="_blank" rel="noopener">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-        WhatsApp Us
+      <nav aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="bouquet/">Bouquets</a></li>
+          <li><a href="decoration/">Wedding Decorations</a></li>
+          <li><a href="malai/">Malai</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--gold btn--sm nav__cta" href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration, I would like to place an order." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+        Order on WhatsApp
       </a>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
     </div>
-  </nav>
+  </header>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="home">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <span class="hero-badge">🌺 Nanganallur's Finest Florist</span>
-      <h1><span class="gold">UMA</span> Flowers & Decoration</h1>
-      <p class="tagline">Where Every Petal Tells a Story</p>
-      <p>Crafting exquisite floral arrangements, stunning event decorations, and traditional garlands with love since years. From intimate celebrations to grand weddings — we bring your floral vision to life.</p>
-      <div class="hero-buttons">
-        <a href="https://wa.me/919884545006?text=Hi%20UMA%20Flowers!%20I%27d%20like%20to%20place%20an%20order." class="btn-primary" target="_blank" rel="noopener">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-          Order Now
-        </a>
-        <a href="#gallery" class="btn-secondary">View Our Work</a>
-      </div>
+  <div class="m-menu" id="mobile-menu" aria-hidden="true">
+    <nav aria-label="Mobile">
+      <ul class="m-menu__links">
+        <li><a href="#home"><small>01</small> Home</a></li>
+        <li><a href="bouquet/"><small>02</small> Bouquets</a></li>
+        <li><a href="decoration/"><small>03</small> Wedding Decorations</a></li>
+        <li><a href="malai/"><small>04</small> Malai &amp; Garlands</a></li>
+        <li><a href="#gallery"><small>05</small> Gallery</a></li>
+        <li><a href="#contact"><small>06</small> Contact</a></li>
+      </ul>
+    </nav>
+    <div class="m-menu__foot">
+      <a class="btn btn--wa" href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration, I would like to place an order.">Order on WhatsApp</a>
+      <a class="btn btn--gold" href="tel:+919884545006">Call +91 98845 45006</a>
+      <p>10, 27th St, NCBS Colony, Nanganallur, Chennai 600061 · Open daily until 10 PM</p>
     </div>
-    <div class="hero-scroll">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
-    </div>
-  </section>
+  </div>
 
-  <!-- ===== ABOUT ===== -->
-  <section class="section" id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-image animate-on-scroll">
-          <img src="static/hero-bg.png" alt="UMA Flower Shop - Fresh Flowers">
-          <div class="about-badge">
-            <div class="number">5.0</div>
-            <div class="label">⭐ Star Rating</div>
-          </div>
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home" aria-roledescription="carousel" aria-label="Featured floral work" tabindex="-1">
+      <div class="hero__media">
+        <div class="hero__slide is-active" data-caption="Floral ring reception stage" style="--origin:50% 45%;--kx:-1.5%;--ky:-1%">
+          <img src="static/img/gallery/decoration/stage/15-jpeg-lg.webp" srcset="static/img/gallery/decoration/stage/15-jpeg-sm.webp 600w, static/img/gallery/decoration/stage/15-jpeg-lg.webp 1024w" sizes="100vw" width="1024" height="683" alt="Reception stage with a floral ring arch and blush sofa, decorated by UMA Flowers &amp; Decoration" fetchpriority="high" decoding="async">
         </div>
-        <div class="about-text animate-on-scroll">
-          <span class="overline" style="font-size:0.85rem;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--clr-gold);display:block;margin-bottom:12px;">Our Story</span>
-          <h2>Welcome to <span class="highlight">UMA Florist</span></h2>
-          <p>Nestled in the heart of Nanganallur, Chennai, UMA Flowers & Decoration has been the trusted choice for fresh flowers and exquisite floral artistry. We are passionate about transforming ordinary moments into extraordinary memories with the beauty and fragrance of flowers.</p>
-          <p>From vibrant roses and sunflowers to traditional jasmine garlands and intricate wedding malai, we source the freshest blooms daily to ensure every arrangement radiates beauty. Whether it's a grand wedding, a cozy baby shower, or a simple gesture of love — we pour our heart into every petal.</p>
-          <div class="about-features">
-            <div class="about-feature">
-              <div class="icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-              <span>Premium Quality</span>
-            </div>
-            <div class="about-feature">
-              <div class="icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-              <span>Open till 10 PM</span>
-            </div>
-            <div class="about-feature">
-              <div class="icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4l3 3v5h-7V8zM5 16a2 2 0 1 0 4 0M15 16a2 2 0 1 0 4 0"/></svg></div>
-              <span>Home Delivery</span>
-            </div>
-            <div class="about-feature">
-              <div class="icon"><svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
-              <span>Made with Love</span>
-            </div>
-          </div>
+        <div class="hero__slide" data-caption="White blossom floral tunnel" style="--origin:50% 60%;--kx:1.5%;--ky:-1%">
+          <img data-src="static/img/gallery/decoration/stage/1a-jpg-lg.webp" data-srcset="static/img/gallery/decoration/stage/1a-jpg-sm.webp 600w, static/img/gallery/decoration/stage/1a-jpg-lg.webp 1155w" sizes="100vw" width="1155" height="768" alt="Wedding entrance tunnel of white blossoms" decoding="async">
+        </div>
+        <div class="hero__slide" data-caption="Orange &amp; ivory floral stage" style="--origin:50% 55%;--kx:-1%;--ky:1%">
+          <img data-src="static/img/gallery/decoration/stage/50-jpg-lg.webp" data-srcset="static/img/gallery/decoration/stage/50-jpg-sm.webp 600w, static/img/gallery/decoration/stage/50-jpg-lg.webp 1080w" sizes="100vw" width="1080" height="770" alt="Wedding stage framed with orange and ivory roses" decoding="async">
+        </div>
+        <div class="hero__slide" data-caption="Red rose hand bouquet" style="--origin:50% 35%;--kx:0%;--ky:-2%">
+          <img data-src="static/img/gallery/bouquet/5-jpeg-lg.webp" data-srcset="static/img/gallery/bouquet/5-jpeg-sm.webp 600w, static/img/gallery/bouquet/5-jpeg-lg.webp 1200w" sizes="100vw" width="1200" height="1600" alt="Red roses with gypsophila bouquet from UMA Flowers" decoding="async" style="object-position:50% 40%">
+        </div>
+        <div class="hero__slide" data-caption="Candlelit floral ring stage" style="--origin:55% 55%;--kx:1%;--ky:1%">
+          <img data-src="static/img/gallery/decoration/stage/19-jpeg-lg.webp" data-srcset="static/img/gallery/decoration/stage/19-jpeg-sm.webp 600w, static/img/gallery/decoration/stage/19-jpeg-lg.webp 1024w" sizes="100vw" width="1024" height="1024" alt="Outdoor night stage with candles and a floral ring" decoding="async">
         </div>
       </div>
-    </div>
-  </section>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="petals" data-petals="16" aria-hidden="true"></div>
+      <div class="hero__frame" aria-hidden="true"></div>
 
-  <!-- ===== SERVICES ===== -->
-  <section class="section section-dark" id="services">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="overline">What We Offer</span>
-        <h2>Our Services</h2>
-        <p>From fresh daily flowers to grand event decoration — we do it all with artistry and passion</p>
-        <div class="gold-line"></div>
-      </div>
-      <div class="services-grid">
-        <div class="service-card animate-on-scroll">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M12 22c4-4 8-7.5 8-12a8 8 0 1 0-16 0c0 4.5 4 8 8 12z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <h3>Fresh Flower Bouquets</h3>
-          <p>Handcrafted bouquets featuring roses, sunflowers, orchids, lilies, and more. Perfect for birthdays, anniversaries, or just because.</p>
-        </div>
-        <div class="service-card animate-on-scroll">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-          </div>
-          <h3>Wedding Decoration</h3>
-          <p>Complete wedding floral services including stage decoration, mandapam, vehicle decoration, and bridal garlands to make your big day unforgettable.</p>
-        </div>
-        <div class="service-card animate-on-scroll">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
-          </div>
-          <h3>Baby Shower & Events</h3>
-          <p>Beautiful floral arrangements for baby showers, naming ceremonies, corporate events, and all your special celebrations.</p>
-        </div>
-        <div class="service-card animate-on-scroll">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          </div>
-          <h3>Home Decoration</h3>
-          <p>Transform your home with stunning floral decor for housewarming, poojas, festivals, and intimate family gatherings.</p>
-        </div>
-        <div class="service-card animate-on-scroll">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-          </div>
-          <h3>Traditional Malai & Garlands</h3>
-          <p>Wedding malai, vaasakal malai, samy malai, veni, jadai, and artificial garlands — crafted with tradition and elegance.</p>
-        </div>
-        <div class="service-card animate-on-scroll">
-          <div class="service-icon">
-            <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          </div>
-          <h3>Custom Floral Jewellery</h3>
-          <p>Exquisite handmade floral jewellery for Mehndi, Haldi, and bridal functions. Customized designs to match your outfit and theme.</p>
+      <div class="container hero__content">
+        <p class="eyebrow hero__eyebrow" data-enter style="--delay:200ms">Florist &amp; Decorators · Nanganallur, Chennai</p>
+        <h1>
+          <span class="line"><span style="--delay:350ms">Flowers That Celebrate</span></span>
+          <span class="line"><span style="--delay:500ms"><em>Every Moment</em></span></span>
+        </h1>
+        <p class="hero__sub" data-enter style="--delay:750ms">Exquisite floral bouquets, traditional garlands and luxury event decorations crafted with love in Chennai.</p>
+        <div class="hero__ctas" data-enter style="--delay:950ms">
+          <a class="btn" href="#collections" data-magnetic="0.25">Explore Our Collection</a>
+          <a class="btn btn--gold" href="#contact" data-magnetic="0.25">Book a Decoration</a>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- ===== GALLERY ===== -->
-  <section class="section" id="gallery">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="overline">Our Portfolio</span>
-        <h2>Gallery</h2>
-        <p>Browse through our collection of beautiful floral creations</p>
-        <div class="gold-line"></div>
-      </div>
-      <div class="gallery-tabs" id="galleryTabs"></div>
-      <div class="gallery-subcategories" id="gallerySubcategories"></div>
-      <div class="gallery-grid" id="galleryGrid">
-        <div class="gallery-loading">
-          <div class="spinner"></div>
-          <p>Loading beautiful flowers...</p>
+      <p class="hero__caption" aria-live="polite">Floral ring reception stage</p>
+      <div class="hero__controls">
+        <button class="hero__arrow hero__prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <div class="hero__dots" role="group" aria-label="Choose photo">
+          <button class="hero__dot is-active" type="button" aria-label="Photo 1"></button>
+          <button class="hero__dot" type="button" aria-label="Photo 2"></button>
+          <button class="hero__dot" type="button" aria-label="Photo 3"></button>
+          <button class="hero__dot" type="button" aria-label="Photo 4"></button>
+          <button class="hero__dot" type="button" aria-label="Photo 5"></button>
         </div>
+        <span class="hero__count" aria-hidden="true"><b>01</b> / 05</span>
+        <button class="hero__arrow hero__next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
       </div>
-      <div class="gallery-count" id="galleryCount"></div>
-    </div>
-  </section>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to our story"><span>Scroll</span><i></i></a>
+    </section>
 
-  <!-- ===== TESTIMONIALS ===== -->
-  <section class="section section-dark" id="testimonials">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="overline">Customer Love</span>
-        <h2>What Our Customers Say</h2>
-        <p>Rated 5.0 ⭐ — We let our flowers and happy customers speak for us</p>
-        <div class="gold-line"></div>
+    <!-- ===================== INTRO ===================== -->
+    <section class="section intro" id="about">
+      <div class="container intro__grid">
+        <div class="intro__visual">
+          <figure class="intro__main" data-reveal="curtain" style="margin:0">
+            <div class="zoom"><img class="px-img" data-parallax="0.08" src="static/img/shop-front-lg.webp" srcset="static/img/shop-front-sm.webp 800w, static/img/shop-front-lg.webp 1529w" sizes="(min-width: 960px) 46vw, 92vw" width="1529" height="688" alt="UMA Flowers &amp; Decoration shop front in Nanganallur, lit up at dusk with garlands and bouquets" loading="lazy" decoding="async"></div>
+          </figure>
+          <figure class="intro__accent" data-reveal="zoom" style="margin:0;--delay:300ms">
+            <img src="static/img/gallery/malai/wedding-malai/9-jpg-sm.webp" width="600" height="750" alt="Pink rose and jasmine wedding garlands" loading="lazy" decoding="async">
+          </figure>
+          <div class="intro__badge" aria-hidden="true">
+            <svg viewBox="0 0 120 120">
+              <defs><path id="badgeCircle" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs>
+              <text textLength="286" lengthAdjust="spacing"><textPath href="#badgeCircle" textLength="286" lengthAdjust="spacing">Fresh flowers · Garlands · Décor · </textPath></text>
+              <path d="M60 50c-3-6-1-10 0-10s3 4 0 10M60 70c-3 6-1 10 0 10s3-4 0-10M50 60c-6-3-10-1-10 0s4 3 10 0M70 60c6-3 10-1 10 0s-4 3-10 0" fill="none" stroke="currentColor"/>
+              <circle cx="60" cy="60" r="3" fill="none" stroke="currentColor"/>
+            </svg>
+          </div>
+        </div>
+        <div class="intro__text" data-reveal="right">
+          <p class="eyebrow">Our Story</p>
+          <h2 data-split>A neighbourhood flower shop with an <em>artist’s eye</em></h2>
+          <p class="lead dropcap">Nestled in the heart of Nanganallur, UMA Flowers &amp; Decoration has been a trusted choice for fresh flowers and floral artistry — turning ordinary moments into extraordinary memories with the beauty and fragrance of flowers.</p>
+          <p>From vibrant roses to traditional jasmine garlands and intricate wedding malai, we source fresh blooms daily so every arrangement radiates beauty — whether it’s a grand wedding stage, a seemantham, a temple offering or a simple gesture of love.</p>
+          <ul class="facts" role="list">
+            <li><strong>Daily</strong><span>Fresh blooms</span></li>
+            <li><strong>10 PM</strong><span>Open until, every day</span></li>
+            <li><strong>5.0 ★</strong><span>Customer rating</span></li>
+            <li><strong>Home</strong><span>Delivery available</span></li>
+          </ul>
+          <a class="link-gold" href="#contact">Visit our shop <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
       </div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card animate-on-scroll">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">"UMA Flowers did an absolutely stunning stage decoration for our wedding. The flower arrangements were fresh, vibrant and beyond what we imagined. Highly recommend!"</p>
-          <p class="testimonial-author">Priya & Karthik</p>
-          <p class="testimonial-role">Wedding Decoration</p>
-        </div>
-        <div class="testimonial-card animate-on-scroll">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">"Best flower shop in Nanganallur! Always fresh flowers and amazing variety of garlands. Their wedding malai collection is the best. I've been a regular customer for years."</p>
-          <p class="testimonial-author">Lakshmi S.</p>
-          <p class="testimonial-role">Regular Customer</p>
-        </div>
-        <div class="testimonial-card animate-on-scroll">
-          <div class="testimonial-stars">★★★★★</div>
-          <p class="testimonial-text">"Ordered bouquets for my sister's baby shower. The arrangements were beautiful and delivered on time. Their custom floral jewellery was the highlight of the event!"</p>
-          <p class="testimonial-author">Deepika R.</p>
-          <p class="testimonial-role">Baby Shower Event</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===== CONTACT ===== -->
-  <section class="section" id="contact">
-    <div class="container">
-      <div class="section-header animate-on-scroll">
-        <span class="overline">Get In Touch</span>
-        <h2>Visit Us or Say Hello</h2>
-        <p>We'd love to help you with your floral needs</p>
-        <div class="gold-line"></div>
-      </div>
-      <div class="contact-grid">
-        <div class="contact-info animate-on-scroll">
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <div>
-              <h4>Our Shop</h4>
-              <p>10, 27th St, NCBS Colony,<br>Nanganallur, Chennai,<br>Tamil Nadu 600061</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            </div>
-            <div>
-              <h4>Phone / Call Us</h4>
-              <p>
-                <a href="tel:+919884545006">+91 98845 45006</a><br>
-                <a href="tel:+919962367080">+91 99623 67080</a> <span style="font-size:0.85rem;color:var(--clr-gold);">(Alternate)</span>
-              </p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon">
-              <svg viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-            </div>
-            <div>
-              <h4>Business Hours</h4>
-              <p>Open Daily until 10:00 PM</p>
-            </div>
-          </div>
-          <div class="contact-item">
-            <div class="contact-icon" style="background: linear-gradient(135deg, #25D366, #128C7E);">
-              <svg viewBox="0 0 24 24" fill="white" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 0 0 .611.611l4.458-1.495A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 0 1-5.39-1.583l-.386-.232-2.646.887.887-2.646-.232-.386A9.94 9.94 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-            </div>
-            <div>
-              <h4>WhatsApp</h4>
-              <p><a href="https://wa.me/919884545006?text=Hi%20UMA%20Flowers!" target="_blank" rel="noopener">Chat with us on WhatsApp</a></p>
-            </div>
-          </div>
-        </div>
-        <div class="contact-map animate-on-scroll">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.2!2d80.1853!3d12.9821!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTLCsDU4JzU1LjYiTiA4MMKwMTEnMDcuMSJF!5e0!3m2!1sen!2sin!4v1" 
-                  allowfullscreen loading="lazy" title="UMA Flower Shop Location"></iframe>
-        </div>
-      </div>
-    </div>
-  </section>
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 34 34" class="draw"><circle cx="17" cy="17" r="2.5"/><path d="M17 14.5C14 9 15 4 17 3c2 1 3 6 0 11.5zM17 19.5c-3 5.5-2 10.5 0 11.5 2-1 3-6 0-11.5zM14.5 17C9 14 4 15 3 17c1 2 6 3 11.5 0zM19.5 17c5.5-3 10.5-2 11.5 0-1 2-6 3-11.5 0z"/></svg></div>
 
-  <!-- ===== FOOTER ===== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#home" class="nav-logo" style="margin-bottom:8px;">
-            <img src="logo.jpeg" alt="UMA Florist" style="height:48px;width:48px;border-radius:50%;object-fit:cover;border:2px solid var(--clr-gold);">
-            <span style="font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:600;color:var(--clr-gold);">UMA FLORIST</span>
+    <!-- ===================== COLLECTIONS ===================== -->
+    <section class="section collections" id="collections">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div data-reveal>
+            <p class="eyebrow">Explore Our Collections</p>
+            <h2 data-split>Three crafts, <em>one devotion</em></h2>
+          </div>
+          <p class="lead" data-reveal style="--delay:150ms">Hand-tied bouquets for every occasion, complete décor for weddings and celebrations, and traditional malai woven by hand the South Indian way.</p>
+        </div>
+        <div class="collections__grid" data-stagger>
+          <a class="panel" href="bouquet/" data-reveal>
+            <img src="static/img/gallery/bouquet/28-jpeg-lg.webp" srcset="static/img/gallery/bouquet/28-jpeg-sm.webp 600w, static/img/gallery/bouquet/28-jpeg-lg.webp 1000w" sizes="(min-width: 860px) 36vw, 92vw" width="1000" height="1000" alt="Red rose bouquet with a heart of pink roses" loading="lazy" decoding="async">
+            <span class="panel__index">01</span>
+            <span class="panel__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="panel__body">
+              <span class="panel__meta"><span data-count="bouquet">49</span> designs</span>
+              <h3>Bouquets</h3>
+              <span class="panel__list"><p><span>Rose bouquets · Chocolate bouquets · Flower baskets · Floral stands</span></p></span>
+            </span>
           </a>
-          <p>Your neighborhood florist in Nanganallur, Chennai. Bringing beauty, fragrance, and joy through the art of flowers since years.</p>
+          <a class="panel" href="decoration/" data-reveal>
+            <img src="static/img/gallery/decoration/stage/1a4-jpg-lg.webp" srcset="static/img/gallery/decoration/stage/1a4-jpg-sm.webp 600w, static/img/gallery/decoration/stage/1a4-jpg-lg.webp 1080w" sizes="(min-width: 860px) 31vw, 92vw" width="1080" height="1350" alt="Pathway of rose arches leading to a wedding stage" loading="lazy" decoding="async">
+            <span class="panel__index">02</span>
+            <span class="panel__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="panel__body">
+              <span class="panel__meta"><span data-count="decoration">85</span> designs</span>
+              <h3>Wedding Decorations</h3>
+              <span class="panel__list"><p><span>Wedding stages · Entrance arches · Seemantham · Wedding cars · Home décor</span></p></span>
+            </span>
+          </a>
+          <a class="panel" href="malai/" data-reveal>
+            <img src="static/img/gallery/malai/wedding-malai/16-png-lg.webp" srcset="static/img/gallery/malai/wedding-malai/16-png-sm.webp 600w, static/img/gallery/malai/wedding-malai/16-png-lg.webp 740w" sizes="(min-width: 860px) 33vw, 92vw" width="740" height="1600" alt="Pink and white jasmine wedding malai garlands" loading="lazy" decoding="async">
+            <span class="panel__index">03</span>
+            <span class="panel__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            <span class="panel__body">
+              <span class="panel__meta"><span data-count="malai">130</span> designs</span>
+              <h3>Malai &amp; Garlands</h3>
+              <span class="panel__list"><p><span>Wedding malai · Vaasakal · Samy malai · Veni · Jadai</span></p></span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED ===================== -->
+    <section class="section section--cream featured" id="featured" aria-labelledby="featured-title">
+      <div class="container" data-track data-featured="bouquet">
+        <div class="section-head section-head--split">
+          <div data-reveal>
+            <p class="eyebrow">Featured Floral Creations</p>
+            <h2 id="featured-title" data-split>Signature <em>bouquets</em> &amp; arrangements</h2>
+          </div>
+          <div data-reveal style="--delay:150ms">
+            <p class="lead">A few favourites from our bouquet collection. Tap a design to view it, or enquire on WhatsApp — your message includes the design name, so we know exactly what you love.</p>
+            <div class="track-nav">
+              <button type="button" data-track-prev aria-label="Scroll left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+              <button type="button" data-track-next aria-label="Scroll right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+              <a class="link-gold" href="bouquet/" style="margin-left:auto">All bouquets <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="track" data-reveal="fade" aria-label="Featured bouquets"></div>
+        <div class="track-progress" aria-hidden="true"><i></i></div>
+      </div>
+    </section>
+
+    <!-- ===================== DECORATION SHOWCASE ===================== -->
+    <section class="section section--dark showcase" id="decorations">
+      <div class="container showcase__grid">
+        <figure class="showcase__hero" data-reveal="curtain" style="margin:0">
+          <div class="zoom"><img class="px-img" data-parallax="0.08" src="static/img/gallery/decoration/stage/36-jpeg-lg.webp" srcset="static/img/gallery/decoration/stage/36-jpeg-sm.webp 600w, static/img/gallery/decoration/stage/36-jpeg-lg.webp 1600w" sizes="(min-width: 1000px) 50vw, 92vw" width="1600" height="1200" alt="Traditional wedding stage with a rose wall and deity panel" loading="lazy" decoding="async"></div>
+          <figcaption>Traditional muhurtham stage</figcaption>
+        </figure>
+        <div>
+          <div data-reveal>
+            <p class="eyebrow">Wedding &amp; Event Decoration</p>
+            <h2 data-split>Stages, arches &amp; celebrations, <em>dressed in flowers</em></h2>
+            <p class="lead">From grand kalyana mandapam stages and floral entrance arches to intimate seemantham setups and decorated wedding cars — we design fresh-flower décor for every kind of celebration.</p>
+          </div>
+          <ul class="services" role="list" data-stagger>
+            <li data-reveal><a href="decoration/#f=stage"><h3>Wedding Stage Decoration</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><p>Reception and muhurtham stages, floral backdrops and mandapams</p></a></li>
+            <li data-reveal><a href="decoration/#f=arch"><h3>Entrance Arches</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><p>Floral rings, blossom tunnels and pathway arches</p></a></li>
+            <li data-reveal><a href="decoration/#f=baby-shower"><h3>Seemantham &amp; Baby Shower</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><p>Traditional marigold backdrops and balloon setups</p></a></li>
+            <li data-reveal><a href="decoration/#f=car"><h3>Wedding Car Decoration</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><p>Fresh-flower cars for the couple’s big entrance</p></a></li>
+            <li data-reveal><a href="decoration/#f=home"><h3>Home &amp; Corporate Events</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><p>Housewarming, pooja, festival and office décor</p></a></li>
+          </ul>
+          <div class="mosaic" data-stagger>
+            <figure data-reveal="curtain"><div class="zoom"><img src="static/img/gallery/decoration/stage/1a2-jpg-lg.webp" srcset="static/img/gallery/decoration/stage/1a2-jpg-sm.webp 600w, static/img/gallery/decoration/stage/1a2-jpg-lg.webp 1280w" sizes="(min-width: 1000px) 40vw, 92vw" width="1280" height="720" alt="Pink floral ring entrance at a wedding venue" loading="lazy" decoding="async"></div><figcaption>Entrance arch</figcaption></figure>
+            <figure data-reveal="curtain"><div class="zoom"><img src="static/img/gallery/decoration/car/11-jpg-lg.webp" srcset="static/img/gallery/decoration/car/11-jpg-sm.webp 600w, static/img/gallery/decoration/car/11-jpg-lg.webp 1600w" sizes="(min-width: 1000px) 20vw, 46vw" width="1600" height="1200" alt="Car covered in red and white roses for a wedding" loading="lazy" decoding="async" style="object-position:40% 50%"></div><figcaption>Wedding car</figcaption></figure>
+            <figure data-reveal="curtain"><div class="zoom"><img src="static/img/gallery/decoration/baby-shower/4-jpg-sm.webp" width="600" height="800" alt="Marigold seemantham backdrop with traditional seating" loading="lazy" decoding="async"></div><figcaption>Seemantham</figcaption></figure>
+          </div>
+          <div data-reveal style="display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center">
+            <a class="btn btn--gold" href="decoration/" data-magnetic="0.2">View all decorations</a>
+            <a class="link-gold" href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration, I would like to plan a decoration. Please share designs and the price.">Plan your décor on WhatsApp <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MALAI ===================== -->
+    <section class="section malai" id="malai">
+      <div class="container malai__grid">
+        <div>
+          <div data-reveal>
+            <p class="eyebrow">Traditional Malai Collection</p>
+            <h2 data-split>Garlands woven <em>by hand</em></h2>
+            <p class="lead">Jasmine, rose and lotus garlands for weddings, temples and doorways — plus veni and jadai for the bride, all strung with fresh flowers.</p>
+          </div>
+          <ul class="malai-list" role="list" data-stagger>
+            <li class="is-active" data-reveal><a href="malai/#f=wedding-malai"><img src="static/img/gallery/malai/wedding-malai/16-png-sm.webp" alt="" loading="lazy" decoding="async"><span><h3>Wedding Malai <sup data-count="malai/wedding-malai">49</sup></h3><p>Bridal exchange garlands for the couple</p></span></a></li>
+            <li data-reveal><a href="malai/#f=vaasakal"><img src="static/img/gallery/malai/vaasakal/17-jpg-sm.webp" alt="" loading="lazy" decoding="async"><span><h3>Vaasakal Malai <sup data-count="malai/vaasakal">27</sup></h3><p>Doorway and entrance garlands</p></span></a></li>
+            <li data-reveal><a href="malai/#f=samy"><img src="static/img/gallery/malai/samy/6-jpg-sm.webp" alt="" loading="lazy" decoding="async"><span><h3>Samy Malai <sup data-count="malai/samy">9</sup></h3><p>Garlands for deities and temple festivals</p></span></a></li>
+            <li data-reveal><a href="malai/#f=veni"><img src="static/img/gallery/malai/veni/10-jpg-sm.webp" alt="" loading="lazy" decoding="async"><span><h3>Veni <sup data-count="malai/veni">10</sup></h3><p>Flower hair garlands</p></span></a></li>
+            <li data-reveal><a href="malai/#f=jadai"><img src="static/img/gallery/malai/jadai/11-jpeg-sm.webp" alt="" loading="lazy" decoding="async"><span><h3>Jadai <sup data-count="malai/jadai">25</sup></h3><p>Bridal flower braid decoration</p></span></a></li>
+            <li data-reveal><a href="malai/#f=artificial"><img src="static/img/gallery/malai/artificial/12-jpeg-sm.webp" alt="" loading="lazy" decoding="async"><span><h3>Artificial Malai <sup data-count="malai/artificial">9</sup></h3><p>Long-lasting keepsake garlands</p></span></a></li>
+          </ul>
+          <a class="btn" href="malai/" data-reveal data-magnetic="0.2">Explore all malai</a>
+        </div>
+        <div class="malai__preview" data-reveal="zoom" aria-hidden="true">
+          <div class="arch">
+            <img class="is-active" src="static/img/gallery/malai/wedding-malai/16-png-lg.webp" alt="" loading="lazy" decoding="async">
+            <img src="static/img/gallery/malai/vaasakal/17-jpg-lg.webp" alt="" loading="lazy" decoding="async">
+            <img src="static/img/gallery/malai/samy/6-jpg-lg.webp" alt="" loading="lazy" decoding="async">
+            <img src="static/img/gallery/malai/veni/10-jpg-lg.webp" alt="" loading="lazy" decoding="async">
+            <img src="static/img/gallery/malai/jadai/11-jpeg-lg.webp" alt="" loading="lazy" decoding="async">
+            <img src="static/img/gallery/malai/artificial/12-jpeg-lg.webp" alt="" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section class="section section--cream" id="gallery">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <svg class="ornament draw" viewBox="0 0 132 28" aria-hidden="true"><path d="M2 14h42"/><path d="M88 14h42"/><circle cx="66" cy="14" r="3"/><path d="M66 11c-3-6-1-10 0-10s3 4 0 10M66 17c-3 6-1 10 0 10s3-4 0-10M63 14c-6-3-10-1-10 0s4 3 10 0M69 14c6-3 10-1 10 0s-4 3-10 0"/><path d="M44 14c4-5 9-5 11 0M88 14c-4-5-9-5-11 0"/></svg>
+          <p class="eyebrow eyebrow--center">Our Portfolio</p>
+          <h2 data-split>The <em>gallery</em></h2>
+          <p class="lead">Real bouquets, garlands and decorations by UMA. Filter by collection, tap any photo to view it full-screen, and enquire on WhatsApp in one tap.</p>
+        </div>
+        <div data-gallery data-collection="all" data-page-size="16" data-with-inspiration>
+          <noscript><p>Browse our <a href="bouquet/">bouquets</a>, <a href="decoration/">decorations</a> and <a href="malai/">malai &amp; garlands</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY UMA ===================== -->
+    <section class="section why" id="why">
+      <svg class="why__flower" viewBox="0 0 400 400" aria-hidden="true">
+        <circle cx="200" cy="200" r="18"/><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="120"/>
+        <g><path d="M200 182C176 140 178 90 200 60c22 30 24 80 0 122z"/><path d="M200 218c-24 42-22 92 0 122 22-30 24-80 0-122z"/><path d="M182 200c-42-24-92-22-122 0 30 22 80 24 122 0z"/><path d="M218 200c42-24 92-22 122 0-30 22-80 24-122 0z"/></g>
+        <g transform="rotate(45 200 200)"><path d="M200 182C176 140 178 90 200 60c22 30 24 80 0 122z"/><path d="M200 218c-24 42-22 92 0 122 22-30 24-80 0-122z"/><path d="M182 200c-42-24-92-22-122 0 30 22 80 24 122 0z"/><path d="M218 200c42-24 92-22 122 0-30 22-80 24-122 0z"/></g>
+      </svg>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow">Why UMA</p>
+          <h2 data-split>Why families choose <em>UMA Flowers</em></h2>
+        </div>
+        <div class="why__grid" data-stagger>
+          <div class="why__item" data-reveal><span class="why__num">i.</span><h3>Fresh, every day</h3><p>We source fresh blooms daily, so bouquets and garlands reach you at their fragrant best.</p></div>
+          <div class="why__item" data-reveal><span class="why__num">ii.</span><h3>Traditional craft</h3><p>Wedding malai, vaasakal, veni and jadai, strung by hand in the South Indian tradition.</p></div>
+          <div class="why__item" data-reveal><span class="why__num">iii.</span><h3>Made for your occasion</h3><p>Custom designs to match your outfit, theme and colours — just share your idea with us.</p></div>
+          <div class="why__item" data-reveal><span class="why__num">iv.</span><h3>Open late, every day</h3><p>Our Nanganallur shop is open daily until 10 PM, with home delivery available.</p></div>
+        </div>
+        <div class="why__note" data-reveal>
+          <span>Have you ordered from us before? We would love to hear from you.</span>
+          <a class="link-gold" href="https://www.google.com/maps/search/?api=1&amp;query=UMA+Flowers+Nanganallur+Chennai" target="_blank" rel="noopener" style="color:var(--gold-light)">Find us on Google Maps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== BOOK CTA ===================== -->
+    <section class="book" id="book" aria-labelledby="book-title">
+      <div class="book__bg" data-parallax="0.1"><img src="static/img/gallery/decoration/stage/12-jpeg-lg.webp" srcset="static/img/gallery/decoration/stage/12-jpeg-sm.webp 600w, static/img/gallery/decoration/stage/12-jpeg-lg.webp 1080w" sizes="100vw" width="1080" height="650" alt="" loading="lazy" decoding="async"></div>
+      <div class="book__inner" data-reveal>
+        <p class="eyebrow eyebrow--center">Book Your Decoration</p>
+        <h2 id="book-title" data-split>Let’s design your <em>celebration</em></h2>
+        <p>Tell us the occasion, date and venue — we’ll suggest designs and share a quote on WhatsApp.</p>
+        <div class="book__ctas">
+          <a class="btn btn--light" href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration, I would like to book a decoration. Please share designs and the price." data-magnetic="0.25">Plan on WhatsApp</a>
+          <a class="btn btn--gold" href="#enquiry" data-magnetic="0.25">Fill the enquiry form</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div data-reveal="left">
+          <p class="eyebrow">Visit &amp; Contact</p>
+          <h2 data-split>Come say <em>hello</em></h2>
+          <ul class="contact-list" role="list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><h3>Our shop</h3><address>10, 27th St, NCBS Colony,<br>Nanganallur, Chennai,<br>Tamil Nadu 600061</address></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+              <div><h3>Call us</h3><p><a href="tel:+919884545006">+91 98845 45006</a><br><a href="tel:+919962367080">+91 99623 67080</a> <span class="muted">(alternate)</span></p></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+              <div><h3>WhatsApp</h3><p><a href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration!">Chat with us on WhatsApp</a></p></div>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <div><h3>Hours</h3><p>Open daily until 10:00 PM</p></div>
+            </li>
+          </ul>
+          <div class="contact__actions">
+            <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=UMA+Flowers%2C+10%2C+27th+St%2C+NCBS+Colony%2C+Nanganallur%2C+Chennai+600061" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn--outline" href="tel:+919884545006">Call now</a>
+          </div>
+          <div class="map">
+            <iframe src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m3!2m1!1s10,+27th+St,+NCBS+Colony,+Nanganallur,+Chennai+600061!6i16" title="Map showing UMA Flowers &amp; Decoration in Nanganallur, Chennai" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+
+        <div data-reveal="right">
+          <form class="enquiry" id="enquiry" novalidate aria-labelledby="enquiry-title">
+            <h3 id="enquiry-title">Event enquiry</h3>
+            <p>Fill in the details and we’ll open WhatsApp with your message ready to send.</p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Your name *</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+                <span class="field__error" id="f-name-err"></span>
+              </div>
+              <div class="field">
+                <label for="f-event">Event type *</label>
+                <select id="f-event" name="event" required aria-describedby="f-event-err">
+                  <option value="">Choose…</option>
+                  <option>Wedding</option>
+                  <option>Reception</option>
+                  <option>Engagement</option>
+                  <option>Seemantham / Baby Shower</option>
+                  <option>Birthday</option>
+                  <option>Housewarming / Pooja</option>
+                  <option>Temple / Festival</option>
+                  <option>Corporate Event</option>
+                  <option>Wedding Car Decoration</option>
+                  <option>Bouquet / Malai order</option>
+                  <option>Other</option>
+                </select>
+                <span class="field__error" id="f-event-err"></span>
+              </div>
+              <div class="field">
+                <label for="f-date">Event date</label>
+                <input id="f-date" name="date" type="date">
+              </div>
+              <div class="field">
+                <label for="f-venue">Venue / area</label>
+                <input id="f-venue" name="venue" type="text" autocomplete="address-level2" placeholder="e.g. Nanganallur">
+              </div>
+              <div class="field full">
+                <label for="f-details">Requirements</label>
+                <textarea id="f-details" name="details" rows="4" placeholder="Colours, flowers, theme, size of stage, number of garlands…"></textarea>
+              </div>
+            </div>
+            <div class="form-foot">
+              <button class="btn btn--wa" type="submit" data-magnetic="0.2">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+                Send via WhatsApp
+              </button>
+              <p class="form-note">Your details go straight to our WhatsApp — nothing is stored on this website.</p>
+            </div>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer__mark" aria-hidden="true">UMA</div>
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="#home" aria-label="UMA Flowers &amp; Decoration — back to top">
+            <img class="brand__logo" src="static/img/logo-192.webp" width="52" height="52" alt="" loading="lazy">
+            <span class="brand__text"><span class="brand__name">UMA</span><span class="brand__sub">Flowers &amp; Decoration</span></span>
+          </a>
+          <p>Your neighbourhood florist in Nanganallur, Chennai — bringing beauty, fragrance and joy to every celebration through the art of flowers.</p>
         </div>
         <div>
-          <h4>Quick Links</h4>
-          <ul class="footer-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About Us</a></li>
-            <li><a href="#services">Services</a></li>
+          <h3>Collections</h3>
+          <ul>
+            <li><a href="bouquet/">Bouquets</a></li>
+            <li><a href="decoration/">Wedding Decorations</a></li>
+            <li><a href="malai/">Malai &amp; Garlands</a></li>
             <li><a href="#gallery">Gallery</a></li>
           </ul>
         </div>
         <div>
-          <h4>Services</h4>
-          <ul class="footer-links">
-            <li><a href="#gallery">Bouquets</a></li>
-            <li><a href="#gallery">Decorations</a></li>
-            <li><a href="#gallery">Wedding Malai</a></li>
-            <li><a href="#gallery">Floral Jewellery</a></li>
-          </ul>
+          <h3>Visit</h3>
+          <address>10, 27th St, NCBS Colony,<br>Nanganallur, Chennai 600061</address>
+          <p style="margin-top:.8rem">Open daily until 10 PM</p>
+          <a class="link-gold" style="margin-top:.6rem;color:var(--gold-light)" href="https://www.google.com/maps/dir/?api=1&amp;destination=UMA+Flowers%2C+10%2C+27th+St%2C+NCBS+Colony%2C+Nanganallur%2C+Chennai+600061" target="_blank" rel="noopener">Directions</a>
         </div>
         <div>
-          <h4>Contact</h4>
-          <ul class="footer-links">
+          <h3>Contact</h3>
+          <ul>
             <li><a href="tel:+919884545006">+91 98845 45006</a></li>
-            <li><a href="tel:+919962367080">+91 99623 67080 (Call)</a></li>
-            <li><a href="https://wa.me/919884545006" target="_blank" rel="noopener">WhatsApp Chat</a></li>
-            <li><a href="#contact">Visit Our Shop</a></li>
+            <li><a href="tel:+919962367080">+91 99623 67080</a></li>
+            <li><a href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration!">WhatsApp chat</a></li>
+            <li><a href="#enquiry">Event enquiry form</a></li>
           </ul>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>© 2024 UMA Flowers & Decoration. All rights reserved.</span>
-        <span>Made with 🌸 in Chennai</span>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> UMA Flowers &amp; Decoration · Nanganallur, Chennai</span>
+        <span><a href="credits.html">Image credits</a> · Made with flowers in Chennai</span>
       </div>
     </div>
   </footer>
 
-  <!-- ===== WHATSAPP FAB ===== -->
-  <a href="https://wa.me/919884545006?text=Hi%20UMA%20Flowers!%20I%27d%20like%20to%20enquire%20about%20your%20services." 
-     class="whatsapp-fab" id="whatsappFab" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 0 0 .611.611l4.458-1.495A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.94 9.94 0 0 1-5.39-1.583l-.386-.232-2.646.887.887-2.646-.232-.386A9.94 9.94 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-    <span class="whatsapp-tooltip">Chat with us!</span>
+  <!-- Floating WhatsApp (desktop) + bottom action bar (mobile) -->
+  <a class="wa-fab" href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration, I would like to enquire about your flowers and decorations." aria-label="Chat with UMA Flowers on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
+    <span>Chat on WhatsApp</span>
   </a>
+  <nav class="action-bar" aria-label="Quick actions">
+    <a href="tel:+919884545006"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call</a>
+    <a class="is-wa" href="https://wa.me/919884545006" data-wa="Hello UMA Flowers & Decoration, I would like to enquire about your flowers and decorations."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35zM12 2a10 10 0 0 0-8.6 15.1L2 22l5.05-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .79.8-2.92-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+    <a href="#gallery"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Gallery</a>
+  </nav>
 
-  <!-- ===== LIGHTBOX ===== -->
-  <div class="lightbox" id="lightbox">
-    <button class="lightbox-close" id="lightboxClose" aria-label="Close">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
-    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><polyline points="15 18 9 12 15 6"/></svg>
-    </button>
-    <img src="" alt="Gallery Image" id="lightboxImg">
-    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
-    </button>
-  </div>
-
-  <script src="static/gallery_data.js"></script>
-  <script src="static/app.js"></script>
+  <script src="static/gallery_data.js" defer></script>
+  <script src="static/js/config.js" defer></script>
+  <script src="static/js/motion.js" defer></script>
+  <script src="static/js/site.js" defer></script>
+  <script src="static/js/gallery.js" defer></script>
 </body>
 </html>

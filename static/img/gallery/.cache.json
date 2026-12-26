@@ -1,0 +1,1850 @@
+{
+"bouquet/1.png": {
+"c": "#c6ab97",
+"h": 1254,
+"lg_same": false,
+"sig": "fc2d65f162881657d0584c886cbaf6a372a1a06e",
+"w": 1254
+},
+"bouquet/10.jpeg": {
+"c": "#807371",
+"h": 576,
+"lg_same": false,
+"sig": "0d5ecca2ab23978a1c87c046ae4461c7bd650e41",
+"w": 1280
+},
+"bouquet/11.jpeg": {
+"c": "#9e7e70",
+"h": 716,
+"lg_same": false,
+"sig": "becfbeef389f0cbe3708d618b7b6de60a6119caf",
+"w": 1280
+},
+"bouquet/12.jpeg": {
+"c": "#c4a89f",
+"h": 1415,
+"lg_same": false,
+"sig": "1499ab81f2c070b4400dcb21d1c98daa6e7a7363",
+"w": 932
+},
+"bouquet/13.jpeg": {
+"c": "#685e4e",
+"h": 1600,
+"lg_same": false,
+"sig": "0279eaa2b3637eec6fb67e5db04134f9ccb5f152",
+"w": 1200
+},
+"bouquet/14.jpeg": {
+"c": "#887461",
+"h": 955,
+"lg_same": true,
+"sig": "61e4818d71d03865e38e50ef44a216c534931fa9",
+"w": 576
+},
+"bouquet/15.jpeg": {
+"c": "#976d75",
+"h": 1187,
+"lg_same": false,
+"sig": "927e51a4c5a14b0d6366db1126487f3a7a389c43",
+"w": 1200
+},
+"bouquet/16.jpeg": {
+"c": "#865b42",
+"h": 810,
+"lg_same": true,
+"sig": "b3536ca8f3bf37d50b9fcfe1525fa2bc3ede60c1",
+"w": 588
+},
+"bouquet/17.jpeg": {
+"c": "#905b55",
+"h": 902,
+"lg_same": false,
+"sig": "09ee4afff82bc91bf7cce9eccac683017b9580ee",
+"w": 698
+},
+"bouquet/18.jpeg": {
+"c": "#7d555d",
+"h": 1600,
+"lg_same": false,
+"sig": "c48dd55a54252d10d240ef0243038551ad801e38",
+"w": 1200
+},
+"bouquet/19.png": {
+"c": "#7d5e4c",
+"h": 1363,
+"lg_same": false,
+"sig": "eea1cf9ca85c0fbc2e0726e9e19f57a94a573b80",
+"w": 1154
+},
+"bouquet/2.jpeg": {
+"c": "#88675d",
+"h": 2560,
+"lg_same": false,
+"sig": "7015be2c1d437b29966ff1d229688d7cf3c050fe",
+"w": 1920
+},
+"bouquet/20.jpeg": {
+"c": "#a38c84",
+"h": 694,
+"lg_same": true,
+"sig": "8d8d3882f94af76346c55437d24f2f159643d33b",
+"w": 570
+},
+"bouquet/21.jpeg": {
+"c": "#ab9a83",
+"h": 800,
+"lg_same": false,
+"sig": "14402274ad7fed98fc894050d2fbd74d9f359da0",
+"w": 800
+},
+"bouquet/22.jpeg": {
+"c": "#7b6751",
+"h": 1040,
+"lg_same": false,
+"sig": "f09f5aeea6eb302aef93d6fadb3c1d95d7e6223d",
+"w": 780
+},
+"bouquet/23.jpeg": {
+"c": "#7b5f62",
+"h": 640,
+"lg_same": false,
+"sig": "b7773f12cd07b0a1b100ca6571c2cf50e0e8d68c",
+"w": 640
+},
+"bouquet/24.jpeg": {
+"c": "#6e5049",
+"h": 741,
+"lg_same": false,
+"sig": "00c83b88a64eaa316b02dc7861ca4b5496544223",
+"w": 647
+},
+"bouquet/25.jpeg": {
+"c": "#9a8c89",
+"h": 600,
+"lg_same": true,
+"sig": "2e092241745b7aab6315218dadfc802f60878734",
+"w": 600
+},
+"bouquet/26.jpeg": {
+"c": "#bea8aa",
+"h": 1297,
+"lg_same": false,
+"sig": "0944ece66ca9db91ea04fcd4ff5062ff4bb4f1b3",
+"w": 973
+},
+"bouquet/27.jpeg": {
+"c": "#857368",
+"h": 1600,
+"lg_same": false,
+"sig": "35483bc40ef52bb2d27aa61f2446426bb68fcbd8",
+"w": 1200
+},
+"bouquet/28.jpeg": {
+"c": "#cba7ad",
+"h": 1000,
+"lg_same": false,
+"sig": "7ab40512b69c7c3683cd8820be8202b3d7dfdb5e",
+"w": 1000
+},
+"bouquet/3.jpg": {
+"c": "#a6725a",
+"h": 1080,
+"lg_same": false,
+"sig": "f9c585974f72f9caa88f3c7461b19af5a9d924b3",
+"w": 1080
+},
+"bouquet/30.jpeg": {
+"c": "#836d6d",
+"h": 960,
+"lg_same": true,
+"sig": "20afc3d193537885886441fabc58553995e62b3d",
+"w": 576
+},
+"bouquet/31.jpeg": {
+"c": "#85736c",
+"h": 1440,
+"lg_same": false,
+"sig": "aaa04caa1c6bd1cd030ca18c2abbb27fe5b3f9c4",
+"w": 1080
+},
+"bouquet/32.jpeg": {
+"c": "#a18885",
+"h": 1440,
+"lg_same": false,
+"sig": "285c517671dfd93c50cda48d0ad42634e8fe4538",
+"w": 1080
+},
+"bouquet/33.jpeg": {
+"c": "#836e63",
+"h": 1280,
+"lg_same": false,
+"sig": "4c40dee49b7ed3a745dadfd7b2846ab1918b2d36",
+"w": 640
+},
+"bouquet/34.jpeg": {
+"c": "#776c66",
+"h": 960,
+"lg_same": true,
+"sig": "22e322c640b0d2c6db47126ec1982acf331e6930",
+"w": 540
+},
+"bouquet/35.jpeg": {
+"c": "#716252",
+"h": 1280,
+"lg_same": false,
+"sig": "15d012d820b4929923209e533e9a0f55323274ca",
+"w": 720
+},
+"bouquet/36.jpeg": {
+"c": "#897573",
+"h": 960,
+"lg_same": true,
+"sig": "438e7a34ee90567c5dd602153d31fa28bd28ca4f",
+"w": 540
+},
+"bouquet/37.jpeg": {
+"c": "#54473f",
+"h": 960,
+"lg_same": true,
+"sig": "e16adf8bb660e17d8d3cf4d1d6101759abe6f64c",
+"w": 528
+},
+"bouquet/38.jpeg": {
+"c": "#6b4f37",
+"h": 864,
+"lg_same": true,
+"sig": "fdc00eecd51f600438bb55c9b037890f61bd7bd4",
+"w": 443
+},
+"bouquet/39.jpeg": {
+"c": "#80838c",
+"h": 1280,
+"lg_same": false,
+"sig": "5c41bbed9f4f8e72f7468e43708042c7ea8f8f4f",
+"w": 720
+},
+"bouquet/4.png": {
+"c": "#6a5c4a",
+"h": 1254,
+"lg_same": false,
+"sig": "d5ab331025e7f934d6edd75fc98883b163a0385e",
+"w": 1254
+},
+"bouquet/40.jpeg": {
+"c": "#856c5e",
+"h": 1280,
+"lg_same": true,
+"sig": "fafe51b8b206f2e4c1036a0b3e901be34f62af69",
+"w": 576
+},
+"bouquet/41.jpeg": {
+"c": "#898075",
+"h": 981,
+"lg_same": false,
+"sig": "46cb92bb7374c9b699958ea69ced81c3a3224acc",
+"w": 1080
+},
+"bouquet/42.jpeg": {
+"c": "#71635a",
+"h": 1280,
+"lg_same": false,
+"sig": "3d8a07ac42e66b4a9bbf82cb25390f916eb922a3",
+"w": 640
+},
+"bouquet/43.jpeg": {
+"c": "#785e54",
+"h": 960,
+"lg_same": true,
+"sig": "bf6e8b3cc1d1e2da5a6fc883a0f6cea455f45e35",
+"w": 540
+},
+"bouquet/44.jpeg": {
+"c": "#898275",
+"h": 1280,
+"lg_same": false,
+"sig": "a5926864b5d21f01fdabad14b2cff92639e49cf4",
+"w": 640
+},
+"bouquet/45.jpeg": {
+"c": "#7b7169",
+"h": 960,
+"lg_same": false,
+"sig": "ba0264d17a880655ab1aeb03325ee8eb38fbc0b5",
+"w": 720
+},
+"bouquet/46.jpeg": {
+"c": "#695f67",
+"h": 1280,
+"lg_same": false,
+"sig": "53991bff0d61b4f621830cfb0b0ba1d9fa58906c",
+"w": 960
+},
+"bouquet/47.jpeg": {
+"c": "#817c70",
+"h": 1029,
+"lg_same": false,
+"sig": "2c61427fc2af8eb84ef21efab4cea480e6431882",
+"w": 705
+},
+"bouquet/48.jpeg": {
+"c": "#605147",
+"h": 1599,
+"lg_same": false,
+"sig": "d5458300eafd26bda307392224d3462c48808ee6",
+"w": 720
+},
+"bouquet/49.jpeg": {
+"c": "#6e6a4d",
+"h": 1250,
+"lg_same": false,
+"sig": "1919965a1c346e1b905e1c2f071fa808aa6f73b0",
+"w": 705
+},
+"bouquet/5.jpeg": {
+"c": "#856056",
+"h": 2560,
+"lg_same": false,
+"sig": "3a6226d13491832a61da273b055e81eec9086b0b",
+"w": 1920
+},
+"bouquet/50.jpeg": {
+"c": "#887958",
+"h": 882,
+"lg_same": false,
+"sig": "d4a789e9e2ab8896b9daa5fa24c75285de017a4e",
+"w": 720
+},
+"bouquet/6.jpg": {
+"c": "#8c7d5e",
+"h": 750,
+"lg_same": false,
+"sig": "3bed9ac0659353d9f631e0965fa2796844a57a1c",
+"w": 1125
+},
+"bouquet/7.png": {
+"c": "#c6b8aa",
+"h": 1254,
+"lg_same": false,
+"sig": "28e8a799fc888fe6109fec55bc08ebeebaa7d92c",
+"w": 1254
+},
+"bouquet/8.jpg": {
+"c": "#7a5144",
+"h": 750,
+"lg_same": false,
+"sig": "7c71d4e8a074271e06acb5ca91a4c538fbcba368",
+"w": 1125
+},
+"bouquet/9.jpeg": {
+"c": "#6d5645",
+"h": 1599,
+"lg_same": false,
+"sig": "5c19ec21fbe38dc5974c4eee26332198bb5320ea",
+"w": 899
+},
+"decoration/1.stage decoration/1.jpeg": {
+"c": "#835d58",
+"h": 534,
+"lg_same": false,
+"sig": "6c073a84fea42e9021d98cf363164ffdbeb5b74a",
+"w": 1078
+},
+"decoration/1.stage decoration/10.jpeg": {
+"c": "#938767",
+"h": 720,
+"lg_same": false,
+"sig": "654245081cf2ba8b83fe9e53b58c6055da403614",
+"w": 960
+},
+"decoration/1.stage decoration/11.jpeg": {
+"c": "#78695e",
+"h": 681,
+"lg_same": false,
+"sig": "e8b64efb39d3e48d63d6adcbb45b31427fc11723",
+"w": 887
+},
+"decoration/1.stage decoration/12.jpeg": {
+"c": "#8b7757",
+"h": 650,
+"lg_same": false,
+"sig": "964d6eb276476a5d6ec60117a880a4bad295dc36",
+"w": 1080
+},
+"decoration/1.stage decoration/13.jpeg": {
+"c": "#187854",
+"h": 608,
+"lg_same": false,
+"sig": "335c5ebcee46e3d503dbb9f1ae0afda9a3790927",
+"w": 1080
+},
+"decoration/1.stage decoration/14.jpeg": {
+"c": "#4a3e33",
+"h": 600,
+"lg_same": false,
+"sig": "b7a26bb1c182d477f991e4733551cbbee69fc337",
+"w": 1280
+},
+"decoration/1.stage decoration/15.jpeg": {
+"c": "#a78e7c",
+"h": 683,
+"lg_same": false,
+"sig": "f75fc4a67c77dc165bd5b7799fe4405c6eca095c",
+"w": 1024
+},
+"decoration/1.stage decoration/16.jpeg": {
+"c": "#a16963",
+"h": 660,
+"lg_same": false,
+"sig": "d4001ed1eaa6c55473f49c19ef4a23cdef031b38",
+"w": 886
+},
+"decoration/1.stage decoration/17.png": {
+"c": "#546b15",
+"h": 1023,
+"lg_same": false,
+"sig": "c4b2e5eda6bf46dea844ca2900ba727ec6753e7b",
+"w": 1537
+},
+"decoration/1.stage decoration/18.jpeg": {
+"c": "#9a686a",
+"h": 576,
+"lg_same": false,
+"sig": "89f95c001c0fbaa7f7849e0b7cb899df82404686",
+"w": 991
+},
+"decoration/1.stage decoration/19.jpeg": {
+"c": "#6a635e",
+"h": 1024,
+"lg_same": false,
+"sig": "3064eb1aa15a51ba1226585d12e86a81e19666e4",
+"w": 1024
+},
+"decoration/1.stage decoration/1a.jpg": {
+"c": "#776a6d",
+"h": 768,
+"lg_same": false,
+"sig": "1a95ae69ab47876b315910624eefdeb6cdff0898",
+"w": 1155
+},
+"decoration/1.stage decoration/1a1.jpg": {
+"c": "#8d8481",
+"h": 400,
+"lg_same": true,
+"sig": "1b1dcb52ec2af105dd4dc361b1cd595aa4f504ca",
+"w": 600
+},
+"decoration/1.stage decoration/1a2.jpg": {
+"c": "#865a50",
+"h": 720,
+"lg_same": false,
+"sig": "916956eff68a69b89b2ff2c63d98d3f153a10c7e",
+"w": 1280
+},
+"decoration/1.stage decoration/1a3.avif": {
+"c": "#a45853",
+"h": 705,
+"lg_same": false,
+"sig": "b198c9c6457036f3e5f982965fac8041c2f8847b",
+"w": 1080
+},
+"decoration/1.stage decoration/1a4.jpg": {
+"c": "#ae8d89",
+"h": 1350,
+"lg_same": false,
+"sig": "3f730b3e1acbd13c00470be4607ce8d252269570",
+"w": 1080
+},
+"decoration/1.stage decoration/1aa.jpg": {
+"c": "#aa9b9d",
+"h": 640,
+"lg_same": false,
+"sig": "95ad415409f788652e165e9adcd6cc8545e21733",
+"w": 960
+},
+"decoration/1.stage decoration/2.jpeg": {
+"c": "#897f6b",
+"h": 418,
+"lg_same": false,
+"sig": "31fcc6f247e7147a4e7902233a8a4c1643fb5369",
+"w": 687
+},
+"decoration/1.stage decoration/20a.jpeg": {
+"c": "#766d6a",
+"h": 576,
+"lg_same": false,
+"sig": "42e58f57f46a604844e5f6291cbf71e3417e74c8",
+"w": 1280
+},
+"decoration/1.stage decoration/21.jpeg": {
+"c": "#845150",
+"h": 1115,
+"lg_same": true,
+"sig": "8e07277eddf1bf167ae81eb982194ddbec0af779",
+"w": 576
+},
+"decoration/1.stage decoration/22a.jpeg": {
+"c": "#3f606e",
+"h": 810,
+"lg_same": false,
+"sig": "c9ab18979b1d75d65f03d476fd6001412eeed3d3",
+"w": 1080
+},
+"decoration/1.stage decoration/23.jpeg": {
+"c": "#7f825d",
+"h": 810,
+"lg_same": false,
+"sig": "6344e830f65175ceeac86f64dcafe05cca186253",
+"w": 720
+},
+"decoration/1.stage decoration/24a.jpeg": {
+"c": "#9d8878",
+"h": 720,
+"lg_same": false,
+"sig": "116c1e32f935143a5c6886badd574c07e9bcc47d",
+"w": 1599
+},
+"decoration/1.stage decoration/26a.jpeg": {
+"c": "#858d80",
+"h": 576,
+"lg_same": false,
+"sig": "7799af3887e3b494ea747ea1e0bbc1d239e580a8",
+"w": 1280
+},
+"decoration/1.stage decoration/27a.jpeg": {
+"c": "#696368",
+"h": 576,
+"lg_same": false,
+"sig": "952640433bf987b1a01689ed004b9a4a2e03e996",
+"w": 1280
+},
+"decoration/1.stage decoration/29a.jpeg": {
+"c": "#706c7e",
+"h": 1280,
+"lg_same": false,
+"sig": "18b078dfaa80270bef74e712b0ebe3ebae59cea3",
+"w": 1280
+},
+"decoration/1.stage decoration/3.jpeg": {
+"c": "#67513a",
+"h": 679,
+"lg_same": false,
+"sig": "3688cfb129b85c57843302389a8dd1a471c3ad67",
+"w": 1080
+},
+"decoration/1.stage decoration/30.jpeg": {
+"c": "#94718d",
+"h": 1077,
+"lg_same": false,
+"sig": "613025585f1cd17292bd248f49fc6c0e93356f88",
+"w": 1077
+},
+"decoration/1.stage decoration/31.jpeg": {
+"c": "#4d4c32",
+"h": 810,
+"lg_same": false,
+"sig": "6d5b463e778937938320044ac18dca8a0936e4c3",
+"w": 1080
+},
+"decoration/1.stage decoration/32.jpeg": {
+"c": "#65524c",
+"h": 1421,
+"lg_same": false,
+"sig": "c0eaeec9ff099befd25d162b797a5f1810753591",
+"w": 640
+},
+"decoration/1.stage decoration/33.jpeg": {
+"c": "#6a5852",
+"h": 1421,
+"lg_same": false,
+"sig": "84a5c8ea33236a52686fcd05ea6e911a2fce5f84",
+"w": 640
+},
+"decoration/1.stage decoration/34a.jpeg": {
+"c": "#746a5c",
+"h": 576,
+"lg_same": false,
+"sig": "495fa977a7cc8c6cede6655a7bababe0cba557db",
+"w": 1280
+},
+"decoration/1.stage decoration/35.jpeg": {
+"c": "#907462",
+"h": 1600,
+"lg_same": false,
+"sig": "1d84cc5cbba7d03ff861af69286c8554c87af03f",
+"w": 1200
+},
+"decoration/1.stage decoration/36.jpeg": {
+"c": "#95877a",
+"h": 1200,
+"lg_same": false,
+"sig": "33156d40c8e97f67178b098b996ab732fbca3cef",
+"w": 1600
+},
+"decoration/1.stage decoration/37.jpeg": {
+"c": "#8f7a63",
+"h": 1600,
+"lg_same": false,
+"sig": "136d820f8d2d73c87590a449c894f88ea4a6586d",
+"w": 1200
+},
+"decoration/1.stage decoration/39.jpeg": {
+"c": "#6a7f4f",
+"h": 576,
+"lg_same": false,
+"sig": "d3e4ad693eb9d3acc9856c5f7d21365aa6f18a7e",
+"w": 1280
+},
+"decoration/1.stage decoration/4.jpeg": {
+"c": "#6f6a5b",
+"h": 299,
+"lg_same": false,
+"sig": "a505bae18330da6ee9c179e2f63acc84060c21bd",
+"w": 603
+},
+"decoration/1.stage decoration/40.jpeg": {
+"c": "#6a635e",
+"h": 1024,
+"lg_same": false,
+"sig": "3064eb1aa15a51ba1226585d12e86a81e19666e4",
+"w": 1024
+},
+"decoration/1.stage decoration/41.jpeg": {
+"c": "#a78e7c",
+"h": 683,
+"lg_same": false,
+"sig": "f75fc4a67c77dc165bd5b7799fe4405c6eca095c",
+"w": 1024
+},
+"decoration/1.stage decoration/42.jpeg": {
+"c": "#a16963",
+"h": 660,
+"lg_same": false,
+"sig": "d4001ed1eaa6c55473f49c19ef4a23cdef031b38",
+"w": 886
+},
+"decoration/1.stage decoration/43.jpeg": {
+"c": "#9a686a",
+"h": 576,
+"lg_same": false,
+"sig": "89f95c001c0fbaa7f7849e0b7cb899df82404686",
+"w": 991
+},
+"decoration/1.stage decoration/44.heic": {
+"c": "#897c6a",
+"h": 720,
+"lg_same": false,
+"sig": "a8287d2b3d9157950037ef637bd42d5a1e4161ba",
+"w": 1080
+},
+"decoration/1.stage decoration/45.heic": {
+"c": "#978c79",
+"h": 720,
+"lg_same": false,
+"sig": "7c9596367cb26174f2357ee384904b90d0bc0fb5",
+"w": 1080
+},
+"decoration/1.stage decoration/46.heic": {
+"c": "#97a099",
+"h": 789,
+"lg_same": false,
+"sig": "c3a2261b095233ec0d1fa302a1873c4294640c64",
+"w": 1079
+},
+"decoration/1.stage decoration/47.heic": {
+"c": "#ca7246",
+"h": 810,
+"lg_same": false,
+"sig": "9fe6c22f0946d31161af502ef791ff682c17d29e",
+"w": 1080
+},
+"decoration/1.stage decoration/48.jpg": {
+"c": "#b4a5a9",
+"h": 800,
+"lg_same": false,
+"sig": "bafb6c796890fd087fbd612b2818769543e10523",
+"w": 800
+},
+"decoration/1.stage decoration/49.jpeg": {
+"c": "#849052",
+"h": 1080,
+"lg_same": false,
+"sig": "34c5389054d86ee54078034916d462c8f8f03ab8",
+"w": 1080
+},
+"decoration/1.stage decoration/5.jpeg": {
+"c": "#726546",
+"h": 540,
+"lg_same": false,
+"sig": "f4ba3d0435f3d0cbd8131ed777fa876085d40db4",
+"w": 720
+},
+"decoration/1.stage decoration/50.jpg": {
+"c": "#9d9085",
+"h": 770,
+"lg_same": false,
+"sig": "ff97545d2ec35186343e60b3b45e750ae938851a",
+"w": 1080
+},
+"decoration/1.stage decoration/51.webp": {
+"c": "#c8cbc1",
+"h": 700,
+"lg_same": false,
+"sig": "141fd2f8d2b7555fbec8fa4967270d5f2ec75acd",
+"w": 1200
+},
+"decoration/1.stage decoration/53.jpeg": {
+"c": "#bf9a5f",
+"h": 720,
+"lg_same": false,
+"sig": "bcf95fab0411d58251bd1b138cc4ee755a3e0713",
+"w": 1080
+},
+"decoration/1.stage decoration/54.webp": {
+"c": "#736e6a",
+"h": 480,
+"lg_same": false,
+"sig": "e88268dc0dfe0b7a91b656d4d3740b9f7bfa48d7",
+"w": 1040
+},
+"decoration/1.stage decoration/55.webp": {
+"c": "#7c7c74",
+"h": 480,
+"lg_same": false,
+"sig": "12bc5c44d837f6c3efb965a98f542c4c42bd4e07",
+"w": 1040
+},
+"decoration/1.stage decoration/56.jpg": {
+"c": "#966951",
+"h": 325,
+"lg_same": false,
+"sig": "66db4cc0aa4e47b513ea790305708d48320cdd00",
+"w": 1040
+},
+"decoration/1.stage decoration/58.webp": {
+"c": "#876a47",
+"h": 480,
+"lg_same": false,
+"sig": "d02cd081423b414c006caa84e2cc12a35f6ca0e6",
+"w": 1040
+},
+"decoration/1.stage decoration/59.webp": {
+"c": "#795a4e",
+"h": 480,
+"lg_same": false,
+"sig": "583b9ed49233c761aa2051188048dd5c202c573d",
+"w": 1040
+},
+"decoration/1.stage decoration/6.jpeg": {
+"c": "#855370",
+"h": 486,
+"lg_same": false,
+"sig": "2fc2e302bede5240f375d67b6fdadec714cae730",
+"w": 1080
+},
+"decoration/1.stage decoration/60.webp": {
+"c": "#bf8a64",
+"h": 480,
+"lg_same": false,
+"sig": "447197317232b6708898bd687598c236c0fa563f",
+"w": 1040
+},
+"decoration/1.stage decoration/61.jpg": {
+"c": "#e1a696",
+"h": 595,
+"lg_same": false,
+"sig": "3278cae1beac8d8f61908ce3d3561a3b74de1a96",
+"w": 894
+},
+"decoration/1.stage decoration/7.jpeg": {
+"c": "#6f5d68",
+"h": 477,
+"lg_same": false,
+"sig": "c0a7c44e00ed9940fc3bdfd851f362a2cf09c989",
+"w": 1032
+},
+"decoration/1.stage decoration/8.jpeg": {
+"c": "#745b4d",
+"h": 664,
+"lg_same": false,
+"sig": "d6df771c382380cf6f0d60fb716a2ae3d7f4f28a",
+"w": 1066
+},
+"decoration/1.stage decoration/9.jpeg": {
+"c": "#707f8d",
+"h": 454,
+"lg_same": false,
+"sig": "4c1b2674493e4446f7bd84aedf9459204f60e088",
+"w": 854
+},
+"decoration/2.Baby Shower Decoration/1.jpg": {
+"c": "#c2afb4",
+"h": 600,
+"lg_same": true,
+"sig": "f9681db02d3e8b4c5e64c957727d90aaaa0b3fea",
+"w": 600
+},
+"decoration/2.Baby Shower Decoration/2.jpg": {
+"c": "#d2c3af",
+"h": 1000,
+"lg_same": false,
+"sig": "f11dfb16bc496f6c26e93840fc08b58620b6db36",
+"w": 1000
+},
+"decoration/2.Baby Shower Decoration/3.jpg": {
+"c": "#d8cfc6",
+"h": 400,
+"lg_same": true,
+"sig": "5373a00fc049892fdc39b07beff3fde84007bd54",
+"w": 600
+},
+"decoration/2.Baby Shower Decoration/4.jpg": {
+"c": "#a28f51",
+"h": 1333,
+"lg_same": false,
+"sig": "43b8e8d322a9f7ef3c118cbe6de88d599166aeb6",
+"w": 1000
+},
+"decoration/2.Baby Shower Decoration/5.jpg": {
+"c": "#7b7766",
+"h": 800,
+"lg_same": false,
+"sig": "4d72b958b5881224c59f880e40f882218062a90f",
+"w": 1200
+},
+"decoration/2.Baby Shower Decoration/6.jpg": {
+"c": "#9a7b41",
+"h": 1084,
+"lg_same": false,
+"sig": "d806549b17f85fe30b1192abf5b363b071ca9dac",
+"w": 1600
+},
+"decoration/2.Baby Shower Decoration/7.jpg": {
+"c": "#918262",
+"h": 1000,
+"lg_same": false,
+"sig": "ae5682188c3b954ca7cb7481ee263e0430f1852a",
+"w": 1000
+},
+"decoration/3.Home Decoration/1 (1).jpg": {
+"c": "#8e7560",
+"h": 479,
+"lg_same": false,
+"sig": "9efd69d8cd9895845cf2bb4c12b501a3933a8810",
+"w": 800
+},
+"decoration/3.Home Decoration/38.jpeg": {
+"c": "#786057",
+"h": 1421,
+"lg_same": false,
+"sig": "9aafaccd78edbb7a921dce959053a82f5be27c2a",
+"w": 640
+},
+"decoration/4.Vehicle Flower Decoration/1.jpg": {
+"c": "#63615c",
+"h": 225,
+"lg_same": true,
+"sig": "ddbede83896df4193ae72f85fd20962437bfb5d3",
+"w": 225
+},
+"decoration/4.Vehicle Flower Decoration/10.jpg": {
+"c": "#9a9aa2",
+"h": 536,
+"lg_same": false,
+"sig": "736e2b939b73aafd0eb388fcde31acc003ff06d2",
+"w": 1024
+},
+"decoration/4.Vehicle Flower Decoration/11.jpg": {
+"c": "#9e9495",
+"h": 3000,
+"lg_same": false,
+"sig": "ad39cedaf33ccb3f28534c4bdad42ed9d66b8dda",
+"w": 4000
+},
+"decoration/4.Vehicle Flower Decoration/12.jpeg": {
+"c": "#928e90",
+"h": 1302,
+"lg_same": false,
+"sig": "43054b9f396b64d18e51ab8a64ae2e2805a320a5",
+"w": 1080
+},
+"decoration/4.Vehicle Flower Decoration/2.jpg": {
+"c": "#908c8f",
+"h": 718,
+"lg_same": false,
+"sig": "a19c412aae85615ee15b57c099b4e03a71c2e6af",
+"w": 956
+},
+"decoration/4.Vehicle Flower Decoration/3.jpg": {
+"c": "#866478",
+"h": 260,
+"lg_same": true,
+"sig": "d2d1b047980964f5f58f6e43f0971e61ac7105f2",
+"w": 194
+},
+"decoration/4.Vehicle Flower Decoration/4.avif": {
+"c": "#514458",
+"h": 746,
+"lg_same": false,
+"sig": "d3013d6450f0b2562f58f9910dca439b621a96c9",
+"w": 740
+},
+"decoration/4.Vehicle Flower Decoration/5.jpg": {
+"c": "#757475",
+"h": 225,
+"lg_same": true,
+"sig": "448ce74a910c58e7b50e54d3bbed7298426db4e3",
+"w": 225
+},
+"decoration/4.Vehicle Flower Decoration/6.jpg": {
+"c": "#839094",
+"h": 691,
+"lg_same": false,
+"sig": "f5f214ed5cae09059d194acc5cb3c3f8f6fdbfe3",
+"w": 780
+},
+"decoration/4.Vehicle Flower Decoration/7.jpeg": {
+"c": "#6c696f",
+"h": 1280,
+"lg_same": false,
+"sig": "b0bcc4f8d355e419929faf92ce7a5fc17ea863a5",
+"w": 957
+},
+"decoration/4.Vehicle Flower Decoration/8.jpg": {
+"c": "#8d878b",
+"h": 616,
+"lg_same": false,
+"sig": "d4dc5765649fc7ed4866a8c833bf390c37b8a7cd",
+"w": 640
+},
+"decoration/4.Vehicle Flower Decoration/9.jpg": {
+"c": "#817b7b",
+"h": 147,
+"lg_same": true,
+"sig": "49b4be1e9c49bb3dd236f15d5ce92ca8b46aa30d",
+"w": 343
+},
+"decoration/5.Corporate Event Flower Decoration/1.jpg": {
+"c": "#97887b",
+"h": 479,
+"lg_same": false,
+"sig": "62e6e2d9e6a5942f350f94d3e5b33250bcde295c",
+"w": 800
+},
+"decoration/5.Corporate Event Flower Decoration/2.jpg": {
+"c": "#9e8c69",
+"h": 552,
+"lg_same": false,
+"sig": "16d228c2bfdf4eca19a18ae077b7a55cf5ed5558",
+"w": 736
+},
+"malai/1.wedding malai/1.jpg": {
+"c": "#8f635a",
+"h": 523,
+"lg_same": true,
+"sig": "5a3e595c91cef1994f9adb5a822274caaee3f3d7",
+"w": 436
+},
+"malai/1.wedding malai/10.jpg": {
+"c": "#706869",
+"h": 640,
+"lg_same": true,
+"sig": "16a6574043e32637577d6aaaf4ef313eb73dcda6",
+"w": 480
+},
+"malai/1.wedding malai/11.jpg": {
+"c": "#97817e",
+"h": 1040,
+"lg_same": true,
+"sig": "748c43ae6ed339ae2026a708445be98b00fac2c0",
+"w": 480
+},
+"malai/1.wedding malai/12.jpg": {
+"c": "#897668",
+"h": 1040,
+"lg_same": true,
+"sig": "ef35b373372cf2dae13daaba410ee85b2f4565c0",
+"w": 480
+},
+"malai/1.wedding malai/13.jpg": {
+"c": "#916553",
+"h": 1007,
+"lg_same": true,
+"sig": "5b87de81a579e99d2bcda3642605c75130a499a2",
+"w": 480
+},
+"malai/1.wedding malai/14.jpg": {
+"c": "#8c887e",
+"h": 1040,
+"lg_same": true,
+"sig": "30b448b27da84c061534919ad300b409de2a3e4e",
+"w": 480
+},
+"malai/1.wedding malai/15.jpg": {
+"c": "#917f7e",
+"h": 1040,
+"lg_same": true,
+"sig": "d738383159cab120d7bed8b4d64e39314c551612",
+"w": 480
+},
+"malai/1.wedding malai/16.png": {
+"c": "#83745f",
+"h": 1844,
+"lg_same": false,
+"sig": "343342c7601413b73f8cf58254688a9eccca3db7",
+"w": 853
+},
+"malai/1.wedding malai/18.jpg": {
+"c": "#727a5f",
+"h": 1040,
+"lg_same": true,
+"sig": "9a17b3f0ca836550b7a811fdfa3991d2721f7219",
+"w": 480
+},
+"malai/1.wedding malai/2.jpeg": {
+"c": "#94724f",
+"h": 841,
+"lg_same": false,
+"sig": "222f2a427c2a4357d5734cf5093347fd5a10b440",
+"w": 718
+},
+"malai/1.wedding malai/20.jpg": {
+"c": "#523833",
+"h": 883,
+"lg_same": true,
+"sig": "ad106f6d150f13d8317e2a91469d3babf8e384aa",
+"w": 480
+},
+"malai/1.wedding malai/21.jpg": {
+"c": "#8e8271",
+"h": 1040,
+"lg_same": true,
+"sig": "4163916b5c2d40d78fbaefb00c25db90ac5aa18b",
+"w": 480
+},
+"malai/1.wedding malai/22.jpg": {
+"c": "#807057",
+"h": 1040,
+"lg_same": true,
+"sig": "c492fcffb39243ecc3d8889adb7ee22c87280da9",
+"w": 480
+},
+"malai/1.wedding malai/23.jpg": {
+"c": "#ab674d",
+"h": 1040,
+"lg_same": true,
+"sig": "eb6d8067d435f5966c97078ab821e7a6487227f5",
+"w": 480
+},
+"malai/1.wedding malai/24.jpg": {
+"c": "#868583",
+"h": 1040,
+"lg_same": true,
+"sig": "23b877a22affc10a1ca06ead8995b9612ffcb8e9",
+"w": 480
+},
+"malai/1.wedding malai/25.jpg": {
+"c": "#8b726b",
+"h": 1040,
+"lg_same": true,
+"sig": "c0194ed6fd52fe5f3e1b2bb58aaf94ba3507d3df",
+"w": 480
+},
+"malai/1.wedding malai/26.jpg": {
+"c": "#8a746b",
+"h": 980,
+"lg_same": true,
+"sig": "9a3e32b1e874363562856fa118145f2ffae01465",
+"w": 480
+},
+"malai/1.wedding malai/27.jpg": {
+"c": "#65634b",
+"h": 1040,
+"lg_same": true,
+"sig": "2df9d7fde08347e04b9168899e85e3de47b92e42",
+"w": 480
+},
+"malai/1.wedding malai/28.jpg": {
+"c": "#754e4a",
+"h": 1040,
+"lg_same": true,
+"sig": "6cca5df760083fce8a974adb2f4dc81e7979feb4",
+"w": 480
+},
+"malai/1.wedding malai/3.jpg": {
+"c": "#76594b",
+"h": 871,
+"lg_same": false,
+"sig": "33fa29ae088118c3990cdc822d7e5aa60cc27181",
+"w": 720
+},
+"malai/1.wedding malai/4.jpg": {
+"c": "#8c655d",
+"h": 1280,
+"lg_same": true,
+"sig": "ed9fd219d58a2fde9ce485066b21c4f8d32203f8",
+"w": 401
+},
+"malai/1.wedding malai/5.jpg": {
+"c": "#7e746a",
+"h": 1992,
+"lg_same": false,
+"sig": "0cfa61b43e33a7c4fb9076c2cdd1e78a1e056b00",
+"w": 1496
+},
+"malai/1.wedding malai/6.jpg": {
+"c": "#955d46",
+"h": 1000,
+"lg_same": true,
+"sig": "51aa4034439f1edb1955451e1fb996af9ad3bac0",
+"w": 424
+},
+"malai/1.wedding malai/60.jpeg": {
+"c": "#7e7571",
+"h": 916,
+"lg_same": false,
+"sig": "12afb4e07121c840d4b774d291027d3d39345c51",
+"w": 720
+},
+"malai/1.wedding malai/61.jpeg": {
+"c": "#8c737a",
+"h": 1344,
+"lg_same": false,
+"sig": "d542220ae43e87ab1b53b6d7db5781c6e61439ae",
+"w": 720
+},
+"malai/1.wedding malai/62.jpeg": {
+"c": "#7f7178",
+"h": 965,
+"lg_same": false,
+"sig": "452dce1fa173beb67e7253f2f637c82bba22e476",
+"w": 720
+},
+"malai/1.wedding malai/63.png": {
+"c": "#d7cac9",
+"h": 1602,
+"lg_same": false,
+"sig": "5793f934dd259d0302de8424101a6f9272b46c66",
+"w": 981
+},
+"malai/1.wedding malai/64.jpeg": {
+"c": "#946d67",
+"h": 1267,
+"lg_same": false,
+"sig": "b86b0e432f482edfdfbf95ed6803e0011bd27484",
+"w": 720
+},
+"malai/1.wedding malai/65.jpeg": {
+"c": "#606067",
+"h": 1397,
+"lg_same": false,
+"sig": "ab9bc1c4ab759186d524d749e28945ed61c06f6e",
+"w": 720
+},
+"malai/1.wedding malai/66.jpeg": {
+"c": "#897066",
+"h": 1358,
+"lg_same": false,
+"sig": "778cc68fc8c54bd9e9629c912d57d29d76b15550",
+"w": 720
+},
+"malai/1.wedding malai/67.jpeg": {
+"c": "#8a766e",
+"h": 1251,
+"lg_same": false,
+"sig": "58b63882900b1bd878887dca09c0c669802b1042",
+"w": 720
+},
+"malai/1.wedding malai/68.jpeg": {
+"c": "#8a766e",
+"h": 1251,
+"lg_same": false,
+"sig": "58b63882900b1bd878887dca09c0c669802b1042",
+"w": 720
+},
+"malai/1.wedding malai/7.jpg": {
+"c": "#765f64",
+"h": 1169,
+"lg_same": false,
+"sig": "7aba2f564b7ed3f2ab9b36d38ccf4adc95c99005",
+"w": 893
+},
+"malai/1.wedding malai/70.jpeg": {
+"c": "#7e635d",
+"h": 896,
+"lg_same": true,
+"sig": "fdc11cda3f64a8dd982d6cd8ad9500a2cefd1807",
+"w": 432
+},
+"malai/1.wedding malai/71.jpeg": {
+"c": "#8c736b",
+"h": 779,
+"lg_same": true,
+"sig": "0aa580b31ebb7a70973474271c64b77432fa192d",
+"w": 284
+},
+"malai/1.wedding malai/72.jpeg": {
+"c": "#8c7744",
+"h": 1357,
+"lg_same": false,
+"sig": "3cecc290b7161469eeab94a025d470599126dcc4",
+"w": 720
+},
+"malai/1.wedding malai/74.jpeg": {
+"c": "#7a7474",
+"h": 1426,
+"lg_same": false,
+"sig": "a486ad4f9d36af8c35be46f2ba85d9a6e9fd80d3",
+"w": 715
+},
+"malai/1.wedding malai/75.jpeg": {
+"c": "#6f6050",
+"h": 901,
+"lg_same": false,
+"sig": "1d1f55f6221c77e7d204d3ab663bd91cdf0fba50",
+"w": 720
+},
+"malai/1.wedding malai/78.jpeg": {
+"c": "#857472",
+"h": 1600,
+"lg_same": false,
+"sig": "85a9d8ca25d6d62dccc89b6c442405d8fb1276ee",
+"w": 1200
+},
+"malai/1.wedding malai/79.jpeg": {
+"c": "#69686e",
+"h": 1600,
+"lg_same": false,
+"sig": "beb13ad445c7e7ed23210f2f11572c0af5b31f26",
+"w": 1200
+},
+"malai/1.wedding malai/8.jpeg": {
+"c": "#807f7f",
+"h": 800,
+"lg_same": true,
+"sig": "d21fe441d6e26a2619dddd1e22acb887242da6ae",
+"w": 450
+},
+"malai/1.wedding malai/80.jpeg": {
+"c": "#645e50",
+"h": 1390,
+"lg_same": false,
+"sig": "3c4571df971829688d01fde93e20cb5020e8e364",
+"w": 667
+},
+"malai/1.wedding malai/82.jpeg": {
+"c": "#8a766e",
+"h": 1251,
+"lg_same": false,
+"sig": "58b63882900b1bd878887dca09c0c669802b1042",
+"w": 720
+},
+"malai/1.wedding malai/83.jpeg": {
+"c": "#94897c",
+"h": 931,
+"lg_same": false,
+"sig": "a5845a1a5f3b4f6155998e771c65bfa596e8841b",
+"w": 704
+},
+"malai/1.wedding malai/84.jpeg": {
+"c": "#8a5d4c",
+"h": 889,
+"lg_same": false,
+"sig": "47c460670a947ef9d62b7fe43a08225d6999a25b",
+"w": 720
+},
+"malai/1.wedding malai/85.jpeg": {
+"c": "#9b8e81",
+"h": 1461,
+"lg_same": false,
+"sig": "bea18ab5bc12ef0c62c1af7879cda5bb190d060b",
+"w": 602
+},
+"malai/1.wedding malai/86.jpeg": {
+"c": "#7e7166",
+"h": 1049,
+"lg_same": false,
+"sig": "e3277cfc5077833d9f71bb3dac506846c0f10ad2",
+"w": 691
+},
+"malai/1.wedding malai/9.jpg": {
+"c": "#987372",
+"h": 920,
+"lg_same": false,
+"sig": "83b6dafa99dc0ae874008faaa5db1191686d9ae6",
+"w": 736
+},
+"malai/1.wedding malai/90.jpeg": {
+"c": "#d2b2a1",
+"h": 897,
+"lg_same": false,
+"sig": "702f85c1a990cbf5b3956dadca22da2aa5ebd379",
+"w": 697
+},
+"malai/1.wedding malai/91.jpeg": {
+"c": "#6e695f",
+"h": 1600,
+"lg_same": false,
+"sig": "f7c4ceb2f36b87e898057a578f3a62caca5d0c89",
+"w": 720
+},
+"malai/2.vaasakal malai/1.jpg": {
+"c": "#806963",
+"h": 1113,
+"lg_same": false,
+"sig": "857983e4d00772e149ca1d2e4f030988dfa3347c",
+"w": 626
+},
+"malai/2.vaasakal malai/10.jpg": {
+"c": "#847263",
+"h": 1000,
+"lg_same": false,
+"sig": "0080e30b10012eecbc67b05a21087866988c35fc",
+"w": 750
+},
+"malai/2.vaasakal malai/11.png": {
+"c": "#8f5f44",
+"h": 1448,
+"lg_same": false,
+"sig": "e63be7a21090dc67a07043768e28f01115411169",
+"w": 1086
+},
+"malai/2.vaasakal malai/12.jpg": {
+"c": "#6c6a68",
+"h": 1600,
+"lg_same": false,
+"sig": "f1738b77418799bae5609fd679f996e9bd39faba",
+"w": 885
+},
+"malai/2.vaasakal malai/13.jpg": {
+"c": "#707158",
+"h": 259,
+"lg_same": true,
+"sig": "dfc72402b743b5e08fc51d06f94a2cedf6974b0a",
+"w": 194
+},
+"malai/2.vaasakal malai/14.jpg": {
+"c": "#938a88",
+"h": 249,
+"lg_same": true,
+"sig": "4d90c2d890e9ab712e242e3b47bb6c8172ec8158",
+"w": 202
+},
+"malai/2.vaasakal malai/15.jpg": {
+"c": "#b3997e",
+"h": 460,
+"lg_same": false,
+"sig": "b956c0068e7a5ca869dbc15b5347a2bc1be51139",
+"w": 690
+},
+"malai/2.vaasakal malai/16.jpg": {
+"c": "#4d4742",
+"h": 259,
+"lg_same": true,
+"sig": "858d35ec6dce5441bab9a73944cdc247df45b948",
+"w": 194
+},
+"malai/2.vaasakal malai/17.jpg": {
+"c": "#b5a072",
+"h": 1000,
+"lg_same": false,
+"sig": "759ea9a5c4177d25efb205d3c0b0e91ba5271dcc",
+"w": 1000
+},
+"malai/2.vaasakal malai/17.webp": {
+"c": "#b5a072",
+"h": 1000,
+"lg_same": false,
+"sig": "f752b7971ec29f833daa224eff167bd88e6dc872",
+"w": 1000
+},
+"malai/2.vaasakal malai/18.jpeg": {
+"c": "#7f7c72",
+"h": 1600,
+"lg_same": false,
+"sig": "07b2a56b07660e07e12ee54d9d067b5202ff837c",
+"w": 1200
+},
+"malai/2.vaasakal malai/19.jpeg": {
+"c": "#9e8b84",
+"h": 1600,
+"lg_same": false,
+"sig": "e2c07d8751b1271d35766f456de758dd692a6be4",
+"w": 1200
+},
+"malai/2.vaasakal malai/2.jpg": {
+"c": "#4c5565",
+"h": 236,
+"lg_same": true,
+"sig": "8ef5819229b3fdd40cce0c6c5f4fb38d2eb876a8",
+"w": 214
+},
+"malai/2.vaasakal malai/20.jpeg": {
+"c": "#7c756b",
+"h": 1600,
+"lg_same": false,
+"sig": "48b0034876f663d80443cde9dfe98c7b8049e859",
+"w": 720
+},
+"malai/2.vaasakal malai/21.jpeg": {
+"c": "#807668",
+"h": 1600,
+"lg_same": false,
+"sig": "d17f2afe797281ae90befb9afbd7b1f9421a6023",
+"w": 1200
+},
+"malai/2.vaasakal malai/22.jpeg": {
+"c": "#b18c6c",
+"h": 1600,
+"lg_same": false,
+"sig": "716280e859d0de2ba216908d197f67688e840139",
+"w": 1200
+},
+"malai/2.vaasakal malai/23.jpeg": {
+"c": "#906d4d",
+"h": 899,
+"lg_same": false,
+"sig": "f5af1aeafbef87cfb8aa42269301b2785828a953",
+"w": 933
+},
+"malai/2.vaasakal malai/24.jpeg": {
+"c": "#ad9674",
+"h": 1600,
+"lg_same": false,
+"sig": "c7b4e82c979732275aef4e16c71191af9157212d",
+"w": 1200
+},
+"malai/2.vaasakal malai/25.jpeg": {
+"c": "#9e8867",
+"h": 1600,
+"lg_same": false,
+"sig": "cde8ac16e4a3d3bd9b4b99ed63a96ed703b4b82e",
+"w": 1200
+},
+"malai/2.vaasakal malai/26.jpeg": {
+"c": "#5f4636",
+"h": 574,
+"lg_same": true,
+"sig": "fdd68f7a3ecd01b3f0128dbe77f32b2a8897b0ba",
+"w": 398
+},
+"malai/2.vaasakal malai/3.jpg": {
+"c": "#797065",
+"h": 1280,
+"lg_same": false,
+"sig": "2bc364c2c69dccdc026de6b189bcc9d2e8e7afb5",
+"w": 720
+},
+"malai/2.vaasakal malai/4.jpg": {
+"c": "#63564e",
+"h": 334,
+"lg_same": true,
+"sig": "1844f5f6ac9cb79cd7fabce6b16a305023b20d23",
+"w": 151
+},
+"malai/2.vaasakal malai/5.jpg": {
+"c": "#88796a",
+"h": 600,
+"lg_same": false,
+"sig": "c3564948b7ac1fd689271d6fb9b5c76fe8ba4732",
+"w": 800
+},
+"malai/2.vaasakal malai/6.jpg": {
+"c": "#9b816c",
+"h": 1024,
+"lg_same": false,
+"sig": "c91eedd5e461e3d98128f482400ae802eb39d677",
+"w": 768
+},
+"malai/2.vaasakal malai/7.avif": {
+"c": "#967251",
+"h": 905,
+"lg_same": true,
+"sig": "eabada12fe852ba1cfce4e4628482b92fc2d0e78",
+"w": 600
+},
+"malai/2.vaasakal malai/8.png": {
+"c": "#82573a",
+"h": 1558,
+"lg_same": false,
+"sig": "744283f2345cb086e87e6cf14c7d77428191fb1f",
+"w": 1009
+},
+"malai/2.vaasakal malai/9.png": {
+"c": "#b5a999",
+"h": 1402,
+"lg_same": false,
+"sig": "98b244786d6d151a0f2599d9293e73413deaf206",
+"w": 1122
+},
+"malai/3.samy malai/1.JPG": {
+"c": "#856e42",
+"h": 1000,
+"lg_same": false,
+"sig": "d94ea94c599701dabacd18e3adebb2c389eedf3a",
+"w": 662
+},
+"malai/3.samy malai/2.jpg": {
+"c": "#736861",
+"h": 960,
+"lg_same": false,
+"sig": "77da8db8c7c83532a8f4c0f13eeb013109172c69",
+"w": 720
+},
+"malai/3.samy malai/3.jpg": {
+"c": "#6d6256",
+"h": 960,
+"lg_same": true,
+"sig": "aa6f10434db151990eb78a6fe630c171ab8942c0",
+"w": 540
+},
+"malai/3.samy malai/4.jpg": {
+"c": "#766457",
+"h": 960,
+"lg_same": false,
+"sig": "c94ad3beff1555db27b53fbf9d2a908617b6528c",
+"w": 720
+},
+"malai/3.samy malai/5.jpg": {
+"c": "#87725d",
+"h": 960,
+"lg_same": true,
+"sig": "6d55e490dd497fbca8e606f962900240d086200b",
+"w": 541
+},
+"malai/3.samy malai/6.jpg": {
+"c": "#8b6658",
+"h": 742,
+"lg_same": false,
+"sig": "98045a46bc1de97b9cd1ebd040c16ceed3cb8a49",
+"w": 736
+},
+"malai/3.samy malai/7.jpg": {
+"c": "#94786f",
+"h": 960,
+"lg_same": false,
+"sig": "51d0f0b1ac2b97fcb4f39d5a66c951b7c1ae63c7",
+"w": 1280
+},
+"malai/3.samy malai/8.jpeg": {
+"c": "#6f6867",
+"h": 352,
+"lg_same": false,
+"sig": "18342a36053bf7cfe41aeee5faf2876bd88524bb",
+"w": 606
+},
+"malai/3.samy malai/9.jpg": {
+"c": "#8a7d4b",
+"h": 251,
+"lg_same": true,
+"sig": "dd9414cb63aad9f6072a40c305b41619138fecdc",
+"w": 201
+},
+"malai/4.artificial malai/10.jpg": {
+"c": "#5e5d59",
+"h": 960,
+"lg_same": true,
+"sig": "317d1349fde31dc2dc048911907db37832852545",
+"w": 543
+},
+"malai/4.artificial malai/11.jpg": {
+"c": "#527c6a",
+"h": 1000,
+"lg_same": true,
+"sig": "398f27dcca8abd9c200ee5301c9894a3ed0b2518",
+"w": 450
+},
+"malai/4.artificial malai/12.jpeg": {
+"c": "#807271",
+"h": 1599,
+"lg_same": false,
+"sig": "76b430802c7e61ff0ad6354646240d51270701d2",
+"w": 720
+},
+"malai/4.artificial malai/13.jpeg": {
+"c": "#5f7264",
+"h": 1280,
+"lg_same": false,
+"sig": "14bcc0fbe55760e201597c27843cd2c143400c3f",
+"w": 720
+},
+"malai/4.artificial malai/14.jpeg": {
+"c": "#766b65",
+"h": 940,
+"lg_same": true,
+"sig": "f1d63955676d74a2f51f472daf482542c1940bfb",
+"w": 439
+},
+"malai/4.artificial malai/5 (1).jpg": {
+"c": "#decec7",
+"h": 2100,
+"lg_same": false,
+"sig": "6707272e88b717ed33f85da9d2c032e8802273e5",
+"w": 2100
+},
+"malai/4.artificial malai/7.jpg": {
+"c": "#9f968d",
+"h": 1600,
+"lg_same": false,
+"sig": "c3fe52fa5db8ed2f6ae669e5a57473779875cce3",
+"w": 1200
+},
+"malai/4.artificial malai/8.jpg": {
+"c": "#808589",
+"h": 600,
+"lg_same": true,
+"sig": "482c61117250522f04bbaebea3190950fd9687d6",
+"w": 450
+},
+"malai/4.artificial malai/9.jpg": {
+"c": "#726c65",
+"h": 960,
+"lg_same": true,
+"sig": "98929a3abbc24d483efb964d6ebfa459de71727c",
+"w": 540
+},
+"malai/5.veni/1.jpg": {
+"c": "#8b7767",
+"h": 171,
+"lg_same": true,
+"sig": "07aff0e8445c1cf5ac07e674ee5db5eae4b08b60",
+"w": 294
+},
+"malai/5.veni/10.jpg": {
+"c": "#704e4e",
+"h": 761,
+"lg_same": false,
+"sig": "4f4d9a8cd852a1041017e0809669334684c9605c",
+"w": 761
+},
+"malai/5.veni/11.jpg": {
+"c": "#796336",
+"h": 500,
+"lg_same": true,
+"sig": "bab6bc10f9aea28f132e0881275d564b5758b22a",
+"w": 231
+},
+"malai/5.veni/2.jpg": {
+"c": "#7a6660",
+"h": 237,
+"lg_same": true,
+"sig": "52b7a52cdbd7dd2fece72ef9d770d7abdf3130bb",
+"w": 212
+},
+"malai/5.veni/4.jpg": {
+"c": "#846453",
+"h": 720,
+"lg_same": false,
+"sig": "d2ff2133fa21af9f36da34964210b297e9c18e5e",
+"w": 1280
+},
+"malai/5.veni/5.jpg": {
+"c": "#cfb4bb",
+"h": 1000,
+"lg_same": false,
+"sig": "28d944d3f96ec041965ab9e1cd4042495cd9dd5e",
+"w": 1000
+},
+"malai/5.veni/6.jpg": {
+"c": "#e6dad4",
+"h": 736,
+"lg_same": false,
+"sig": "41fb12ad73d860efc1e9d43bf2d47575119daf19",
+"w": 736
+},
+"malai/5.veni/7.jpg": {
+"c": "#b9a19b",
+"h": 1460,
+"lg_same": false,
+"sig": "2e268230bb403afa2b695766faecc391e741e611",
+"w": 1946
+},
+"malai/5.veni/8.jpg": {
+"c": "#544d2b",
+"h": 794,
+"lg_same": true,
+"sig": "7e32b8254fd3a6688d4eb9f2edd629eb26757324",
+"w": 596
+},
+"malai/5.veni/9.jpg": {
+"c": "#656243",
+"h": 600,
+"lg_same": false,
+"sig": "e95ae0052c6e758ab7aa14944254bb13e81fdf72",
+"w": 800
+},
+"malai/6.jadai/10.jpeg": {
+"c": "#8d647c",
+"h": 858,
+"lg_same": true,
+"sig": "f4ed34f816ad2907edfd77a015d6df418ba96aba",
+"w": 521
+},
+"malai/6.jadai/11.jpeg": {
+"c": "#8b7c6c",
+"h": 1320,
+"lg_same": false,
+"sig": "a68b702915bdc9556e2bf3566eeca2826b998696",
+"w": 1080
+},
+"malai/6.jadai/12.jpeg": {
+"c": "#a8948e",
+"h": 1122,
+"lg_same": false,
+"sig": "2037883fbacb86fca4d18e406b8d471bd12b11b7",
+"w": 720
+},
+"malai/6.jadai/13.jpeg": {
+"c": "#67635b",
+"h": 1280,
+"lg_same": false,
+"sig": "278a0a38a00d36f5d65d29cd6ac867b8ddb3cbc4",
+"w": 960
+},
+"malai/6.jadai/14.jpeg": {
+"c": "#665956",
+"h": 1280,
+"lg_same": true,
+"sig": "ce1b0f0e8eafb492fb3a37317cd15b7a9a7091a6",
+"w": 590
+},
+"malai/6.jadai/15.jpeg": {
+"c": "#847f78",
+"h": 1024,
+"lg_same": false,
+"sig": "ecbb98fa622aa1cb1250cae4eae2a6361649684c",
+"w": 768
+},
+"malai/6.jadai/16.jpeg": {
+"c": "#3d7060",
+"h": 1280,
+"lg_same": true,
+"sig": "21a1e812543bf8134e57de5799cf156a83421fba",
+"w": 576
+},
+"malai/6.jadai/17.jpeg": {
+"c": "#7f7262",
+"h": 1280,
+"lg_same": true,
+"sig": "71ca8bddb61c909d25879ef4d1cd692c1ab5700d",
+"w": 576
+},
+"malai/6.jadai/18.jpeg": {
+"c": "#635a4e",
+"h": 1040,
+"lg_same": false,
+"sig": "5fbc0005c9fb7f34dae7400a42f3401a23021dec",
+"w": 780
+},
+"malai/6.jadai/19.jpeg": {
+"c": "#5e5547",
+"h": 1600,
+"lg_same": false,
+"sig": "2dfe9fb5a7e741252eacb84f68550174f49dd99c",
+"w": 720
+},
+"malai/6.jadai/2.jpg": {
+"c": "#857a73",
+"h": 1025,
+"lg_same": true,
+"sig": "96966934a8a0d3434350d8681c076f07735fdffe",
+"w": 410
+},
+"malai/6.jadai/20.jpeg": {
+"c": "#7d7f80",
+"h": 1600,
+"lg_same": false,
+"sig": "45db6cdb54ea8d7b199b5a07518ea757c42773e4",
+"w": 1200
+},
+"malai/6.jadai/21.jpeg": {
+"c": "#7c797f",
+"h": 1156,
+"lg_same": true,
+"sig": "4f1ddbec4a1283062d42b9574ef674d22c618b89",
+"w": 521
+},
+"malai/6.jadai/22.jpeg": {
+"c": "#605450",
+"h": 1280,
+"lg_same": false,
+"sig": "db5f85e134970cb863496bb5c7a6f82db5d6b651",
+"w": 720
+},
+"malai/6.jadai/23.jpeg": {
+"c": "#29462f",
+"h": 640,
+"lg_same": true,
+"sig": "bfc9c7586ef53b800361b7b1d08e3cdce30fd9d3",
+"w": 480
+},
+"malai/6.jadai/24.jpeg": {
+"c": "#6a5f4c",
+"h": 1363,
+"lg_same": false,
+"sig": "c620f072fee2914b680121e7c46ebd104b8c7291",
+"w": 640
+},
+"malai/6.jadai/25.jpeg": {
+"c": "#a67443",
+"h": 1280,
+"lg_same": false,
+"sig": "e2385f3f1ddad5c9d59b6a38f0f12338f801a99d",
+"w": 853
+},
+"malai/6.jadai/29.jpeg": {
+"c": "#877972",
+"h": 1280,
+"lg_same": false,
+"sig": "4a6243c0a5bd8bd9428f96ee8417d9c8781ace66",
+"w": 779
+},
+"malai/6.jadai/3.jpg": {
+"c": "#9b4b37",
+"h": 1000,
+"lg_same": false,
+"sig": "21cafd6a226802bc2bbb97d9ddebfa6c2b3e91b5",
+"w": 750
+},
+"malai/6.jadai/4.jpg": {
+"c": "#6b4f3e",
+"h": 624,
+"lg_same": true,
+"sig": "85f36c13b860da01bc16c856b867c1f2194cd4cb",
+"w": 512
+},
+"malai/6.jadai/5.jpg": {
+"c": "#4c5763",
+"h": 816,
+"lg_same": true,
+"sig": "10712e7b29753a5924708b905dde7cdf1e8e8d24",
+"w": 488
+},
+"malai/6.jadai/6.jpg": {
+"c": "#d9d1c2",
+"h": 2560,
+"lg_same": false,
+"sig": "86561aecf5f6759f43dcb264688eb4dbf7e708c3",
+"w": 2560
+},
+"malai/6.jadai/7.jpg": {
+"c": "#6a675f",
+"h": 800,
+"lg_same": true,
+"sig": "b1b90dcd0250d6aae63fbff9cf3cd5b29e6176e5",
+"w": 600
+},
+"malai/6.jadai/8.jpg": {
+"c": "#928e87",
+"h": 1222,
+"lg_same": true,
+"sig": "056c65492ce14d29b18cc9462e1379b4df3ede4d",
+"w": 371
+},
+"malai/6.jadai/9.jpg": {
+"c": "#a69f97",
+"h": 2560,
+"lg_same": false,
+"sig": "f57e75b28648201ad69adda409ec96e2ad838a6a",
+"w": 1920
+}
+}

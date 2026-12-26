@@ -1,159 +1,95 @@
 """
-UMA Flowers & Decoration - Web Server
-Dynamically serves gallery images from local folders.
+UMA Flowers & Decoration - Local development server
+
+Serves the site exactly as GitHub Pages does (same files, same paths), plus a
+live gallery: photos dropped into bouquet/, decoration/ or malai/ appear on
+refresh without rebuilding (they use the original file until you run
+build_static.py, which creates the optimised WebP copies).
+
+    pip install flask
+    python3 server.py          ->  http://localhost:5000
 """
 
-from flask import Flask, jsonify, send_from_directory, send_file
-import os
 import json
+import os
 
-app = Flask(__name__, static_folder='static')
+from flask import Flask, Response, abort, jsonify, send_from_directory
 
-# Base directory where image folders are located
-BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+from build_static import (BASE_DIR, GALLERY_FOLDERS, build_category,
+                          load_inspiration, load_meta)
 
-# Gallery folder configurations
-GALLERY_FOLDERS = {
-    'bouquet': {
-        'path': os.path.join(BASE_DIR, 'bouquet'),
-        'name': 'Bouquets',
-        'description': 'Handcrafted flower bouquets for every occasion'
-    },
-    'decoration': {
-        'path': os.path.join(BASE_DIR, 'decoration'),
-        'name': 'Decorations',
-        'description': 'Stunning floral decorations for events & celebrations',
-        'subcategories': {
-            '1.stage decoration': 'Stage Decoration',
-            '2.Baby Shower Decoration': 'Baby Shower Decoration',
-            '3.Home Decoration': 'Home Decoration',
-            '4.Vehicle Flower Decoration': 'Vehicle Flower Decoration',
-            '5.Corporate Event Flower Decoration': 'Corporate Event Decoration'
-        }
-    },
-    'malai': {
-        'path': os.path.join(BASE_DIR, 'malai'),
-        'name': 'Malai & Garlands',
-        'description': 'Traditional garlands & floral accessories',
-        'subcategories': {
-            '1.wedding malai': 'Wedding Malai',
-            '2.vaasakal malai': 'Vaasakal Malai',
-            '3.samy malai': 'Samy Malai',
-            '4.artificial malai': 'Artificial Malai',
-            '5.veni': 'Veni',
-            '6.jadai': 'Jadai'
-        }
-    }
-}
+app = Flask(__name__, static_folder=None)
 
-SUPPORTED_EXTENSIONS = {'.jpg', '.jpeg', '.png', '.gif', '.webp', '.bmp', '.avif', '.heic'}
+BLOCKED_EXT = {'.py', '.pyc', '.sh', '.md'}
 
 
-def get_images_from_folder(folder_path):
-    """Recursively get all image files from a folder."""
-    images = []
-    if not os.path.exists(folder_path):
-        return images
-    
-    for root, dirs, files in os.walk(folder_path):
-        for file in sorted(files):
-            ext = os.path.splitext(file)[1].lower()
-            if ext in SUPPORTED_EXTENSIONS:
-                # Get relative path from the gallery base
-                rel_path = os.path.relpath(os.path.join(root, file), BASE_DIR)
-                images.append({
-                    'filename': file,
-                    'path': rel_path.replace('\\', '/'),
-                    'subfolder': os.path.relpath(root, folder_path).replace('\\', '/')
-                })
-    
-    return images
+def live_gallery():
+    meta = load_meta()
+    categories, data = [], {}
+    for cid in GALLERY_FOLDERS:
+        summary, payload = build_category(cid, meta, make_images=False)
+        categories.append(summary)
+        data[cid] = payload
+    return categories, data
 
 
-@app.route('/')
-def index():
-    """Serve the main HTML page."""
-    return send_file(os.path.join(BASE_DIR, 'static', 'index.html'))
+# --- Gallery API (same shape as the static api/*.json files) -----------------
+@app.route('/api/gallery')
+def get_all_categories():
+    return jsonify(live_gallery()[0])
 
 
 @app.route('/api/gallery/<category>')
 def get_gallery(category):
-    """API endpoint to get images for a specific gallery category."""
+    if category.endswith('.json'):          # static file URLs work too
+        category = category[:-5]
+    if category == 'inspiration':
+        return jsonify(load_inspiration())
     if category not in GALLERY_FOLDERS:
         return jsonify({'error': 'Category not found'}), 404
-    
-    config = GALLERY_FOLDERS[category]
-    folder_path = config['path']
-    
-    # Check if category has subcategories
-    subcategories = config.get('subcategories', {})
-    
-    if subcategories:
-        result = {
-            'name': config['name'],
-            'description': config['description'],
-            'subcategories': []
-        }
-        for folder_name, display_name in subcategories.items():
-            sub_path = os.path.join(folder_path, folder_name)
-            images = get_images_from_folder(sub_path)
-            if images:
-                result['subcategories'].append({
-                    'name': display_name,
-                    'folder': folder_name,
-                    'images': images,
-                    'count': len(images)
-                })
-        return jsonify(result)
-    else:
-        images = get_images_from_folder(folder_path)
-        return jsonify({
-            'name': config['name'],
-            'description': config['description'],
-            'images': images,
-            'count': len(images)
-        })
+    return jsonify(build_category(category, load_meta(), make_images=False)[1])
 
 
-@app.route('/api/gallery')
-def get_all_categories():
-    """API endpoint to get all gallery category info."""
-    categories = []
-    for key, config in GALLERY_FOLDERS.items():
-        folder_path = config['path']
-        total_images = len(get_images_from_folder(folder_path))
-        categories.append({
-            'id': key,
-            'name': config['name'],
-            'description': config['description'],
-            'totalImages': total_images,
-            'hasSubcategories': 'subcategories' in config
-        })
-    return jsonify(categories)
+@app.route('/static/gallery_data.js')
+def gallery_data_js():
+    """Live version of the generated database, so new photos show immediately."""
+    categories, data = live_gallery()
+    compact = dict(ensure_ascii=False, separators=(',', ':'))
+    js = ('// Live gallery data from server.py\n'
+          f'const GALLERY_CATEGORIES = {json.dumps(categories, **compact)};\n'
+          f'const GALLERY_DATA = {json.dumps(data, **compact)};\n'
+          f'const GALLERY_INSPIRATION = {json.dumps(load_inspiration(), **compact)};\n')
+    return Response(js, mimetype='application/javascript')
 
 
+# --- Backwards-compatible image route ------------------------------------------
 @app.route('/images/<path:filepath>')
 def serve_image(filepath):
-    """Serve image files from the base directory."""
     return send_from_directory(BASE_DIR, filepath)
 
 
-@app.route('/logo.jpeg')
-def serve_logo():
-    """Serve the logo file."""
-    return send_from_directory(BASE_DIR, 'logo.jpeg')
-
-
-@app.route('/static/<path:filepath>')
-def serve_static(filepath):
-    """Serve static files."""
-    return send_from_directory(os.path.join(BASE_DIR, 'static'), filepath)
+# --- Everything else: plain static files, like GitHub Pages ---------------------
+@app.route('/', defaults={'path': ''})
+@app.route('/<path:path>')
+def static_site(path):
+    parts = [p for p in path.split('/') if p]
+    if any(p.startswith('.') for p in parts):
+        abort(404)
+    full = os.path.join(BASE_DIR, *parts)
+    if os.path.isdir(full):
+        if path and not path.endswith('/'):
+            return '', 301, {'Location': '/' + path + '/'}
+        full = os.path.join(full, 'index.html')
+        path = (path + 'index.html') if path else 'index.html'
+    if os.path.splitext(full)[1].lower() in BLOCKED_EXT or not os.path.isfile(full):
+        abort(404)
+    return send_from_directory(BASE_DIR, path)
 
 
 if __name__ == '__main__':
-    print("\n🌸 UMA Flowers & Decoration - Web Server")
+    print("\n🌸 UMA Flowers & Decoration - Local Server")
     print("=" * 50)
-    print(f"📁 Serving images from: {BASE_DIR}")
-    print(f"🌐 Open http://localhost:5000 in your browser")
+    print(f"📁 Serving: {BASE_DIR}")
+    print("🌐 Open http://localhost:5000 in your browser")
     print("=" * 50 + "\n")
     app.run(debug=True, port=5000, host='0.0.0.0')

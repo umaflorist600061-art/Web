@@ -1,252 +1,935 @@
 {
   "name": "Bouquets",
   "description": "Handcrafted flower bouquets for every occasion",
+  "noun": "bouquet",
   "images": [
     {
-      "filename": "1.jpg",
-      "path": "bouquet/1.jpg",
-      "subfolder": "."
-    },
-    {
-      "filename": "10.jpg",
-      "path": "bouquet/10.jpg",
-      "subfolder": "."
-    },
-    {
-      "filename": "11.jpeg",
-      "path": "bouquet/11.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "13.jpg",
-      "path": "bouquet/13.jpg",
-      "subfolder": "."
-    },
-    {
-      "filename": "14.jpg",
-      "path": "bouquet/14.jpg",
-      "subfolder": "."
-    },
-    {
-      "filename": "15.jpg",
-      "path": "bouquet/15.jpg",
-      "subfolder": "."
-    },
-    {
-      "filename": "16.jpeg",
-      "path": "bouquet/16.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "17.jpeg",
-      "path": "bouquet/17.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "18.jpeg",
-      "path": "bouquet/18.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "19.jpeg",
-      "path": "bouquet/19.jpeg",
-      "subfolder": "."
+      "filename": "1.png",
+      "path": "bouquet/1.png",
+      "subfolder": ".",
+      "title": "Classic Red Rose Bouquet",
+      "ref": "BQ-1",
+      "alt": "Classic Red Rose Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "featured": true,
+      "w": 1254,
+      "h": 1254,
+      "color": "#c6ab97",
+      "thumb": "static/img/gallery/bouquet/1-png-sm.webp",
+      "large": "static/img/gallery/bouquet/1-png-lg.webp"
     },
     {
       "filename": "2.jpeg",
       "path": "bouquet/2.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "20.jpeg",
-      "path": "bouquet/20.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "21.jpeg",
-      "path": "bouquet/21.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "22.jpeg",
-      "path": "bouquet/22.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "23.jpeg",
-      "path": "bouquet/23.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "24.jpeg",
-      "path": "bouquet/24.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "25.jpeg",
-      "path": "bouquet/25.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "26.jpeg",
-      "path": "bouquet/26.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "27.jpeg",
-      "path": "bouquet/27.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "28.jpeg",
-      "path": "bouquet/28.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "29.jpeg",
-      "path": "bouquet/29.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Chocolate Bouquet",
+      "ref": "BQ-2",
+      "alt": "Chocolate Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate"
+      ],
+      "w": 1920,
+      "h": 2560,
+      "color": "#88675d",
+      "thumb": "static/img/gallery/bouquet/2-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/2-jpeg-lg.webp"
     },
     {
       "filename": "3.jpg",
       "path": "bouquet/3.jpg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Red Roses & Ferrero Rocher Gift Box",
+      "ref": "BQ-3",
+      "alt": "Red Roses & Ferrero Rocher Gift Box - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose",
+        "chocolate"
+      ],
+      "featured": true,
+      "w": 1080,
+      "h": 1080,
+      "color": "#a6725a",
+      "thumb": "static/img/gallery/bouquet/3-jpg-sm.webp",
+      "large": "static/img/gallery/bouquet/3-jpg-lg.webp"
+    },
+    {
+      "filename": "4.png",
+      "path": "bouquet/4.png",
+      "subfolder": ".",
+      "title": "Pink Rose & Chocolate Basket",
+      "ref": "BQ-4",
+      "alt": "Pink Rose & Chocolate Basket - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "basket",
+        "chocolate"
+      ],
+      "featured": true,
+      "w": 1254,
+      "h": 1254,
+      "color": "#6a5c4a",
+      "thumb": "static/img/gallery/bouquet/4-png-sm.webp",
+      "large": "static/img/gallery/bouquet/4-png-lg.webp"
+    },
+    {
+      "filename": "5.jpeg",
+      "path": "bouquet/5.jpeg",
+      "subfolder": ".",
+      "title": "Red Roses with Gypsophila",
+      "ref": "BQ-5",
+      "alt": "Red Roses with Gypsophila - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 1920,
+      "h": 2560,
+      "color": "#856056",
+      "thumb": "static/img/gallery/bouquet/5-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/5-jpeg-lg.webp"
+    },
+    {
+      "filename": "6.jpg",
+      "path": "bouquet/6.jpg",
+      "subfolder": ".",
+      "title": "Pink Lotus Bouquet",
+      "ref": "BQ-6",
+      "alt": "Pink Lotus Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "mixed"
+      ],
+      "w": 1125,
+      "h": 750,
+      "color": "#8c7d5e",
+      "thumb": "static/img/gallery/bouquet/6-jpg-sm.webp",
+      "large": "static/img/gallery/bouquet/6-jpg-lg.webp"
+    },
+    {
+      "filename": "7.png",
+      "path": "bouquet/7.png",
+      "subfolder": ".",
+      "title": "Garden Mixed Flower Bouquet",
+      "ref": "BQ-7",
+      "alt": "Garden Mixed Flower Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "mixed"
+      ],
+      "featured": true,
+      "w": 1254,
+      "h": 1254,
+      "color": "#c6b8aa",
+      "thumb": "static/img/gallery/bouquet/7-png-sm.webp",
+      "large": "static/img/gallery/bouquet/7-png-lg.webp"
+    },
+    {
+      "filename": "8.jpg",
+      "path": "bouquet/8.jpg",
+      "subfolder": ".",
+      "title": "Seasonal Tulip Selection",
+      "ref": "BQ-8",
+      "alt": "Seasonal Tulip Selection - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "mixed"
+      ],
+      "w": 1125,
+      "h": 750,
+      "color": "#7a5144",
+      "thumb": "static/img/gallery/bouquet/8-jpg-sm.webp",
+      "large": "static/img/gallery/bouquet/8-jpg-lg.webp"
+    },
+    {
+      "filename": "9.jpeg",
+      "path": "bouquet/9.jpeg",
+      "subfolder": ".",
+      "title": "Mixed Flower Hand Bouquet",
+      "ref": "BQ-9",
+      "alt": "Mixed Flower Hand Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "mixed"
+      ],
+      "w": 899,
+      "h": 1599,
+      "color": "#6d5645",
+      "thumb": "static/img/gallery/bouquet/9-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/9-jpeg-lg.webp"
+    },
+    {
+      "filename": "10.jpeg",
+      "path": "bouquet/10.jpeg",
+      "subfolder": ".",
+      "title": "Red Rose Basket",
+      "ref": "BQ-10",
+      "alt": "Red Rose Basket - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "basket",
+        "rose"
+      ],
+      "w": 1280,
+      "h": 576,
+      "color": "#807371",
+      "thumb": "static/img/gallery/bouquet/10-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/10-jpeg-lg.webp"
+    },
+    {
+      "filename": "11.jpeg",
+      "path": "bouquet/11.jpeg",
+      "subfolder": ".",
+      "title": "Gerbera Bouquets",
+      "ref": "BQ-11",
+      "alt": "Gerbera Bouquets - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "mixed"
+      ],
+      "w": 1280,
+      "h": 716,
+      "color": "#9e7e70",
+      "thumb": "static/img/gallery/bouquet/11-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/11-jpeg-lg.webp"
+    },
+    {
+      "filename": "12.jpeg",
+      "path": "bouquet/12.jpeg",
+      "subfolder": ".",
+      "title": "Pastel Rose Bouquet",
+      "ref": "BQ-12",
+      "alt": "Pastel Rose Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 932,
+      "h": 1415,
+      "color": "#c4a89f",
+      "thumb": "static/img/gallery/bouquet/12-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/12-jpeg-lg.webp"
+    },
+    {
+      "filename": "13.jpeg",
+      "path": "bouquet/13.jpeg",
+      "subfolder": ".",
+      "title": "Chocolate & Rose Tower Bouquet",
+      "ref": "BQ-13",
+      "alt": "Chocolate & Rose Tower Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate"
+      ],
+      "w": 1200,
+      "h": 1600,
+      "color": "#685e4e",
+      "thumb": "static/img/gallery/bouquet/13-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/13-jpeg-lg.webp"
+    },
+    {
+      "filename": "14.jpeg",
+      "path": "bouquet/14.jpeg",
+      "subfolder": ".",
+      "title": "Red Rose & Gerbera Bouquet",
+      "ref": "BQ-14",
+      "alt": "Red Rose & Gerbera Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "mixed"
+      ],
+      "w": 576,
+      "h": 955,
+      "color": "#887461",
+      "thumb": "static/img/gallery/bouquet/14-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/14-jpeg-sm.webp"
+    },
+    {
+      "filename": "15.jpeg",
+      "path": "bouquet/15.jpeg",
+      "subfolder": ".",
+      "title": "Red Roses & Baby's Breath in Blue Wrap",
+      "ref": "BQ-15",
+      "alt": "Red Roses & Baby's Breath in Blue Wrap - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 1200,
+      "h": 1187,
+      "color": "#976d75",
+      "thumb": "static/img/gallery/bouquet/15-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/15-jpeg-lg.webp"
+    },
+    {
+      "filename": "16.jpeg",
+      "path": "bouquet/16.jpeg",
+      "subfolder": ".",
+      "title": "Mixed Rose Bouquet in Red Wrap",
+      "ref": "BQ-16",
+      "alt": "Mixed Rose Bouquet in Red Wrap - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 588,
+      "h": 810,
+      "color": "#865b42",
+      "thumb": "static/img/gallery/bouquet/16-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/16-jpeg-sm.webp"
+    },
+    {
+      "filename": "17.jpeg",
+      "path": "bouquet/17.jpeg",
+      "subfolder": ".",
+      "title": "Red & Yellow Rose Bouquet",
+      "ref": "BQ-17",
+      "alt": "Red & Yellow Rose Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 698,
+      "h": 902,
+      "color": "#905b55",
+      "thumb": "static/img/gallery/bouquet/17-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/17-jpeg-lg.webp"
+    },
+    {
+      "filename": "18.jpeg",
+      "path": "bouquet/18.jpeg",
+      "subfolder": ".",
+      "title": "Chocolate Bouquet in Pink Wrap",
+      "ref": "BQ-18",
+      "alt": "Chocolate Bouquet in Pink Wrap - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate"
+      ],
+      "w": 1200,
+      "h": 1600,
+      "color": "#7d555d",
+      "thumb": "static/img/gallery/bouquet/18-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/18-jpeg-lg.webp"
+    },
+    {
+      "filename": "19.png",
+      "path": "bouquet/19.png",
+      "subfolder": ".",
+      "title": "Red & White Rose Heart Arrangement",
+      "ref": "BQ-19",
+      "alt": "Red & White Rose Heart Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement",
+        "rose"
+      ],
+      "featured": true,
+      "w": 1154,
+      "h": 1363,
+      "color": "#7d5e4c",
+      "thumb": "static/img/gallery/bouquet/19-png-sm.webp",
+      "large": "static/img/gallery/bouquet/19-png-lg.webp"
+    },
+    {
+      "filename": "20.jpeg",
+      "path": "bouquet/20.jpeg",
+      "subfolder": ".",
+      "title": "Pink Rose & Ferrero Bouquet",
+      "ref": "BQ-20",
+      "alt": "Pink Rose & Ferrero Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate",
+        "rose"
+      ],
+      "featured": true,
+      "w": 570,
+      "h": 694,
+      "color": "#a38c84",
+      "thumb": "static/img/gallery/bouquet/20-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/20-jpeg-sm.webp"
+    },
+    {
+      "filename": "21.jpeg",
+      "path": "bouquet/21.jpeg",
+      "subfolder": ".",
+      "title": "Black & Gold Ferrero Bouquet",
+      "ref": "BQ-21",
+      "alt": "Black & Gold Ferrero Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate"
+      ],
+      "featured": true,
+      "w": 800,
+      "h": 800,
+      "color": "#ab9a83",
+      "thumb": "static/img/gallery/bouquet/21-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/21-jpeg-lg.webp"
+    },
+    {
+      "filename": "22.jpeg",
+      "path": "bouquet/22.jpeg",
+      "subfolder": ".",
+      "title": "Large Mixed Rose Bouquet",
+      "ref": "BQ-22",
+      "alt": "Large Mixed Rose Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 780,
+      "h": 1040,
+      "color": "#7b6751",
+      "thumb": "static/img/gallery/bouquet/22-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/22-jpeg-lg.webp"
+    },
+    {
+      "filename": "23.jpeg",
+      "path": "bouquet/23.jpeg",
+      "subfolder": ".",
+      "title": "Red Roses & Baby's Breath in Black Wrap",
+      "ref": "BQ-23",
+      "alt": "Red Roses & Baby's Breath in Black Wrap - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "featured": true,
+      "w": 640,
+      "h": 640,
+      "color": "#7b5f62",
+      "thumb": "static/img/gallery/bouquet/23-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/23-jpeg-lg.webp"
+    },
+    {
+      "filename": "24.jpeg",
+      "path": "bouquet/24.jpeg",
+      "subfolder": ".",
+      "title": "Grand Red Rose Bouquet",
+      "ref": "BQ-24",
+      "alt": "Grand Red Rose Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "featured": true,
+      "w": 647,
+      "h": 741,
+      "color": "#6e5049",
+      "thumb": "static/img/gallery/bouquet/24-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/24-jpeg-lg.webp"
+    },
+    {
+      "filename": "25.jpeg",
+      "path": "bouquet/25.jpeg",
+      "subfolder": ".",
+      "title": "Red Rose Cone Bouquet",
+      "ref": "BQ-25",
+      "alt": "Red Rose Cone Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 600,
+      "h": 600,
+      "color": "#9a8c89",
+      "thumb": "static/img/gallery/bouquet/25-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/25-jpeg-sm.webp"
+    },
+    {
+      "filename": "26.jpeg",
+      "path": "bouquet/26.jpeg",
+      "subfolder": ".",
+      "title": "Red & White Rose Hand-Tie",
+      "ref": "BQ-26",
+      "alt": "Red & White Rose Hand-Tie - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "w": 973,
+      "h": 1297,
+      "color": "#bea8aa",
+      "thumb": "static/img/gallery/bouquet/26-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/26-jpeg-lg.webp"
+    },
+    {
+      "filename": "27.jpeg",
+      "path": "bouquet/27.jpeg",
+      "subfolder": ".",
+      "title": "Red Roses & Lilies Bouquet",
+      "ref": "BQ-27",
+      "alt": "Red Roses & Lilies Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "mixed"
+      ],
+      "w": 1200,
+      "h": 1600,
+      "color": "#857368",
+      "thumb": "static/img/gallery/bouquet/27-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/27-jpeg-lg.webp"
+    },
+    {
+      "filename": "28.jpeg",
+      "path": "bouquet/28.jpeg",
+      "subfolder": ".",
+      "title": "Pink Heart Red Rose Bouquet",
+      "ref": "BQ-28",
+      "alt": "Pink Heart Red Rose Bouquet - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "rose"
+      ],
+      "featured": true,
+      "w": 1000,
+      "h": 1000,
+      "color": "#cba7ad",
+      "thumb": "static/img/gallery/bouquet/28-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/28-jpeg-lg.webp"
     },
     {
       "filename": "30.jpeg",
       "path": "bouquet/30.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Rose & Orchid Floral Stand",
+      "ref": "BQ-30",
+      "alt": "Rose & Orchid Floral Stand - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 576,
+      "h": 960,
+      "color": "#836d6d",
+      "thumb": "static/img/gallery/bouquet/30-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/30-jpeg-sm.webp"
     },
     {
       "filename": "31.jpeg",
       "path": "bouquet/31.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Tropical Floral Arrangement",
+      "ref": "BQ-31",
+      "alt": "Tropical Floral Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 1080,
+      "h": 1440,
+      "color": "#85736c",
+      "thumb": "static/img/gallery/bouquet/31-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/31-jpeg-lg.webp"
     },
     {
       "filename": "32.jpeg",
       "path": "bouquet/32.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Tall Rose & Lily Arrangement",
+      "ref": "BQ-32",
+      "alt": "Tall Rose & Lily Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 1080,
+      "h": 1440,
+      "color": "#a18885",
+      "thumb": "static/img/gallery/bouquet/32-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/32-jpeg-lg.webp"
     },
     {
       "filename": "33.jpeg",
       "path": "bouquet/33.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Rose & Fan Display Arrangement",
+      "ref": "BQ-33",
+      "alt": "Rose & Fan Display Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 640,
+      "h": 1280,
+      "color": "#836e63",
+      "thumb": "static/img/gallery/bouquet/33-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/33-jpeg-lg.webp"
     },
     {
       "filename": "34.jpeg",
       "path": "bouquet/34.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Gerbera & Rose Floral Stand",
+      "ref": "BQ-34",
+      "alt": "Gerbera & Rose Floral Stand - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 540,
+      "h": 960,
+      "color": "#776c66",
+      "thumb": "static/img/gallery/bouquet/34-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/34-jpeg-sm.webp"
     },
     {
       "filename": "35.jpeg",
       "path": "bouquet/35.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Mixed Flower Display Arrangement",
+      "ref": "BQ-35",
+      "alt": "Mixed Flower Display Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 720,
+      "h": 1280,
+      "color": "#716252",
+      "thumb": "static/img/gallery/bouquet/35-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/35-jpeg-lg.webp"
     },
     {
       "filename": "36.jpeg",
       "path": "bouquet/36.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Double Heart Floral Stand",
+      "ref": "BQ-36",
+      "alt": "Double Heart Floral Stand - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 540,
+      "h": 960,
+      "color": "#897573",
+      "thumb": "static/img/gallery/bouquet/36-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/36-jpeg-sm.webp"
     },
     {
       "filename": "37.jpeg",
       "path": "bouquet/37.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Tiered Rose & Carnation Arrangement",
+      "ref": "BQ-37",
+      "alt": "Tiered Rose & Carnation Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 528,
+      "h": 960,
+      "color": "#54473f",
+      "thumb": "static/img/gallery/bouquet/37-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/37-jpeg-sm.webp"
     },
     {
       "filename": "38.jpeg",
       "path": "bouquet/38.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Chocolate Tower Arrangement",
+      "ref": "BQ-38",
+      "alt": "Chocolate Tower Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate",
+        "arrangement"
+      ],
+      "w": 443,
+      "h": 864,
+      "color": "#6b4f37",
+      "thumb": "static/img/gallery/bouquet/38-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/38-jpeg-sm.webp"
     },
     {
       "filename": "39.jpeg",
       "path": "bouquet/39.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Lily & Rose Basket Arrangement",
+      "ref": "BQ-39",
+      "alt": "Lily & Rose Basket Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement",
+        "basket"
+      ],
+      "w": 720,
+      "h": 1280,
+      "color": "#80838c",
+      "thumb": "static/img/gallery/bouquet/39-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/39-jpeg-lg.webp"
     },
     {
       "filename": "40.jpeg",
       "path": "bouquet/40.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Red Rose Heart Stand",
+      "ref": "BQ-40",
+      "alt": "Red Rose Heart Stand - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 576,
+      "h": 1280,
+      "color": "#856c5e",
+      "thumb": "static/img/gallery/bouquet/40-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/40-jpeg-sm.webp"
     },
     {
       "filename": "41.jpeg",
       "path": "bouquet/41.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Ferrero, Rose & Orchid Dome",
+      "ref": "BQ-41",
+      "alt": "Ferrero, Rose & Orchid Dome - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate",
+        "arrangement"
+      ],
+      "featured": true,
+      "w": 1080,
+      "h": 981,
+      "color": "#898075",
+      "thumb": "static/img/gallery/bouquet/41-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/41-jpeg-lg.webp"
     },
     {
       "filename": "42.jpeg",
       "path": "bouquet/42.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Tiered Rainbow Rose Arrangement",
+      "ref": "BQ-42",
+      "alt": "Tiered Rainbow Rose Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement",
+        "rose"
+      ],
+      "w": 640,
+      "h": 1280,
+      "color": "#71635a",
+      "thumb": "static/img/gallery/bouquet/42-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/42-jpeg-lg.webp"
     },
     {
       "filename": "43.jpeg",
       "path": "bouquet/43.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Cascading Rose & Lily Arrangement",
+      "ref": "BQ-43",
+      "alt": "Cascading Rose & Lily Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 540,
+      "h": 960,
+      "color": "#785e54",
+      "thumb": "static/img/gallery/bouquet/43-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/43-jpeg-sm.webp"
     },
     {
       "filename": "44.jpeg",
       "path": "bouquet/44.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Rose & Chrysanthemum Display",
+      "ref": "BQ-44",
+      "alt": "Rose & Chrysanthemum Display - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 640,
+      "h": 1280,
+      "color": "#898275",
+      "thumb": "static/img/gallery/bouquet/44-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/44-jpeg-lg.webp"
     },
     {
       "filename": "45.jpeg",
       "path": "bouquet/45.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Tall Red Rose Floral Stand",
+      "ref": "BQ-45",
+      "alt": "Tall Red Rose Floral Stand - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 720,
+      "h": 960,
+      "color": "#7b7169",
+      "thumb": "static/img/gallery/bouquet/45-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/45-jpeg-lg.webp"
     },
     {
       "filename": "46.jpeg",
       "path": "bouquet/46.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Chocolate Celebration Arrangement",
+      "ref": "BQ-46",
+      "alt": "Chocolate Celebration Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "chocolate",
+        "arrangement"
+      ],
+      "w": 960,
+      "h": 1280,
+      "color": "#695f67",
+      "thumb": "static/img/gallery/bouquet/46-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/46-jpeg-lg.webp"
     },
     {
       "filename": "47.jpeg",
       "path": "bouquet/47.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Rose & Lily Basket",
+      "ref": "BQ-47",
+      "alt": "Rose & Lily Basket - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "basket"
+      ],
+      "featured": true,
+      "w": 705,
+      "h": 1029,
+      "color": "#817c70",
+      "thumb": "static/img/gallery/bouquet/47-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/47-jpeg-lg.webp"
     },
     {
       "filename": "48.jpeg",
       "path": "bouquet/48.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Pastel Mixed Flower Basket",
+      "ref": "BQ-48",
+      "alt": "Pastel Mixed Flower Basket - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "basket",
+        "mixed"
+      ],
+      "w": 720,
+      "h": 1599,
+      "color": "#605147",
+      "thumb": "static/img/gallery/bouquet/48-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/48-jpeg-lg.webp"
     },
     {
       "filename": "49.jpeg",
       "path": "bouquet/49.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Lily, Rose & Gerbera Tiered Arrangement",
+      "ref": "BQ-49",
+      "alt": "Lily, Rose & Gerbera Tiered Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 705,
+      "h": 1250,
+      "color": "#6e6a4d",
+      "thumb": "static/img/gallery/bouquet/49-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/49-jpeg-lg.webp"
     },
     {
       "filename": "50.jpeg",
       "path": "bouquet/50.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "51.jpeg",
-      "path": "bouquet/51.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "52.jpeg",
-      "path": "bouquet/52.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "53.jpeg",
-      "path": "bouquet/53.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "54.jpeg",
-      "path": "bouquet/54.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "55.jpeg",
-      "path": "bouquet/55.jpeg",
-      "subfolder": "."
-    },
-    {
-      "filename": "56.jpeg",
-      "path": "bouquet/56.jpeg",
-      "subfolder": "."
+      "subfolder": ".",
+      "title": "Red Rose & Dried Palm Arrangement",
+      "ref": "BQ-50",
+      "alt": "Red Rose & Dried Palm Arrangement - flower bouquet by UMA Flowers & Decoration, Nanganallur, Chennai",
+      "category": "bouquet",
+      "sub": "Bouquets",
+      "filters": [
+        "arrangement"
+      ],
+      "w": 720,
+      "h": 882,
+      "color": "#887958",
+      "thumb": "static/img/gallery/bouquet/50-jpeg-sm.webp",
+      "large": "static/img/gallery/bouquet/50-jpeg-lg.webp"
     }
   ],
-  "count": 49
+  "count": 49,
+  "filters": [
+    {
+      "id": "rose",
+      "label": "Rose Bouquets"
+    },
+    {
+      "id": "mixed",
+      "label": "Mixed Flower Bouquets"
+    },
+    {
+      "id": "chocolate",
+      "label": "Chocolate Bouquets"
+    },
+    {
+      "id": "basket",
+      "label": "Flower Baskets"
+    },
+    {
+      "id": "arrangement",
+      "label": "Floral Stands & Arrangements"
+    }
+  ]
 }
