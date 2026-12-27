@@ -97,7 +97,14 @@
       $('.lb__prev', el).addEventListener('click', function () { go(-1); });
       $('.lb__next', el).addEventListener('click', function () { go(1); });
       $('.lb__stage', el).addEventListener('click', function (e) { if (e.target === e.currentTarget) close(); });
-      img.addEventListener('load', function () { img.classList.add('is-loaded'); });
+      img.addEventListener('load', function () { img.classList.add('is-loaded'); fig.classList.add('is-ready'); });
+      // Tap on the empty letterbox area around the photo closes, like tapping the backdrop
+      fig.addEventListener('click', function (e) {
+        if (e.target !== img || !img.naturalWidth) return;
+        var r = img.getBoundingClientRect(), s = Math.min(r.width / img.naturalWidth, r.height / img.naturalHeight);
+        var w = img.naturalWidth * s, h = img.naturalHeight * s;
+        if (Math.abs(e.clientX - (r.left + r.width / 2)) > w / 2 || Math.abs(e.clientY - (r.top + r.height / 2)) > h / 2) close();
+      });
 
       document.addEventListener('keydown', function (e) {
         if (!el.classList.contains('is-open')) return;
@@ -164,11 +171,12 @@
       var it = items[index];
       var my = ++token;
       img.classList.remove('is-loaded');
+      fig.classList.remove('is-ready');
       ph.src = UMA.asset(it.thumb);
       img.alt = it.alt || it.title;
       img.removeAttribute('src');
       img.src = UMA.asset(it.large || it.thumb);
-      if (img.complete && img.naturalWidth && my === token) img.classList.add('is-loaded');
+      if (img.complete && img.naturalWidth && my === token) { img.classList.add('is-loaded'); fig.classList.add('is-ready'); }
       $('.lb__count', el).innerHTML = '<b>' + String(index + 1).padStart(2, '0') + '</b> / ' + String(items.length).padStart(2, '0');
       $('.lb__sub', el).textContent = it.inspiration ? 'Inspiration · stock photo' : (it.sub || '');
       $('.lb__title', el).textContent = it.title;

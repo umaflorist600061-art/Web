@@ -452,6 +452,39 @@ CREDITS_TEMPLATE = """<!DOCTYPE html>
 """
 
 
+ASSET_PAGES = ['index.html', 'bouquet/index.html', 'decoration/index.html', 'malai/index.html', 'credits.html']
+ASSET_RE = re.compile(r'(static/(?:css|js)/[\w.-]+\.(?:css|js)|static/gallery_data\.js)(?:\?v=\w+)?')
+
+
+def stamp_assets():
+    """Append ?v=<content hash> to CSS/JS links so browsers fetch fresh files after each change."""
+    hashes = {}
+
+    def version(rel):
+        if rel not in hashes:
+            try:
+                with open(os.path.join(BASE_DIR, rel), 'rb') as f:
+                    hashes[rel] = hashlib.sha1(f.read()).hexdigest()[:8]
+            except OSError:
+                hashes[rel] = None
+        return hashes[rel]
+
+    def repl(m):
+        v = version(m.group(1))
+        return f'{m.group(1)}?v={v}' if v else m.group(0)
+
+    for page in ASSET_PAGES:
+        path = os.path.join(BASE_DIR, page)
+        if not os.path.exists(path):
+            continue
+        with open(path, encoding='utf-8') as f:
+            html = f.read()
+        new = ASSET_RE.sub(repl, html)
+        if new != html:
+            with open(path, 'w', encoding='utf-8') as f:
+                f.write(new)
+
+
 def main():
     make_images = '--no-images' not in sys.argv
     if make_images:
@@ -502,6 +535,7 @@ def main():
 
     write_credits(inspiration)
     write_seo_files()
+    stamp_assets()
     print('✨ Done: static/gallery_data.js, api/*.json, sitemap.xml, robots.txt')
 
 
